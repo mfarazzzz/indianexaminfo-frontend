@@ -76,7 +76,7 @@ export function SarkariNaukriDetailView({ item, slug, todayISO, related }: Props
               <span className={`rounded-full px-2 py-0.5 text-[10px] font-semibold uppercase ${vacancyStatusColor(derivedStatus)}`}>
                 {vacancyStatusLabel(derivedStatus)}
               </span>
-              {item.isNew && <span className="rounded-full bg-red-500 px-1.5 py-0.5 text-[9px] font-bold text-white">NEW</span>}
+              {item.isNew && <span className="rounded-full bg-red-600 px-1.5 py-0.5 text-[9px] font-bold text-white">NEW</span>}
             </div>
             <h1 className="font-heading font-bold text-2xl text-gray-900 mb-2">{item.title}</h1>
             {item.titleHindi && <p className="text-base text-gray-600 mb-2">{item.titleHindi}</p>}

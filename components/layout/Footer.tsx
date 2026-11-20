@@ -141,13 +141,15 @@ export async function Footer() {
         </div>
       </div>
 
-      {/* Bottom bar */}
+      {/* Bottom bar. gray-300, not gray-400: on the #1a3c6e footer, gray-400 is 4.31:1 with
+          12px text, which fails WCAG AA by 0.19 (owner batch 13, P1 — measured by axe on all
+          twenty top vacancy pages). gray-300 is the next shade in the same palette. */}
       <div className="border-t border-white/10">
         <div className="container mx-auto px-4 py-4 flex flex-col sm:flex-row items-center justify-between gap-2">
-          <p className="text-xs text-gray-400">
+          <p className="text-xs text-gray-300">
             © {year} {siteConfig.organization.name}. Not affiliated with any government body.
           </p>
-          <div className="flex items-center gap-4 text-xs text-gray-400">
+          <div className="flex items-center gap-4 text-xs text-gray-300">
             <Link href="/privacy-policy" className="hover:text-white transition-colors">Privacy</Link>
             <Link href="/disclaimer" className="hover:text-white transition-colors">Disclaimer</Link>
             <Link href="/contact" className="hover:text-white transition-colors">Contact</Link>
