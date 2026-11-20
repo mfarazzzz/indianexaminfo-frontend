@@ -1,0 +1,1042 @@
+[
+ {
+  "path": "/sarkari-naukri/up-swasthya-vibhag-ambulance-driver-2026",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 30,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,3,3,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  }
+ },
+ {
+  "path": "/sarkari-naukri/bihar-mgnrega-rozgar-sewak-2026",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 30,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,3,3,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  }
+ },
+ {
+  "path": "/sarkari-naukri/rajasthan-health-dept-radiographer-2026",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 30,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,3,3,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  }
+ },
+ {
+  "path": "/sarkari-naukri/west-bengal-gram-panchayat-sahayak-2026",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 30,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,3,3,3,3,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  }
+ },
+ {
+  "path": "/sarkari-naukri/gujarat-anganwadi-worker-helper-bharti-2026-ahmedabad",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 30,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,3,3,3,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  }
+ },
+ {
+  "path": "/sarkari-naukri/up-nagar-nigam-safai-karmi-2026-kanpur",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 30,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,3,3,3,3,3,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  }
+ },
+ {
+  "path": "/sarkari-naukri/up-nagar-nigam-safai-karmi-2026-lucknow",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 30,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,3,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  }
+ },
+ {
+  "path": "/sarkari-naukri/uttarakhand-anganwadi-bharti-2026-haridwar",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 30,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  }
+ },
+ {
+  "path": "/sarkari-naukri/jharkhand-forest-guard-2026",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 42,
+    "under44": 36,
+    "under24": 29,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 63,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,3,3,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  }
+ },
+ {
+  "path": "/sarkari-naukri/chhattisgarh-mitanin-asha-bharti-2026-raipur",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 30,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,3,3,3,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  }
+ },
+ {
+  "path": "/sarkari-naukri/up-asha-bharti-2026-gorakhpur-division",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 30,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  }
+ },
+ {
+  "path": "/sarkari-naukri/up-district-hospital-ward-boy-2026-gorakhpur",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 30,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,3,3,3,3,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  }
+ },
+ {
+  "path": "/sarkari-naukri/tamil-nadu-anganwadi-worker-2026-chennai",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 30,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,3,3,3,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  }
+ },
+ {
+  "path": "/sarkari-naukri/up-swasthya-vibhag-pharmacist-2026",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 42,
+    "under44": 36,
+    "under24": 29,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 63,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,3,3,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  }
+ },
+ {
+  "path": "/sarkari-naukri/mp-gds-bharti-2026-jabalpur-division",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 30,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  }
+ },
+ {
+  "path": "/sarkari-naukri/mp-mahila-supervisor-icds-2026",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 30,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,3,3,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  }
+ },
+ {
+  "path": "/sarkari-naukri/up-nagar-palika-parishad-clerk-2026",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 30,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,3,3,3,3,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  }
+ },
+ {
+  "path": "/sarkari-naukri/up-district-court-peon-2026-kanpur",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 30,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,3,3,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  }
+ },
+ {
+  "path": "/sarkari-naukri/rajasthan-pwd-work-charged-2026",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 30,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,3,3,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  }
+ },
+ {
+  "path": "/sarkari-naukri/up-gramin-dak-sevak-2026-kanpur-division",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 30,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,3,3,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  }
+ }
+]

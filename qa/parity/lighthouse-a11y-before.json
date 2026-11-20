@@ -1,0 +1,102 @@
+[
+  {
+    "path": "/sarkari-naukri/up-swasthya-vibhag-ambulance-driver-2026",
+    "url": "http://localhost:3002/sarkari-naukri/up-swasthya-vibhag-ambulance-driver-2026",
+    "n": 3,
+    "a11yMedian": 0.96,
+    "a11yRuns": [
+      0.96,
+      0.96,
+      0.96
+    ],
+    "perfMedian": 0.93,
+    "lcpMs": 3056,
+    "cls": 0,
+    "failures": [
+      {
+        "id": "color-contrast",
+        "nodes": 6
+      }
+    ]
+  },
+  {
+    "path": "/sarkari-naukri/west-bengal-gram-panchayat-sahayak-2026",
+    "url": "http://localhost:3002/sarkari-naukri/west-bengal-gram-panchayat-sahayak-2026",
+    "n": 3,
+    "a11yMedian": 0.96,
+    "a11yRuns": [
+      0.96,
+      0.96,
+      0.96
+    ],
+    "perfMedian": 0.85,
+    "lcpMs": 3056,
+    "cls": 0.179,
+    "failures": [
+      {
+        "id": "color-contrast",
+        "nodes": 6
+      }
+    ]
+  },
+  {
+    "path": "/sarkari-naukri/gujarat-anganwadi-worker-helper-bharti-2026-ahmedabad",
+    "url": "http://localhost:3002/sarkari-naukri/gujarat-anganwadi-worker-helper-bharti-2026-ahmedabad",
+    "n": 3,
+    "a11yMedian": 0.96,
+    "a11yRuns": [
+      0.96,
+      0.96,
+      0.96
+    ],
+    "perfMedian": 0.84,
+    "lcpMs": 3085,
+    "cls": 0.19,
+    "failures": [
+      {
+        "id": "color-contrast",
+        "nodes": 6
+      }
+    ]
+  },
+  {
+    "path": "/sarkari-naukri/up-asha-bharti-2026-gorakhpur-division",
+    "url": "http://localhost:3002/sarkari-naukri/up-asha-bharti-2026-gorakhpur-division",
+    "n": 3,
+    "a11yMedian": 0.96,
+    "a11yRuns": [
+      0.96,
+      0.96,
+      0.96
+    ],
+    "perfMedian": 0.85,
+    "lcpMs": 2931,
+    "cls": 0.194,
+    "failures": [
+      {
+        "id": "color-contrast",
+        "nodes": 6
+      }
+    ]
+  },
+  {
+    "path": "/sarkari-naukri/up-gramin-dak-sevak-2026-kanpur-division",
+    "url": "http://localhost:3002/sarkari-naukri/up-gramin-dak-sevak-2026-kanpur-division",
+    "n": 3,
+    "a11yMedian": 0.96,
+    "a11yRuns": [
+      0.96,
+      0.96,
+      0.96
+    ],
+    "perfMedian": 0.93,
+    "lcpMs": 3060,
+    "cls": 0.008,
+    "failures": [
+      {
+        "id": "color-contrast",
+        "nodes": 6
+      }
+    ]
+  }
+]

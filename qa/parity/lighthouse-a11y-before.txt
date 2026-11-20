@@ -1,0 +1,18 @@
+LIGHTHOUSE ACCESSIBILITY before (2026-11-20T14:41:57.941Z)  mobile slow-4G + 4x CPU, median of 3
+pages=5  a11y median-of-medians=0.96  LCP median=3056ms  CLS max=0.194
+
+/sarkari-naukri/up-swasthya-vibhag-ambulance-driver-2026  [http://localhost:3002/sarkari-naukri/up-swasthya-vibhag-ambulance-driver-2026]  (n=3)
+  a11y=0.96 (runs 0.96, 0.96, 0.96)  perf=0.93  LCP=3056ms  CLS=0
+  failed audits: color-contrast [6]
+/sarkari-naukri/west-bengal-gram-panchayat-sahayak-2026  [http://localhost:3002/sarkari-naukri/west-bengal-gram-panchayat-sahayak-2026]  (n=3)
+  a11y=0.96 (runs 0.96, 0.96, 0.96)  perf=0.85  LCP=3056ms  CLS=0.179
+  failed audits: color-contrast [6]
+/sarkari-naukri/gujarat-anganwadi-worker-helper-bharti-2026-ahmedabad  [http://localhost:3002/sarkari-naukri/gujarat-anganwadi-worker-helper-bharti-2026-ahmedabad]  (n=3)
+  a11y=0.96 (runs 0.96, 0.96, 0.96)  perf=0.84  LCP=3085ms  CLS=0.19
+  failed audits: color-contrast [6]
+/sarkari-naukri/up-asha-bharti-2026-gorakhpur-division  [http://localhost:3002/sarkari-naukri/up-asha-bharti-2026-gorakhpur-division]  (n=3)
+  a11y=0.96 (runs 0.96, 0.96, 0.96)  perf=0.85  LCP=2931ms  CLS=0.194
+  failed audits: color-contrast [6]
+/sarkari-naukri/up-gramin-dak-sevak-2026-kanpur-division  [http://localhost:3002/sarkari-naukri/up-gramin-dak-sevak-2026-kanpur-division]  (n=3)
+  a11y=0.96 (runs 0.96, 0.96, 0.96)  perf=0.93  LCP=3060ms  CLS=0.008
+  failed audits: color-contrast [6]
