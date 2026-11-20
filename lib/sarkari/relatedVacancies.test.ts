@@ -106,14 +106,43 @@ describe("exclusions", () => {
     expect(picked.map((r) => r.slug)).toEqual(["real"]);
   });
 
-  it("de-duplicates a slug the read returned twice, keeping the first in the fixed order", () => {
+  it("de-duplicates a slug the read returned twice", () => {
     const picked = selectRelatedVacancies(CURRENT, [
       row("dup", { status: "completed" }),
       row("dup", { status: "upcoming" }),
       row("other"),
     ]);
-    expect(picked.map((r) => r.slug)).toEqual(["dup", "other"]);
+    expect(picked.map((r) => r.slug).sort()).toEqual(["dup", "other"]);
     expect(new Set(picked.map((r) => r.slug)).size).toBe(picked.length);
+  });
+});
+
+describe("neighbours differ from page to page (the measured failure of the first version)", () => {
+  // The first version took the TOP SIX of each group, so every page in a state linked the same six
+  // records: batch 11's 149 orphans only fell to 140. These tests pin the property that made the
+  // block worth shipping — spread, not concentration.
+  const corpus = Array.from({ length: 8 }, (_, i) =>
+    row(`up-vacancy-${i}`, { state: "uttar-pradesh", category: "teaching", updatedAt: `2026-10-0${i + 1}T00:00:00Z` }),
+  );
+  const pickFor = (slug: string) =>
+    selectRelatedVacancies({ slug, state: "uttar-pradesh", category: "teaching" }, corpus).map((r) => r.slug);
+
+  it("gives two pages in the same state different neighbours", () => {
+    expect(pickFor("up-vacancy-0")).not.toEqual(pickFor("up-vacancy-3"));
+  });
+
+  it("leaves no record in the corpus without an inbound link from another page's block", () => {
+    const inbound = new Set<string>();
+    for (const r of corpus) for (const slug of pickFor(r.slug)) inbound.add(slug);
+    expect([...inbound].sort()).toEqual(corpus.map((r) => r.slug).sort());
+  });
+
+  it("still never links a page to itself, across the whole corpus", () => {
+    for (const r of corpus) expect(pickFor(r.slug)).not.toContain(r.slug);
+  });
+
+  it("is stable per page: the same page always gets the same six", () => {
+    expect(pickFor("up-vacancy-5")).toEqual(pickFor("up-vacancy-5"));
   });
 });
 
