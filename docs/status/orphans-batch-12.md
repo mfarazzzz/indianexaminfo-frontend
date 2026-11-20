@@ -46,7 +46,7 @@ rather than reported as a result.
 ## Page weight and LCP
 
 Same page on both builds, Lighthouse CLI mobile (slow-4G + 4x CPU simulated), median of 3,
-two independent passes (`_b12tmp/lh-compare.mjs`, flags identical to
+two independent passes (`qa/parity/lighthouse-detail-compare.mjs`, flags identical to
 `qa/parity/lighthouse.mjs`):
 
 | | BEFORE `e687963` | AFTER (O1) |
@@ -72,7 +72,8 @@ document): six anchors plus their titles and organisation lines.
 No `top_vacancy_pages_gsc_nov2026.csv` exists in either repo, so the list was derived from
 the only GSC export on disk, `docs/seo/gsc-pages-2026-09-27.csv` (CMS repo): the 20
 `/sarkari-naukri/{job-slug}` paths with the most clicks (186 → 8 clicks). Both builds were
-served side by side (`e687963` on :3003, O1 on :3002) and compared:
+served side by side (`e687963` on :3003, O1 on :3002) and compared with
+`qa/parity/title-canonical-compare.mjs`:
 
 ```
 200/200 titleSame=true canonSame=true bytes 187884->193749 (+5865) links 8->15  ...
