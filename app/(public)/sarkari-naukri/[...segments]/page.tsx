@@ -12,7 +12,9 @@
 import type { Metadata } from "next";
 import { notFound, permanentRedirect } from "next/navigation";
 import Link from "next/link";
-import { getSarkariNaukriBySlug, generateStaticSarkariNaukriParams, getByCategory as getSarkariByCategory } from "@/services/sarkariNaukriService";
+import { getSarkariNaukriBySlug, generateStaticSarkariNaukriParams, getByCategory as getSarkariByCategory, getAllSarkariNaukri } from "@/services/sarkariNaukriService";
+import type { SarkariNaukriItem } from "@/services/sarkariNaukriService";
+import { selectRelatedVacancies, type RelatedVacancyRow } from "@/lib/sarkari/relatedVacancies";
 import { SARKARI_LABELS } from "@/lib/sarkari/labels";
 import { getTodayIST } from "@/services/examService";
 import { getExamBySlug, getExamsByCategory, getExamEditionsForSwitcher } from "@/services/examService";
@@ -43,6 +45,27 @@ export const dynamicParams = true;
 
 /** Pillars that are served by this route (covers both old and new DB values) */
 const SERVED_PILLARS = new Set(["sarkari-naukri", "government-exam", "govt-vacancy"]);
+
+/**
+ * The "More vacancies" read for a vacancy detail page (owner batch 12, O1).
+ *
+ * Deliberately NOT the K4 contract. K4 says a failed list read must not become an empty list,
+ * because on a hub page an empty list is a false content claim. Here the list is navigation: the
+ * record's own page has already rendered from its own successful read, so the honest degradation
+ * is to OMIT the block (MoreVacancies renders nothing) and say so in the log — never to render
+ * "no other vacancies". A sibling read failing must not turn a working detail page into a 500.
+ *
+ * getAllSarkariNaukri is the same cached, published-only read the hub and /jobs/page/N already
+ * use (unstable_cache, tag "sarkari-naukri", 1800s), so this adds no query shape and no load.
+ */
+async function readMoreVacancies(item: SarkariNaukriItem): Promise<RelatedVacancyRow[]> {
+  try {
+    return selectRelatedVacancies(item, await getAllSarkariNaukri());
+  } catch (err) {
+    console.error(`[sarkari-naukri] More vacancies omitted for ${item.slug}: sibling read failed:`, err);
+    return [];
+  }
+}
 
 type Props = { params: Promise<{ segments: string[] }> };
 
@@ -179,8 +202,10 @@ export default async function SarkariNaukriCatchAll({ params }: Props) {
     // Try sarkari_naukri table first (direct bharti/exam jobs)
     const item = await getSarkariNaukriBySlug(slug);
     if (item) {
-      const todayISO = await getTodayIST();
-      return <SarkariNaukriDetailView item={item} slug={slug} todayISO={todayISO} />;
+      // O1 (owner batch 12): the onward links are selected in the route so the view stays a
+      // pure function of its props.
+      const [todayISO, related] = await Promise.all([getTodayIST(), readMoreVacancies(item)]);
+      return <SarkariNaukriDetailView item={item} slug={slug} todayISO={todayISO} related={related} />;
     }
 
     // Fallback: try exams table — if found with category, redirect to canonical URL

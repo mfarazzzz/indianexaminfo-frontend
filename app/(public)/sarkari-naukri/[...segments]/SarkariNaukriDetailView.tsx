@@ -9,6 +9,8 @@ import { buildSarkariJobPostingSchema } from "@/lib/seo/structured-data";
 import { deriveVacancyStatus, vacancyStatusLabel, vacancyStatusColor } from "@/lib/sarkari/deriveStatus";
 import { showsSeededStatistics } from "@/lib/sarkari/verification";
 import { siteConfig } from "@/config/site";
+import { MoreVacancies } from "@/components/sarkari-naukri/MoreVacancies";
+import type { RelatedVacancyRow } from "@/lib/sarkari/relatedVacancies";
 
 /**
  * J4 ship toggle (owner decides whether it ships on). When true, a vacancy page
@@ -22,9 +24,16 @@ type Props = {
   slug: string;
   /** Single IST "today" (getTodayIST) — gates the JobPosting to an open window. */
   todayISO: string;
+  /**
+   * Other published records for the "More vacancies" block (owner batch 12, O1). Selected by
+   * lib/sarkari/relatedVacancies in the ROUTE, not here: this component stays a pure function
+   * of its props (the jobposting test renders it to static markup with no data layer). Optional
+   * and defaulting to none, because an empty block renders nothing at all.
+   */
+  related?: readonly RelatedVacancyRow[];
 };
 
-export function SarkariNaukriDetailView({ item, slug, todayISO }: Props) {
+export function SarkariNaukriDetailView({ item, slug, todayISO, related }: Props) {
   const isExam = item.recruitmentType === "exam";
   const derivedStatus = deriveVacancyStatus(item, todayISO);
   const pageUrl = `${siteConfig.url}/sarkari-naukri/${slug}`;
@@ -200,6 +209,10 @@ export function SarkariNaukriDetailView({ item, slug, todayISO }: Props) {
               </div>
             </div>
           )}
+
+          {/* O1 (owner batch 12): crawlable links onward. Plain <a href> anchors, no page
+              created and no canonical/sitemap/title touched — see the component's header. */}
+          <MoreVacancies items={related ?? []} />
         </main>
 
         <aside className="flex flex-col gap-4">
