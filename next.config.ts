@@ -1,6 +1,7 @@
 import type { NextConfig } from "next";
 import { execSync } from "child_process";
 import { allRedirectRules } from "./config/redirects";
+import { CSP_POLICY, cspReportOnlyEnabled, cspReportOnlyPolicy, reportingEndpointsHeader } from "./config/csp";
 
 /**
  * Build-time git stamp — baked in at build so "which commit is deployed?" is
@@ -39,18 +40,10 @@ function gitStamp() {
 
 const BUILD = gitStamp();
 
-const CSP = [
-  "default-src 'self'",
-  "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://partner.googleadservices.com",
-  "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
-  "font-src 'self' https://fonts.gstatic.com",
-  "img-src 'self' data: https://*.supabase.co https://images.unsplash.com",
-  "connect-src 'self' https://*.supabase.co https://www.googletagmanager.com https://www.google-analytics.com",
-  "frame-src https://www.googletagmanager.com https://td.doubleclick.net",
-  "frame-ancestors 'none'",
-  "base-uri 'self'",
-  "form-action 'self'",
-].join("; ");
+// Owner batch 13, C1: the enforced policy and the optional report-only one come from ONE list
+// (config/csp.ts) so the report can never describe a policy the site does not actually send.
+// OFF unless CSP_REPORT_ONLY=true at server start — nothing here is enforced by the report.
+const REPORT_ONLY = cspReportOnlyEnabled();
 
 const nextConfig: NextConfig = {
   // Lint is a report, not a gate. `next lint` (CI) still surfaces findings, but
@@ -90,7 +83,15 @@ const nextConfig: NextConfig = {
           { key: "X-XSS-Protection",          value: "1; mode=block" },
           { key: "Referrer-Policy",           value: "strict-origin-when-cross-origin" },
           { key: "Permissions-Policy",        value: "camera=(), microphone=(), geolocation=()" },
-          { key: "Content-Security-Policy",   value: CSP },
+          { key: "Content-Security-Policy",   value: CSP_POLICY },
+          // Report-only: same directives, nothing enforced. Present only when
+          // CSP_REPORT_ONLY=true; the companion header is what makes report-to work.
+          ...(REPORT_ONLY
+            ? [
+                { key: "Content-Security-Policy-Report-Only", value: cspReportOnlyPolicy() },
+                { key: "Reporting-Endpoints", value: reportingEndpointsHeader() },
+              ]
+            : []),
           { key: "Strict-Transport-Security", value: "max-age=63072000; includeSubDomains; preload" },
         ],
       },
