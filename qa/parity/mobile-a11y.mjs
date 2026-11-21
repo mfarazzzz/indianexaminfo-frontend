@@ -2,7 +2,11 @@
 // axe-core (the copy Lighthouse itself ships), tap-target sizes, horizontal overflow, text
 // size, heading order, image alt, and whether focus is visible when you TAB.
 //
-//   node qa/parity/mobile-a11y.mjs <base> qa/parity/top_vacancy_pages_gsc_nov2026.csv [--label=before]
+//   node qa/parity/mobile-a11y.mjs <base> qa/parity/top_vacancy_pages_gsc_nov2026.csv [--label=before] [--taps] [--hits]
+//
+// --hits runs the effective hit-area probe (elementFromPoint walk) for the header search, menu
+// and logo, the four footer social icons and two footer bottom-bar links, and summarises the
+// worst case per control across pages.
 //
 // Read-only: it GETs the base URL, never writes to the site. It prints one JSON blob per page
 // and a final summary, and writes nothing except when --out=<file> is given.
@@ -28,6 +32,7 @@ const LIST = positional[1];
 const LABEL = flag("label") || "run";
 const OUT = flag("out");
 const TAPS = argv.includes("--taps");
+const HITS = argv.includes("--hits");
 
 const paths = LIST
   ? readFileSync(resolve(process.cwd(), LIST), "utf8")
@@ -126,6 +131,75 @@ function measure() {
   return { overflow: { ...overflow, wide }, tap, fontSizes: fs, headings, imgAlt };
 }
 
+/**
+ * Effective hit-area probe. Runs in the page.
+ *
+ * getBoundingClientRect() cannot see a ::after hit area: the pseudo-element belongs to the
+ * parent's own hit box, so the rect stays 32x32 while the tappable region is 44x44. The only
+ * honest measurement is to ask the document itself — step outward from the centre one pixel at
+ * a time with elementFromPoint() and stop at the first point that no longer resolves to the
+ * control (or to a descendant). That also catches overlap for free: if a neighbour's expanded
+ * area has stolen the pixel, elementFromPoint returns the neighbour and the walk stops there.
+ */
+function hits() {
+  const spec = [
+    { name: "header search", sel: 'header a[aria-label="Search"]' },
+    { name: "header menu", sel: 'header button[aria-label="Toggle menu"]' },
+    { name: "logo", sel: 'header a[href="/"]' },
+    { name: "social Facebook", sel: 'footer a[aria-label="Facebook"]' },
+    { name: "social WhatsApp", sel: 'footer a[aria-label="WhatsApp"]' },
+    { name: "social Telegram", sel: 'footer a[aria-label="Telegram"]' },
+    { name: "social YouTube", sel: 'footer a[aria-label="YouTube"]' },
+    { name: "bar Privacy", sel: 'footer .border-t a[href="/privacy-policy"]' },
+    { name: "bar Contact", sel: 'footer .border-t a[href="/contact"]' },
+  ];
+  const hitOf = (el) => (x, y) => {
+    const e = document.elementFromPoint(x, y);
+    return !!e && (e === el || el.contains(e));
+  };
+  const desc = (e) =>
+    e ? `${e.tagName.toLowerCase()}${e.getAttribute("aria-label") ? `[${e.getAttribute("aria-label")}]` : ""}` : "none";
+
+  return spec.map(({ name, sel }) => {
+    const el = document.querySelector(sel);
+    if (!el) return { name, found: false };
+    // elementFromPoint() takes VIEWPORT coordinates and returns null outside it, so a control in
+    // the footer would otherwise report "covered at centre" on a 360x800 phone. Bring it into
+    // view first and then read the rect, which is what a thumb would be hitting.
+    el.scrollIntoView({ block: "center", inline: "center" });
+    const r = el.getBoundingClientRect();
+    if (r.width === 0 || r.height === 0) return { name, found: false, reason: "zero-size" };
+    const cx = Math.round(r.left + r.width / 2);
+    const cy = Math.round(r.top + r.height / 2);
+    const isHit = hitOf(el);
+    if (!isHit(cx, cy)) return { name, found: true, rect: [Math.round(r.width), Math.round(r.height)], coveredAtCentre: true };
+
+    const walk = (dx, dy) => {
+      let d = 0;
+      for (let i = 1; i <= 48; i++) {
+        if (!isHit(cx + dx * i, cy + dy * i)) break;
+        d = i;
+      }
+      // what the walk ran into, for the overlap report
+      const stopped = document.elementFromPoint(cx + dx * (d + 1), cy + dy * (d + 1));
+      return { d, stoppedOn: desc(stopped) };
+    };
+    const L = walk(-1, 0);
+    const R = walk(1, 0);
+    const U = walk(0, -1);
+    const D = walk(0, 1);
+
+    return {
+      name,
+      found: true,
+      rect: [Math.round(r.width), Math.round(r.height)],
+      effective: [L.d + R.d + 1, U.d + D.d + 1],
+      box: [cx - L.d, cy - U.d, cx + R.d, cy + D.d],
+      stoppedOn: { left: L.stoppedOn, right: R.stoppedOn, up: U.stoppedOn, down: D.stoppedOn },
+    };
+  });
+}
+
 const browser = await puppeteer.launch({
   executablePath: CHROME,
   headless: "new",
@@ -152,6 +226,7 @@ for (const p of paths) {
   });
 
   const dom = await page.evaluate(measure);
+  const hitboxes = HITS ? await page.evaluate(hits) : null;
 
   // Focus: press Tab and read the focused element's own computed style before/after blur is
   // not comparable across elements, so the honest test is "does the focused element paint a
@@ -176,9 +251,18 @@ for (const p of paths) {
     if (!hasOutline && !r.shadow) focus.noVisibleIndicator.push(`${r.tag} "${r.text}"`);
   }
 
-  results.push({ path: p, status, axe, dom, focus });
+  results.push({ path: p, status, axe, dom, focus, hitboxes });
   console.log(JSON.stringify({ path: p, status, axe: axe.map((a) => `${a.impact}:${a.id}x${a.nodes}`), overflow: dom.overflow.overflows, under44: dom.tap.under44, under24nonProse: dom.tap.under24NonProse, minFont: dom.fontSizes.min, h1: dom.headings.h1, skips: dom.headings.skips.length, imgNoAlt: dom.imgAlt.missingAltAttr, focusNoRing: focus.noVisibleIndicator.length }));
   if (TAPS) for (const g of dom.tap.groups44) console.log(`  ${String(g.h).padStart(3)}px ${String(g.w).padStart(4)}w x${String(g.n).padStart(2)} ${g.prose ? "prose " : "      "}${g.key}`);
+  if (HITS)
+    for (const h of hitboxes)
+      console.log(
+        h.found
+          ? `  HIT ${(h.effective || [0, 0])[0] + "x" + (h.effective || [0, 0])[1]}`.padEnd(14) +
+            `rect ${h.rect ? h.rect.join("x") : "?"}`.padEnd(12) +
+            `${h.name.padEnd(18)} ${h.coveredAtCentre ? "COVERED AT CENTRE" : ""}`
+          : `  HIT MISSING      ${h.name}`
+      );
   await page.close();
 }
 await browser.close();
@@ -196,6 +280,40 @@ console.log(`min font-size: ${Math.min(...results.map((r) => r.dom.fontSizes.min
 console.log(`h1 per page: ${[...new Set(results.map((r) => r.dom.headings.h1))].join("/")}; heading skips: ${results.reduce((a, r) => a + r.dom.headings.skips.length, 0)}`);
 console.log(`images without alt: ${results.reduce((a, r) => a + r.dom.imgAlt.missingAltAttr, 0)} of ${results.reduce((a, r) => a + r.dom.imgAlt.total, 0)}`);
 console.log(`focus without a visible indicator: ${results.reduce((a, r) => a + r.focus.noVisibleIndicator.length, 0)} of ${results.reduce((a, r) => a + r.focus.tested, 0)} tab stops`);
+
+if (HITS) {
+  // Report the WORST case over all pages for each control, so one page's success cannot hide
+  // another page's failure, plus whether any two expanded areas touch.
+  const seen = new Map();
+  let overlaps = 0;
+  for (const r of results) {
+    const found = (r.hitboxes || []).filter((h) => h.found && h.effective);
+    for (const h of found) {
+      const prev = seen.get(h.name);
+      const w = Math.min(prev ? prev[0] : Infinity, h.effective[0]);
+      const ht = Math.min(prev ? prev[1] : Infinity, h.effective[1]);
+      const rect = h.rect.join("x");
+      seen.set(h.name, [w, ht, rect]);
+    }
+    for (let i = 0; i < found.length; i++)
+      for (let j = i + 1; j < found.length; j++) {
+        const a = found[i].box;
+        const b = found[j].box;
+        if (a[0] < b[2] && b[0] < a[2] && a[1] < b[3] && b[1] < a[3]) {
+          overlaps++;
+          if (overlaps <= 4) console.log(`  OVERLAP on ${r.path}: ${found[i].name} vs ${found[j].name}`);
+        }
+      }
+  }
+  console.log(`\n  control                 visible   effective  (worst page, ${results.length} pages)`);
+  for (const [name, [w, h, rect]] of seen) {
+    const ok = w >= 44 && h >= 44 ? "OK " : "<44";
+    console.log(`  ${name.padEnd(22)} ${rect.padEnd(9)} ${`${w}x${h}`.padEnd(10)} ${ok}`);
+  }
+  const missing = [...new Set(results.flatMap((r) => (r.hitboxes || []).filter((h) => !h.found).map((h) => h.name)))];
+  if (missing.length) console.log(`  not present on some/all pages: ${missing.join(", ")}`);
+  console.log(`  expanded-area overlaps between probed controls: ${overlaps}`);
+}
 
 if (OUT) {
   writeFileSync(resolve(process.cwd(), OUT), JSON.stringify(results, null, 1));
