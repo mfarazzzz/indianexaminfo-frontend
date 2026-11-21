@@ -77,7 +77,10 @@ export async function Footer() {
               ].map((s) => (
                 <a key={s.label} href={s.href} target="_blank" rel="noopener noreferrer"
                   aria-label={s.label}
-                  className="flex items-center justify-center w-8 h-8 rounded-full text-white/60 hover:text-white bg-white/10 hover:bg-white/20 transition-colors"
+                  /* T1 (owner batch 14): the disc stays 32x32; a pseudo-element takes the hit
+                     area to 44x44. gap-3 is 12 px, so the 6 px each side meet exactly and two
+                     neighbouring targets never overlap. */
+                  className="relative flex items-center justify-center w-8 h-8 rounded-full text-white/60 hover:text-white bg-white/10 hover:bg-white/20 transition-colors after:absolute after:content-[''] after:[inset:-6px]"
                   title={s.label}>
                   {s.icon}
                 </a>
@@ -150,10 +153,13 @@ export async function Footer() {
             © {year} {siteConfig.organization.name}. Not affiliated with any government body.
           </p>
           <div className="flex items-center gap-4 text-xs text-gray-300">
-            <Link href="/privacy-policy" className="hover:text-white transition-colors">Privacy</Link>
-            <Link href="/disclaimer" className="hover:text-white transition-colors">Disclaimer</Link>
-            <Link href="/contact" className="hover:text-white transition-colors">Contact</Link>
-            <Link href="/about" className="hover:text-white transition-colors">About</Link>
+            {/* T1 (owner batch 14): 12 px text is a 16 px box. The pseudo-element adds 14 px
+                above and below (16 + 28 = 44) and 4 px at each side; it sits inside the bar's
+                py-4 and inside gap-4, so no visible edge moves and no two targets overlap. */}
+            <Link href="/privacy-policy" className="relative hover:text-white transition-colors after:absolute after:content-[''] after:[inset:-14px_-4px]">Privacy</Link>
+            <Link href="/disclaimer" className="relative hover:text-white transition-colors after:absolute after:content-[''] after:[inset:-14px_-4px]">Disclaimer</Link>
+            <Link href="/contact" className="relative hover:text-white transition-colors after:absolute after:content-[''] after:[inset:-14px_-4px]">Contact</Link>
+            <Link href="/about" className="relative hover:text-white transition-colors after:absolute after:content-[''] after:[inset:-14px_-4px]">About</Link>
           </div>
         </div>
       </div>

@@ -114,19 +114,31 @@ export function HeaderMegaNav({ pillars, quickAccessItems }: Props) {
         />
       )}
 
-      {/* Search + Mobile toggle */}
+      {/* Search + Mobile toggle.
+          T1 (owner batch 14): each control keeps its visible size and gains an invisible
+          44x44 hit area from a pseudo-element (after:absolute after:[inset:...]), because
+          the measured boxes were 34x34 (search, p-2 + 18px icon) and 36x36 (menu, p-2 +
+          20px icon) — under the 44 px touch-target guideline while the icons themselves are
+          the right size. The pseudo-element is part of the parent's own hit box, so no
+          wrapper is added and nothing moves.
+          The search inset is NOT symmetric, and that is measured rather than guessed: with
+          -5px on all sides the elementFromPoint walk in qa/parity/mobile-a11y.mjs --hits
+          reported 41x44, because gap-1.5 leaves only 6 px between the two controls and the
+          menu button (later in the DOM) wins the 3 px contest. Taking 8 px on the open left
+          side instead of 5 gives the same 44 px width with nothing to fight over; the two
+          pseudo-elements now abut exactly at +2 px and do not overlap. */}
       <div className="flex items-center gap-1.5 ml-auto">
         <Link
           href="/search"
           prefetch={false}
-          className="p-2 text-gray-500 hover:text-primary rounded-md hover:bg-gray-50 transition-colors"
+          className="relative p-2 text-gray-500 hover:text-primary rounded-md hover:bg-gray-50 transition-colors after:absolute after:content-[''] after:[inset:-5px_-2px_-5px_-8px]"
           aria-label="Search"
         >
           <Search className="w-[18px] h-[18px]" />
         </Link>
         <button
           onClick={() => setMobileOpen(!mobileOpen)}
-          className="lg:hidden p-2 text-gray-500 hover:text-primary rounded-md hover:bg-gray-50 transition-colors"
+          className="relative lg:hidden p-2 text-gray-500 hover:text-primary rounded-md hover:bg-gray-50 transition-colors after:absolute after:content-[''] after:[inset:-4px]"
           aria-label="Toggle menu"
         >
           {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}

@@ -27,8 +27,10 @@ export async function HeaderWithMenu() {
       <header className="sticky top-0 z-[60] bg-white border-b border-gray-200/80 shadow-sm">
         <div className="max-w-7xl mx-auto px-4">
           <div className="flex items-center h-14 gap-6">
-            {/* Logo */}
-            <Link href="/" className="shrink-0 flex items-center gap-2.5" prefetch={false}>
+            {/* Logo. T1 (owner batch 14): on a phone the wordmark is hidden, so the link's
+                own box was the 36x36 icon. An invisible pseudo-element takes it to 44x44
+                without touching the icon's size or the header's 56 px height. */}
+            <Link href="/" className="relative shrink-0 flex items-center gap-2.5 after:absolute after:content-[''] after:[inset:-4px]" prefetch={false}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src="/icon.svg" alt="IndianExamInfo" width={36} height={36} className="w-9 h-9" />
               <span className="font-heading font-bold text-primary text-lg hidden sm:block tracking-tight">
