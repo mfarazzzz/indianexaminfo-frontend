@@ -1,0 +1,249 @@
+[
+  {
+    "path": "/sarkari-naukri/west-bengal-gram-panchayat-sahayak-2026",
+    "total": 0.0003,
+    "marks": [
+      [
+        "DOMContentLoaded",
+        2370
+      ],
+      [
+        "load",
+        2603
+      ]
+    ],
+    "fonts": [
+      {
+        "file": "41ac5fa582a79a1a-s.p.woff2",
+        "start": 692,
+        "end": 2533
+      },
+      {
+        "file": "d8eaaef4aa8085a5-s.p.woff2",
+        "start": 696,
+        "end": 2557
+      },
+      {
+        "file": "4abaaf15b76a1dbb-s.woff2",
+        "start": 1495,
+        "end": 2517
+      }
+    ],
+    "shifts": [
+      {
+        "score": 0.000347,
+        "time": 2759,
+        "sources": [
+          {
+            "sel": "li.flex.items-center",
+            "id": "",
+            "text": "West Bengal Gram Panchayat Sahayak Recruitment 2",
+            "from": [
+              117,
+              20,
+              202
+            ],
+            "to": [
+              117,
+              20,
+              202
+            ]
+          },
+          {
+            "sel": "span.capitalize",
+            "id": "",
+            "text": "west bengal",
+            "from": [
+              357,
+              20,
+              99
+            ],
+            "to": [
+              357,
+              20,
+              95
+            ]
+          },
+          {
+            "sel": "span.rounded-full.bg-red-600.px-1.5",
+            "id": "",
+            "text": "NEW",
+            "from": [
+              162,
+              18,
+              35
+            ],
+            "to": [
+              162,
+              18,
+              34
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/sarkari-naukri/gujarat-anganwadi-worker-helper-bharti-2026-ahmedabad",
+    "total": 0.0003,
+    "marks": [
+      [
+        "DOMContentLoaded",
+        2555
+      ],
+      [
+        "load",
+        2833
+      ]
+    ],
+    "fonts": [
+      {
+        "file": "41ac5fa582a79a1a-s.p.woff2",
+        "start": 752,
+        "end": 2686
+      },
+      {
+        "file": "d8eaaef4aa8085a5-s.p.woff2",
+        "start": 754,
+        "end": 2718
+      },
+      {
+        "file": "4abaaf15b76a1dbb-s.woff2",
+        "start": 1668,
+        "end": 2662
+      }
+    ],
+    "shifts": [
+      {
+        "score": 0.000271,
+        "time": 3053,
+        "sources": [
+          {
+            "sel": "li.flex.items-center",
+            "id": "",
+            "text": "Gujarat Anganwadi Recruitment 2026 Ahmedabad Dis",
+            "from": [
+              117,
+              20,
+              202
+            ],
+            "to": [
+              117,
+              20,
+              202
+            ]
+          },
+          {
+            "sel": "span.capitalize",
+            "id": "",
+            "text": "gujarat",
+            "from": [
+              357,
+              20,
+              64
+            ],
+            "to": [
+              357,
+              20,
+              61
+            ]
+          },
+          {
+            "sel": "span.rounded-full.bg-red-600.px-1.5",
+            "id": "",
+            "text": "NEW",
+            "from": [
+              162,
+              18,
+              35
+            ],
+            "to": [
+              162,
+              18,
+              34
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/sarkari-naukri/up-asha-bharti-2026-gorakhpur-division",
+    "total": 0.0002,
+    "marks": [
+      [
+        "DOMContentLoaded",
+        2328
+      ],
+      [
+        "load",
+        2393
+      ]
+    ],
+    "fonts": [
+      {
+        "file": "41ac5fa582a79a1a-s.p.woff2",
+        "start": 788,
+        "end": 2351
+      },
+      {
+        "file": "d8eaaef4aa8085a5-s.p.woff2",
+        "start": 791,
+        "end": 2379
+      }
+    ],
+    "shifts": [
+      {
+        "score": 0.000223,
+        "time": 2635,
+        "sources": [
+          {
+            "sel": "li.flex.items-center",
+            "id": "",
+            "text": "UP ASHA Worker Recruitment 2026 Gorakhpur Divisi",
+            "from": [
+              117,
+              20,
+              202
+            ],
+            "to": [
+              117,
+              20,
+              202
+            ]
+          },
+          {
+            "sel": "span.capitalize",
+            "id": "",
+            "text": "uttar pradesh",
+            "from": [
+              357,
+              20,
+              106
+            ],
+            "to": [
+              357,
+              20,
+              103
+            ]
+          },
+          {
+            "sel": "span.rounded-full.bg-red-600.px-1.5",
+            "id": "",
+            "text": "NEW",
+            "from": [
+              162,
+              18,
+              35
+            ],
+            "to": [
+              162,
+              18,
+              34
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

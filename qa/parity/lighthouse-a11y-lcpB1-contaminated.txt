@@ -1,0 +1,15 @@
+LIGHTHOUSE ACCESSIBILITY lcpopt-B1 (2026-11-20T18:43:29.388Z)  mobile slow-4G + 4x CPU, median of 3
+pages=4  a11y median-of-medians=1.00  LCP median=4006ms  CLS max=0.000
+
+/sarkari-naukri/up-swasthya-vibhag-ambulance-driver-2026  [http://localhost:3002/sarkari-naukri/up-swasthya-vibhag-ambulance-driver-2026]  (n=3)
+  a11y=1 (runs 1, 1, 1)  perf=0.64  LCP=4117ms  CLS=0
+  failed audits: none
+/sarkari-naukri/bihar-mgnrega-rozgar-sewak-2026  [http://localhost:3002/sarkari-naukri/bihar-mgnrega-rozgar-sewak-2026]  (n=3)
+  a11y=1 (runs 1, 1, 1)  perf=0.65  LCP=3971ms  CLS=0
+  failed audits: none
+/sarkari-naukri/rajasthan-health-dept-radiographer-2026  [http://localhost:3002/sarkari-naukri/rajasthan-health-dept-radiographer-2026]  (n=3)
+  a11y=1 (runs 1, 1, 1)  perf=0.64  LCP=4040ms  CLS=0
+  failed audits: none
+/sarkari-naukri/uttarakhand-anganwadi-bharti-2026-haridwar  [http://localhost:3002/sarkari-naukri/uttarakhand-anganwadi-bharti-2026-haridwar]  (n=3)
+  a11y=1 (runs 1, 1, 1)  perf=0.62  LCP=3765ms  CLS=0
+  failed audits: none

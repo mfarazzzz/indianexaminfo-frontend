@@ -1,0 +1,345 @@
+[
+  {
+    "path": "/sarkari-naukri/west-bengal-gram-panchayat-sahayak-2026",
+    "total": 0,
+    "totalIncludingRecentInput": 0.1792,
+    "marks": [
+      [
+        "DOMContentLoaded",
+        185
+      ],
+      [
+        "load",
+        261
+      ]
+    ],
+    "fonts": [
+      {
+        "file": "41ac5fa582a79a1a-s.p.woff2",
+        "start": 75,
+        "end": 189
+      },
+      {
+        "file": "d8eaaef4aa8085a5-s.p.woff2",
+        "start": 75,
+        "end": 190
+      },
+      {
+        "file": "4abaaf15b76a1dbb-s.woff2",
+        "start": 163,
+        "end": 191
+      }
+    ],
+    "shifts": [
+      {
+        "score": 0.179233,
+        "recent": true,
+        "time": 284,
+        "sources": [
+          {
+            "sel": "div.bg-card.border.border-border",
+            "id": "",
+            "text": "Quick InformationOrganizationPanchayat & Rural D",
+            "from": [
+              513,
+              162,
+              380
+            ],
+            "to": [
+              489,
+              122,
+              380
+            ]
+          },
+          {
+            "sel": "div.bg-card.border.border-border",
+            "id": "",
+            "text": "Important Links",
+            "from": [
+              762,
+              62,
+              380
+            ],
+            "to": [
+              698,
+              71,
+              380
+            ]
+          },
+          {
+            "sel": "p.mb-6.text-sm.leading-relaxed",
+            "id": "",
+            "text": "यह जानकारी अभी आधिकारिक अधिसूचना से सत्यापित नही",
+            "from": [
+              393,
+              96,
+              381
+            ],
+            "to": [
+              369,
+              96,
+              381
+            ]
+          },
+          {
+            "sel": "div.bg-card.border.border-border",
+            "id": "",
+            "text": "Important Dates",
+            "from": [
+              699,
+              39,
+              380
+            ],
+            "to": [
+              635,
+              39,
+              380
+            ]
+          },
+          {
+            "sel": "div.bg-card.border.border-border",
+            "id": "",
+            "text": "DetailsWB Gram Panchayat Sahayak Bharti 2026West",
+            "from": [
+              0,
+              0,
+              0
+            ],
+            "to": [
+              793,
+              31,
+              380
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/sarkari-naukri/gujarat-anganwadi-worker-helper-bharti-2026-ahmedabad",
+    "total": 0,
+    "totalIncludingRecentInput": 0.1903,
+    "marks": [
+      [
+        "DOMContentLoaded",
+        179
+      ],
+      [
+        "load",
+        251
+      ]
+    ],
+    "fonts": [
+      {
+        "file": "41ac5fa582a79a1a-s.p.woff2",
+        "start": 68,
+        "end": 171
+      },
+      {
+        "file": "d8eaaef4aa8085a5-s.p.woff2",
+        "start": 68,
+        "end": 172
+      },
+      {
+        "file": "4abaaf15b76a1dbb-s.woff2",
+        "start": 147,
+        "end": 173
+      }
+    ],
+    "shifts": [
+      {
+        "score": 0.190297,
+        "recent": true,
+        "time": 272,
+        "sources": [
+          {
+            "sel": "div.bg-card.border.border-border",
+            "id": "",
+            "text": "Quick InformationOrganizationWCD Gujarat / ICDS ",
+            "from": [
+              513,
+              142,
+              380
+            ],
+            "to": [
+              489,
+              142,
+              380
+            ]
+          },
+          {
+            "sel": "p.mb-6.text-sm.leading-relaxed",
+            "id": "",
+            "text": "यह जानकारी अभी आधिकारिक अधिसूचना से सत्यापित नही",
+            "from": [
+              393,
+              96,
+              381
+            ],
+            "to": [
+              369,
+              96,
+              381
+            ]
+          },
+          {
+            "sel": "div.bg-card.border.border-border",
+            "id": "",
+            "text": "Important Links",
+            "from": [
+              742,
+              71,
+              380
+            ],
+            "to": [
+              718,
+              71,
+              380
+            ]
+          },
+          {
+            "sel": "div.bg-card.border.border-border",
+            "id": "",
+            "text": "Important Dates",
+            "from": [
+              679,
+              39,
+              380
+            ],
+            "to": [
+              655,
+              39,
+              380
+            ]
+          },
+          {
+            "sel": "li.flex.items-center",
+            "id": "",
+            "text": "Gujarat Anganwadi Recruitment 2026 Ahmedabad Dis",
+            "from": [
+              117,
+              20,
+              202
+            ],
+            "to": [
+              117,
+              20,
+              202
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/sarkari-naukri/up-asha-bharti-2026-gorakhpur-division",
+    "total": 0,
+    "totalIncludingRecentInput": 0.1945,
+    "marks": [
+      [
+        "DOMContentLoaded",
+        178
+      ],
+      [
+        "load",
+        254
+      ]
+    ],
+    "fonts": [
+      {
+        "file": "41ac5fa582a79a1a-s.p.woff2",
+        "start": 60,
+        "end": 167
+      },
+      {
+        "file": "d8eaaef4aa8085a5-s.p.woff2",
+        "start": 60,
+        "end": 167
+      }
+    ],
+    "shifts": [
+      {
+        "score": 0.194491,
+        "recent": true,
+        "time": 246,
+        "sources": [
+          {
+            "sel": "div.bg-card.border.border-border",
+            "id": "",
+            "text": "Quick InformationOrganizationNHM UP / CMO Gorakh",
+            "from": [
+              513,
+              122,
+              380
+            ],
+            "to": [
+              489,
+              122,
+              380
+            ]
+          },
+          {
+            "sel": "p.mb-6.text-sm.leading-relaxed",
+            "id": "",
+            "text": "यह जानकारी अभी आधिकारिक अधिसूचना से सत्यापित नही",
+            "from": [
+              393,
+              96,
+              381
+            ],
+            "to": [
+              369,
+              96,
+              381
+            ]
+          },
+          {
+            "sel": "div.bg-card.border.border-border",
+            "id": "",
+            "text": "Important Links",
+            "from": [
+              722,
+              71,
+              380
+            ],
+            "to": [
+              698,
+              71,
+              380
+            ]
+          },
+          {
+            "sel": "div.bg-card.border.border-border",
+            "id": "",
+            "text": "Important Dates",
+            "from": [
+              659,
+              39,
+              380
+            ],
+            "to": [
+              635,
+              39,
+              380
+            ]
+          },
+          {
+            "sel": "div.bg-card.border.border-border",
+            "id": "",
+            "text": "DetailsUP ASHA Bharti 2026 – Gorakhpur Division7",
+            "from": [
+              817,
+              7,
+              380
+            ],
+            "to": [
+              793,
+              31,
+              380
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

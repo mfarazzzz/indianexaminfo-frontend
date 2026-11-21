@@ -17,23 +17,32 @@ const dir = dirname(fileURLToPath(import.meta.url));
 const BASE = process.env.LH_BASE || "http://localhost:3002";
 const label = process.argv[2] || "baseline";
 const LH_CMD = resolve(dir, "..", "..", "node_modules", ".bin", "lighthouse.cmd");
-const RUNS = 3;
+const argNum = (name, dflt) => {
+  const hit = process.argv.find((a) => a.startsWith(`--${name}=`));
+  return hit ? Number(hit.split("=")[1]) : dflt;
+};
+const RUNS = argNum("runs", 3);
+// --paths="/a;/b" overrides the eight fixed URLs below (owner batch 14, L1: the same tool
+// has to be pointable at whichever pages are being diagnosed, without editing it each time).
+const pathArg = (process.argv.find((a) => a.startsWith("--paths=")) || "").split("=").slice(1).join("=");
 
-const TARGETS = [
-  ["home", "/"],
-  ["sarkari-exam (ssc-cgl)", "/sarkari-naukri/ssc/ssc-cgl"],
-  ["entrance (jee-main)", "/admission/engineering/jee-main"],
-  ["board (up-board-class-10)", "/board-exam/state/up-board/up-board-class-10"],
-  ["hub (/results)", "/results"],
-  ["article (blog)", "/blog/exam-prep/clat-2026-preparation-strategy"],
-  // Phase S (owner batch 5): the two EXTRA URLs are fee-bearing exam pages, chosen because the
-  // rupee sign (U+20B9) in their rendered text is precisely what makes Chrome fetch the 85,272 B
-  // Inter latin-ext face. A font change has to be measured where the saving is claimed, not only
-  // where the baseline was taken. Found by scanning the built sitemap for pages whose HTML
-  // contains U+20B9; both are 200 and neither is one of the six above.
-  ["fee page (ibps-clerk)", "/sarkari-naukri/banking/ibps-clerk"],
-  ["fee page (gate)", "/admission/engineering/gate"],
-];
+const TARGETS = pathArg
+  ? pathArg.split(";").filter(Boolean).map((p) => [p.split("/").filter(Boolean).pop() || "home", p])
+  : [
+      ["home", "/"],
+      ["sarkari-exam (ssc-cgl)", "/sarkari-naukri/ssc/ssc-cgl"],
+      ["entrance (jee-main)", "/admission/engineering/jee-main"],
+      ["board (up-board-class-10)", "/board-exam/state/up-board/up-board-class-10"],
+      ["hub (/results)", "/results"],
+      ["article (blog)", "/blog/exam-prep/clat-2026-preparation-strategy"],
+      // Phase S (owner batch 5): the two EXTRA URLs are fee-bearing exam pages, chosen because the
+      // rupee sign (U+20B9) in their rendered text is precisely what makes Chrome fetch the 85,272 B
+      // Inter latin-ext face. A font change has to be measured where the saving is claimed, not only
+      // where the baseline was taken. Found by scanning the built sitemap for pages whose HTML
+      // contains U+20B9; both are 200 and neither is one of the six above.
+      ["fee page (ibps-clerk)", "/sarkari-naukri/banking/ibps-clerk"],
+      ["fee page (gate)", "/admission/engineering/gate"],
+    ];
 
 const median = (a) => { const s = [...a].sort((x, y) => x - y); const m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
 const kb = (b) => Math.round(b / 1024);

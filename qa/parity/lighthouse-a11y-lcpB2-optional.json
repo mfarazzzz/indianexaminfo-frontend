@@ -1,0 +1,62 @@
+[
+  {
+    "path": "/sarkari-naukri/up-swasthya-vibhag-ambulance-driver-2026",
+    "url": "http://localhost:3002/sarkari-naukri/up-swasthya-vibhag-ambulance-driver-2026",
+    "n": 3,
+    "a11yMedian": 1,
+    "a11yRuns": [
+      1,
+      1,
+      1
+    ],
+    "perfMedian": 0.93,
+    "lcpMs": 3095,
+    "cls": 0,
+    "failures": []
+  },
+  {
+    "path": "/sarkari-naukri/bihar-mgnrega-rozgar-sewak-2026",
+    "url": "http://localhost:3002/sarkari-naukri/bihar-mgnrega-rozgar-sewak-2026",
+    "n": 3,
+    "a11yMedian": 1,
+    "a11yRuns": [
+      1,
+      1,
+      1
+    ],
+    "perfMedian": 0.92,
+    "lcpMs": 3104,
+    "cls": 0,
+    "failures": []
+  },
+  {
+    "path": "/sarkari-naukri/rajasthan-health-dept-radiographer-2026",
+    "url": "http://localhost:3002/sarkari-naukri/rajasthan-health-dept-radiographer-2026",
+    "n": 3,
+    "a11yMedian": 1,
+    "a11yRuns": [
+      1,
+      1,
+      1
+    ],
+    "perfMedian": 0.92,
+    "lcpMs": 3101,
+    "cls": 0,
+    "failures": []
+  },
+  {
+    "path": "/sarkari-naukri/uttarakhand-anganwadi-bharti-2026-haridwar",
+    "url": "http://localhost:3002/sarkari-naukri/uttarakhand-anganwadi-bharti-2026-haridwar",
+    "n": 3,
+    "a11yMedian": 1,
+    "a11yRuns": [
+      1,
+      1,
+      1
+    ],
+    "perfMedian": 0.94,
+    "lcpMs": 2947,
+    "cls": 0,
+    "failures": []
+  }
+]
