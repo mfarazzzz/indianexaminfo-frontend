@@ -58,14 +58,30 @@ const merriweather = Merriweather({
 // (calt ccmp dnom frac locl numr pnum tnum | kern mark mkmk). opsz is pinned to its default 14
 // because the shipped slices carry only the wght axis. Licence: SIL OFL 1.1, verbatim in
 // public/fonts/LICENSE-OFL.txt.
-// NOT CHANGED: the CSS variable (--font-inter), display: "swap", the 100–900 weight range the
-// site already uses, and adjustFontFallback (still the default, so "Inter Fallback" keeps its
-// size-adjust metrics and the swap still cannot move text). Hindi still renders from the system
-// fallback exactly as before: no Devanagari was added.
+// NOT CHANGED by L2: the CSS variable (--font-inter), the 100–900 weight range the site
+// already uses, and adjustFontFallback (still the default, so "Inter Fallback" keeps its
+// size-adjust metrics). Hindi still renders from the system fallback exactly as before: no
+// Devanagari was added.
+//
+// L2 (owner batch 14): display "swap" -> "optional". THIS IS THE ONLY CHANGE HERE.
+// WHY. At Lighthouse's mobile viewport (412x823 — a Pixel-sized screen, 52 px wider than the
+// 360 px the earlier audits used) the Inter swap re-wraps text AFTER first paint: one layout
+// shift of 0.1792 / 0.1903 / 0.1945 on the three worst top-20 vacancy pages
+// (/sarkari-naukri/west-bengal-gram-panchayat-sahayak-2026,
+// /sarkari-naukri/gujarat-anganwadi-worker-helper-bharti-2026-ahmedabad,
+// /sarkari-naukri/up-asha-bharti-2026-gorakhpur-division) — over Google's 0.1 limit. Measured,
+// not assumed: forcing --font-inter to Arial removes the shift completely (0 entries), while
+// forcing --font-merriweather to Georgia leaves it identical to four decimals, so
+// Merriweather is innocent and Inter is the cause.
+// WHAT "optional" DOES. Inter is used only if it is ready within the ~100 ms block period; on
+// a cold first visit the body text stays in "Inter Fallback" (Arial, size-adjusted) for the
+// whole page view, and on a repeat visit it comes from cache and is used. No swap, no shift —
+// the trade is a slightly different body face on first visit only. If that trade is ever
+// rejected, revert to "swap": nothing else in the file depends on it.
 const inter = localFont({
   src: "../public/fonts/inter-iei-latin-rupee.woff2",
   variable: "--font-inter",
-  display: "swap",
+  display: "optional",
   weight: "100 900",   // the same variable weight axis the Google face served
 });
 
