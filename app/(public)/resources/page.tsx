@@ -33,9 +33,8 @@ const resources = [
 ];
 
 export default async function ResourcesPage() {
-  // The one rule (lib/hubs/contentHubs): drop hub links that render no record;
-  // plain (non-hub) resources like Exam Pattern stay. Empty hubs reappear here
-  // automatically once they are populated.
+  // The one rule (lib/hubs/contentHubs): drop hub links that render no record.
+  // Empty hubs reappear here automatically once they are populated.
   const visibleResources = await filterHubLinks(resources);
   return (
     <div className="container mx-auto px-4 py-4">
