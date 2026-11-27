@@ -30,14 +30,14 @@ export function KeyDatesStrip({
           {keyDates.map((d, i) => {
             // "Today / Tomorrow / in N days" — derived from the stored date and
             // the IST anchor; null (no badge) for far or past dates.
-            const badge = i === 0 ? relDayLabel(String(d.date), todayISO) : null;
+            const badge = i === 0 && d.state !== "expected" ? relDayLabel(String(d.date), todayISO) : null;
             return (
               <li key={`${d.label}-${i}`} className="flex items-baseline justify-between gap-3 py-1.5">
                 <span className="flex items-center gap-2 min-w-0">
                   <span className="font-mono text-sm font-semibold text-gray-900 shrink-0">{formatDate(String(d.date))}</span>
                   {badge && <span className="exam-date-badge" data-testid="key-date-badge">{badge}</span>}
                 </span>
-                <span className="text-sm text-gray-600 text-right">{d.label}</span>
+                <span className="text-sm text-gray-600 text-right">{d.label}{d.state === "expected" ? " (expected)" : ""}</span>
               </li>
             );
           })}

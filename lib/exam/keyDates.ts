@@ -25,7 +25,8 @@ const isFuture = (date: string, todayISO: string): boolean => date >= todayISO;
  */
 export function pickKeyDates(dates: KeyDate[], todayISO: string, limit = 3): KeyDate[] {
   return (dates ?? [])
-    .filter((d) => d.date && String(d.date).trim() && isFuture(String(d.date), todayISO))
+    .filter((d) => d.date && String(d.date).trim() && isFuture(String(d.date), todayISO)
+      && d.state !== "cancelled" && d.state !== "postponed" && d.state !== "tba")
     .sort((a, b) => String(a.date).localeCompare(String(b.date)))
     .slice(0, limit);
 }

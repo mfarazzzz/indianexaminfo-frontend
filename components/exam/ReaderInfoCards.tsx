@@ -18,6 +18,7 @@
  */
 import type { ExamEntity, ContentPost } from "@/types/exam";
 import { isExpired } from "@/lib/exam/updateFeed";
+import { partitionUpdates } from "@/lib/exam/updates";
 import { sectionHeading } from "@/lib/exam/sectionHeadings";
 
 /** exams.cycle_frequency, stored value → the mock's plain words. Anything
@@ -105,8 +106,8 @@ export function ImportantLinksCard({ exam, contentPosts, todayISO }: ImportantLi
   const site = (exam.officialWebsite ?? "").trim();
   if (site) push("Official website", site);
 
-  for (const p of contentPosts) {
-    if (p.status !== "published" || p.kind === "withdrawn" || isExpired(p, todayISO)) continue;
+  for (const { post: p } of partitionUpdates(contentPosts).active) {
+    if (p.status !== "published" || isExpired(p, todayISO)) continue;
     for (const l of [...(p.quickLinks ?? []), ...(p.attachmentUrls ?? [])]) {
       if (l?.url) push(l.label ?? hostLabel(l.url), l.url);
     }

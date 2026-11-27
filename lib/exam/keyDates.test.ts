@@ -27,6 +27,10 @@ describe("pickKeyDates", () => {
     const out = pickKeyDates([{ label: "Notification", date: "2026-04-01" }, { label: "Applied", date: "2026-03-01" }], today, 2);
     expect(out).toEqual([]);
   });
+  it("does not promote cancelled, postponed or unannounced dates as actionable", () => {
+    const dates = ["cancelled", "postponed", "tba", "expected", "confirmed"].map((state) => ({ label: state, date: "2026-10-25", state }));
+    expect(pickKeyDates(dates, today).map((d) => d.state)).toEqual(["expected", "confirmed"]);
+  });
   it("rows are ascending by date whenever more than one is shown", () => {
     const out = pickKeyDates([
       { label: "Result", date: "2026-12-01" },
