@@ -100,7 +100,7 @@ describe("main page — every date surface resolves to the edition (30 Nov), nev
   });
 
   it("the JobPosting JSON-LD validThrough is the edition deadline", () => {
-    const schema = buildJobPostingSchema({ ...exam, pillar: "government-exam" } as ExamEntity);
+    const schema = buildJobPostingSchema({ ...exam, pillar: "government-exam", verified: true, verifiedAt: "2026-10-01T00:00:00Z" } as ExamEntity, TODAY);
     expect(schema?.validThrough).toBe(EDITION_LAST_DATE);
   });
 

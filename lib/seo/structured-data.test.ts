@@ -1,4 +1,7 @@
-import { describe, it, expect } from "vitest";
+import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
+
+beforeEach(() => { vi.useFakeTimers(); vi.setSystemTime(new Date("2026-06-15T06:00:00Z")); });
+afterEach(() => vi.useRealTimers());
 import {
   buildJobPostingSchema,
   buildSarkariJobPostingSchema,
@@ -31,6 +34,8 @@ function exam(overrides: Partial<ExamEntity> = {}): ExamEntity {
     conductingBody: "Staff Selection Commission",
     officialWebsite: "https://ssc.nic.in",
     status: "registration-open",
+    verified: true,
+    verifiedAt: "2026-06-01T09:00:00Z",
     hasAdmitCard: false,
     hasResult: false,
     hasAnswerKey: false,
@@ -82,16 +87,31 @@ describe("buildJobPostingSchema", () => {
     expect(schema!.totalJobOpenings).toBe(39417);
   });
 
-  it("still emits without an application_end (validThrough omitted) but keeps datePosted", () => {
+  it("refuses a missing application_end instead of advertising a job with no expiry", () => {
     const schema = buildJobPostingSchema(
       exam({
         status: "registration-open",
         dates: [dateRow("Notification Date", "2026-05-15", "notification")],
       }),
     );
-    expect(schema).not.toBeNull();
-    expect(schema!.datePosted).toBe("2026-05-15");
-    expect(schema!.validThrough).toBeUndefined();
+    expect(schema).toBeNull();
+  });
+
+  it.each([
+    { verified: false }, { verifiedAt: null }, { officialWebsite: "" },
+    { pillar: "entrance-exam" as const },
+  ])("refuses missing verification/source or a non-recruitment pillar: %j", (overrides) => {
+    expect(buildJobPostingSchema(exam({ ...overrides, dates: [
+      dateRow("Notification", "2026-05-15", "notification"),
+      dateRow("Last date", "2026-07-10", "application_end"),
+    ] }))).toBeNull();
+  });
+
+  it.each(["2026-06-14", "2026-02-30", "not-a-date"])("refuses stale or invalid expiry %s despite an open override", (deadline) => {
+    expect(buildJobPostingSchema(exam({ status: "active", dates: [
+      dateRow("Notification", "2026-05-15", "notification"),
+      dateRow("Last date", deadline, "application_end"),
+    ] }))).toBeNull();
   });
 
   it("returns null when open but no notification date resolves (datePosted is REQUIRED)", () => {

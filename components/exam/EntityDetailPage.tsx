@@ -471,7 +471,7 @@ export async function EntityDetailPage({ exam, breadcrumbs, contentType, edition
   // JobPosting only when the recruitment is genuinely open AND datePosted resolves;
   // the builder returns null otherwise so we emit no (invalid/stale) markup.
   if (exam.pillar === "government-exam") {
-    const jobPosting = buildJobPostingSchema(exam);
+    const jobPosting = buildJobPostingSchema(exam, todayISO);
     if (jobPosting) schemas.push(jobPosting);
   }
   // HowTo markup removed (owner batch 2, Phase B): Google retired HowTo rich results.
@@ -555,8 +555,8 @@ export async function EntityDetailPage({ exam, breadcrumbs, contentType, edition
                 placeholder. MAIN PAGE ONLY. */}
             {!contentType && (() => {
               const v = getExamVerification(exam);
-              const links: AttestedLink[] = contentPosts.flatMap(
-                (p) => [...(p.quickLinks ?? []), ...(p.attachmentUrls ?? [])].map((l) => ({ label: l.label, url: l.url })),
+              const links: AttestedLink[] = activeUpdates.flatMap(
+                ({ post: p }) => [...(p.quickLinks ?? []), ...(p.attachmentUrls ?? [])].map((l) => ({ label: l.label, url: l.url })),
               );
               return (
                 <>

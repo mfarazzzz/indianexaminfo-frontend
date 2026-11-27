@@ -145,23 +145,31 @@ const OPEN_FOR_APPLICATION: ReadonlySet<ExamStatus> = new Set<ExamStatus>([
 
 /**
  * JobPosting for a government-exam entity page. Returns null (emit NO markup) unless
- * BOTH hold — because for Google Jobs an incomplete or stale JobPosting is worse
+ * all safety gates hold — an incomplete or stale JobPosting is worse
  * than none:
  *   (a) the recruitment is open for applications (derived status), and
- *   (b) datePosted (REQUIRED by Google) resolves to a real notification date.
- * validThrough (the application close date) is added whenever one exists — it is how
- * an open posting later expires, so omitting it leaves the job looking open forever.
+ *   (b) notification and closing dates exist and the deadline has not passed;
+ *   (c) the editor verified the record and supplied its official source.
+ * validThrough is mandatory here so missing expiry data cannot describe an evergreen job.
  * Both dates resolve through the shared by-type resolver (findDateByType) — the same
  * rule pickDisplayDate uses — never a second resolver and never a raw label string
  * (the old bug: `label === "Notification"` matched only 34/101 and "Application End"
  * matched 0/101, so validThrough was empty on every page).
  */
-export function buildJobPostingSchema(exam: ExamEntity) {
-  if (!OPEN_FOR_APPLICATION.has(exam.status)) return null;
+export function buildJobPostingSchema(exam: ExamEntity, todayISO = new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Kolkata" })) {
+  if (exam.pillar !== "government-exam" || !OPEN_FOR_APPLICATION.has(exam.status)) return null;
+  if (exam.verified !== true || !exam.verifiedAt || !exam.officialWebsite?.trim()) return null;
 
   const datePosted = findDateByType(exam.dates, ["notification"])?.date;
-  if (!datePosted) return null; // REQUIRED field unresolvable → no markup.
   const validThrough = findDateByType(exam.dates, ["application_end"])?.date;
+  const validDay = (day: string | undefined): day is string => {
+    if (!day || !/^\d{4}-\d{2}-\d{2}$/.test(day)) return false;
+    const parsed = new Date(`${day}T00:00:00Z`);
+    return Number.isFinite(parsed.getTime()) && parsed.toISOString().slice(0, 10) === day;
+  };
+  if (!validDay(datePosted) || !validDay(validThrough) || datePosted > todayISO || validThrough < todayISO || datePosted > validThrough) return null;
+  const applicationStart = findDateByType(exam.dates, ["application_start"])?.date;
+  if (applicationStart && (!validDay(applicationStart) || applicationStart > todayISO)) return null;
 
   return {
     "@context": "https://schema.org",
@@ -182,7 +190,7 @@ export function buildJobPostingSchema(exam: ExamEntity) {
     },
     employmentType: "FULL_TIME",
     datePosted,
-    ...(validThrough && { validThrough }),
+    validThrough,
     ...(exam.vacancy && { totalJobOpenings: exam.vacancy }),
     applicantLocationRequirements: {
       "@type": "Country",
