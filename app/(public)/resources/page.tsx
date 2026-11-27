@@ -4,7 +4,7 @@ import { Breadcrumb } from "@/components/layout/Breadcrumb";
 import { buildExamMetadata } from "@/lib/seo/metadata";
 import { siteConfig } from "@/config/site";
 import { filterHubLinks } from "@/lib/hubs/contentHubs";
-import { BookOpen, ClipboardList, Award, Calculator, Download, ScrollText } from "lucide-react";
+import { BookOpen, ClipboardList, Award, Download, ScrollText } from "lucide-react";
 
 export const revalidate = 86400; // 1 day — this page is mostly static
 
@@ -22,13 +22,13 @@ export const metadata: Metadata = buildExamMetadata({
 // eligibility, selection process, salary or counselling (checked across app/, components/, lib/,
 // config/ and the route tree), and those facts live INSIDE each vacancy page, not on a page of
 // their own. Rather than invent five new pages, the cards are gone; they come back the day a real
-// destination exists. The remaining six all resolve to a real listing.
+// destination exists. Cut Off was also removed because /results is a results hub, not a cutoff
+// page. The remaining five all resolve to a real listing.
 const resources = [
   { label: "Syllabus", description: "Subject-wise syllabus for all major exams", href: "/syllabus", icon: BookOpen, color: "bg-blue-50 text-blue-600 border-blue-200" },
   { label: "Previous Papers", description: "Year-wise question papers with solutions", href: "/previous-papers", icon: ScrollText, color: "bg-purple-50 text-purple-600 border-purple-200" },
   { label: "Mock Tests", description: "Free online mock tests for practice", href: "/mock-test", icon: ClipboardList, color: "bg-teal-50 text-teal-600 border-teal-200" },
   { label: "Study Material", description: "Notes, PDFs, and video resources", href: "/study-material", icon: Download, color: "bg-emerald-50 text-emerald-600 border-emerald-200" },
-  { label: "Cut Off", description: "Category-wise cutoff marks and trends", href: "/results", icon: Calculator, color: "bg-rose-50 text-rose-600 border-rose-200" },
   { label: "Preparation Strategy", description: "Expert tips, study plans, toppers' advice", href: "/blog/exam-prep", icon: Award, color: "bg-orange-50 text-orange-600 border-orange-200" },
 ];
 
