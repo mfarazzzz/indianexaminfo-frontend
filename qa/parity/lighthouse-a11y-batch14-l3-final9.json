@@ -1,0 +1,137 @@
+[
+  {
+    "path": "/sarkari-naukri/up-swasthya-vibhag-ambulance-driver-2026",
+    "url": "http://localhost:3002/sarkari-naukri/up-swasthya-vibhag-ambulance-driver-2026",
+    "n": 3,
+    "a11yMedian": 1,
+    "a11yRuns": [
+      1,
+      1,
+      1
+    ],
+    "perfMedian": 0.77,
+    "lcpMs": 3588,
+    "cls": 0,
+    "failures": []
+  },
+  {
+    "path": "/sarkari-naukri/bihar-mgnrega-rozgar-sewak-2026",
+    "url": "http://localhost:3002/sarkari-naukri/bihar-mgnrega-rozgar-sewak-2026",
+    "n": 3,
+    "a11yMedian": 1,
+    "a11yRuns": [
+      1,
+      1,
+      1
+    ],
+    "perfMedian": 0.73,
+    "lcpMs": 3663,
+    "cls": 0,
+    "failures": []
+  },
+  {
+    "path": "/sarkari-naukri/rajasthan-health-dept-radiographer-2026",
+    "url": "http://localhost:3002/sarkari-naukri/rajasthan-health-dept-radiographer-2026",
+    "n": 3,
+    "a11yMedian": 1,
+    "a11yRuns": [
+      1,
+      1,
+      1
+    ],
+    "perfMedian": 0.76,
+    "lcpMs": 3598,
+    "cls": 0,
+    "failures": []
+  },
+  {
+    "path": "/sarkari-naukri/west-bengal-gram-panchayat-sahayak-2026",
+    "url": "http://localhost:3002/sarkari-naukri/west-bengal-gram-panchayat-sahayak-2026",
+    "n": 3,
+    "a11yMedian": 1,
+    "a11yRuns": [
+      1,
+      1,
+      1
+    ],
+    "perfMedian": 0.76,
+    "lcpMs": 3473,
+    "cls": 0,
+    "failures": []
+  },
+  {
+    "path": "/sarkari-naukri/gujarat-anganwadi-worker-helper-bharti-2026-ahmedabad",
+    "url": "http://localhost:3002/sarkari-naukri/gujarat-anganwadi-worker-helper-bharti-2026-ahmedabad",
+    "n": 3,
+    "a11yMedian": 1,
+    "a11yRuns": [
+      1,
+      1,
+      1
+    ],
+    "perfMedian": 0.8,
+    "lcpMs": 3425,
+    "cls": 0,
+    "failures": []
+  },
+  {
+    "path": "/sarkari-naukri/up-nagar-nigam-safai-karmi-2026-kanpur",
+    "url": "http://localhost:3002/sarkari-naukri/up-nagar-nigam-safai-karmi-2026-kanpur",
+    "n": 3,
+    "a11yMedian": 1,
+    "a11yRuns": [
+      1,
+      1,
+      1
+    ],
+    "perfMedian": 0.81,
+    "lcpMs": 3375,
+    "cls": 0,
+    "failures": []
+  },
+  {
+    "path": "/sarkari-naukri/up-nagar-nigam-safai-karmi-2026-lucknow",
+    "url": "http://localhost:3002/sarkari-naukri/up-nagar-nigam-safai-karmi-2026-lucknow",
+    "n": 3,
+    "a11yMedian": 1,
+    "a11yRuns": [
+      1,
+      1,
+      1
+    ],
+    "perfMedian": 0.89,
+    "lcpMs": 3126,
+    "cls": 0,
+    "failures": []
+  },
+  {
+    "path": "/sarkari-naukri/up-asha-bharti-2026-gorakhpur-division",
+    "url": "http://localhost:3002/sarkari-naukri/up-asha-bharti-2026-gorakhpur-division",
+    "n": 3,
+    "a11yMedian": 1,
+    "a11yRuns": [
+      1,
+      1,
+      1
+    ],
+    "perfMedian": 0.78,
+    "lcpMs": 3351,
+    "cls": 0,
+    "failures": []
+  },
+  {
+    "path": "/sarkari-naukri/up-gramin-dak-sevak-2026-kanpur-division",
+    "url": "http://localhost:3002/sarkari-naukri/up-gramin-dak-sevak-2026-kanpur-division",
+    "n": 3,
+    "a11yMedian": 1,
+    "a11yRuns": [
+      1,
+      1,
+      1
+    ],
+    "perfMedian": 0.93,
+    "lcpMs": 3121,
+    "cls": 0,
+    "failures": []
+  }
+]

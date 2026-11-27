@@ -1,0 +1,10328 @@
+[
+ {
+  "path": "/sarkari-naukri/up-swasthya-vibhag-ambulance-driver-2026",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 30,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ],
+    "groups44": [
+     {
+      "key": "a|\"Skip to main content\"",
+      "w": 1,
+      "h": 1,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Contact\"",
+      "w": 45,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Disclaimer\"",
+      "w": 60,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Browse every vacancy, 20 to a page\"",
+      "w": 224,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"SSC Jobs\"",
+      "w": 58,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Banking Jobs\"",
+      "w": 78,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Railway Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Defence Jobs\"",
+      "w": 79,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"State Jobs\"",
+      "w": 61,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Govt Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"JEE Main\"",
+      "w": 55,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"NEET UG\"",
+      "w": 57,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"CAT\"",
+      "w": 25,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Admit Card\"",
+      "w": 65,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Results\"",
+      "w": 43,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Syllabus\"",
+      "w": 49,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"About Us\"",
+      "w": 53,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Privacy Policy\"",
+      "w": 81,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Blog\"",
+      "w": 26,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Join WhatsApp Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Join Telegram Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Privacy\"",
+      "w": 42,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"About\"",
+      "w": 34,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"More jobs in uttar pradesh\"",
+      "w": 185,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"More Driver Recruitment\"",
+      "w": 164,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Government Jobs\"",
+      "w": 140,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Home\"",
+      "w": 40,
+      "h": 20,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Facebook\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"WhatsApp\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Telegram\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Search\"",
+      "w": 34,
+      "h": 34,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"IndianExamInfo\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "button|\"Toggle menu\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     }
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,3,3,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  },
+  "hitboxes": [
+   {
+    "name": "header search",
+    "found": true,
+    "rect": [
+     34,
+     34
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     260,
+     42,
+     303,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "button[Toggle menu]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "header menu",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     304,
+     42,
+     347,
+     85
+    ],
+    "stoppedOn": {
+     "left": "a[Search]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "logo",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     12,
+     42,
+     55,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Facebook",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     10,
+     377,
+     53,
+     421
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "a[WhatsApp]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social WhatsApp",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     54,
+     377,
+     97,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Facebook]",
+     "right": "a[Telegram]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Telegram",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     98,
+     377,
+     141,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[WhatsApp]",
+     "right": "a[YouTube]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social YouTube",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     142,
+     377,
+     185,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Telegram]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Privacy",
+    "found": true,
+    "rect": [
+     42,
+     16
+    ],
+    "effective": [
+     51,
+     45
+    ],
+    "box": [
+     61,
+     753,
+     111,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Contact",
+    "found": true,
+    "rect": [
+     45,
+     16
+    ],
+    "effective": [
+     53,
+     45
+    ],
+    "box": [
+     196,
+     753,
+     248,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   }
+  ]
+ },
+ {
+  "path": "/sarkari-naukri/bihar-mgnrega-rozgar-sewak-2026",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 30,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ],
+    "groups44": [
+     {
+      "key": "a|\"Skip to main content\"",
+      "w": 1,
+      "h": 1,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Contact\"",
+      "w": 45,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Disclaimer\"",
+      "w": 60,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Browse every vacancy, 20 to a page\"",
+      "w": 224,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"SSC Jobs\"",
+      "w": 58,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Banking Jobs\"",
+      "w": 78,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Railway Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Defence Jobs\"",
+      "w": 79,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"State Jobs\"",
+      "w": 61,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Govt Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"JEE Main\"",
+      "w": 55,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"NEET UG\"",
+      "w": 57,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"CAT\"",
+      "w": 25,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Admit Card\"",
+      "w": 65,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Results\"",
+      "w": 43,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Syllabus\"",
+      "w": 49,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"About Us\"",
+      "w": 53,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Privacy Policy\"",
+      "w": 81,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Blog\"",
+      "w": 26,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Join WhatsApp Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Join Telegram Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Privacy\"",
+      "w": 42,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"About\"",
+      "w": 34,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"More jobs in bihar\"",
+      "w": 127,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"More Panchayat Jobs\"",
+      "w": 146,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Government Jobs\"",
+      "w": 140,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Home\"",
+      "w": 40,
+      "h": 20,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Facebook\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"WhatsApp\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Telegram\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Search\"",
+      "w": 34,
+      "h": 34,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"IndianExamInfo\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "button|\"Toggle menu\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     }
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,3,3,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  },
+  "hitboxes": [
+   {
+    "name": "header search",
+    "found": true,
+    "rect": [
+     34,
+     34
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     260,
+     42,
+     303,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "button[Toggle menu]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "header menu",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     304,
+     42,
+     347,
+     85
+    ],
+    "stoppedOn": {
+     "left": "a[Search]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "logo",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     12,
+     42,
+     55,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Facebook",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     10,
+     377,
+     53,
+     421
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "a[WhatsApp]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social WhatsApp",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     54,
+     377,
+     97,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Facebook]",
+     "right": "a[Telegram]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Telegram",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     98,
+     377,
+     141,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[WhatsApp]",
+     "right": "a[YouTube]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social YouTube",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     142,
+     377,
+     185,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Telegram]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Privacy",
+    "found": true,
+    "rect": [
+     42,
+     16
+    ],
+    "effective": [
+     51,
+     45
+    ],
+    "box": [
+     61,
+     753,
+     111,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Contact",
+    "found": true,
+    "rect": [
+     45,
+     16
+    ],
+    "effective": [
+     53,
+     45
+    ],
+    "box": [
+     196,
+     753,
+     248,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   }
+  ]
+ },
+ {
+  "path": "/sarkari-naukri/rajasthan-health-dept-radiographer-2026",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 30,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ],
+    "groups44": [
+     {
+      "key": "a|\"Skip to main content\"",
+      "w": 1,
+      "h": 1,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Contact\"",
+      "w": 45,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Disclaimer\"",
+      "w": 60,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Browse every vacancy, 20 to a page\"",
+      "w": 224,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"SSC Jobs\"",
+      "w": 58,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Banking Jobs\"",
+      "w": 78,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Railway Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Defence Jobs\"",
+      "w": 79,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"State Jobs\"",
+      "w": 61,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Govt Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"JEE Main\"",
+      "w": 55,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"NEET UG\"",
+      "w": 57,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"CAT\"",
+      "w": 25,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Admit Card\"",
+      "w": 65,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Results\"",
+      "w": 43,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Syllabus\"",
+      "w": 49,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"About Us\"",
+      "w": 53,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Privacy Policy\"",
+      "w": 81,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Blog\"",
+      "w": 26,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Join WhatsApp Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Join Telegram Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Privacy\"",
+      "w": 42,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"About\"",
+      "w": 34,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"More jobs in rajasthan\"",
+      "w": 159,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"More Hospital & Health Jobs\"",
+      "w": 191,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Government Jobs\"",
+      "w": 140,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Home\"",
+      "w": 40,
+      "h": 20,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Facebook\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"WhatsApp\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Telegram\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Search\"",
+      "w": 34,
+      "h": 34,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"IndianExamInfo\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "button|\"Toggle menu\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     }
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,3,3,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  },
+  "hitboxes": [
+   {
+    "name": "header search",
+    "found": true,
+    "rect": [
+     34,
+     34
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     260,
+     42,
+     303,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "button[Toggle menu]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "header menu",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     304,
+     42,
+     347,
+     85
+    ],
+    "stoppedOn": {
+     "left": "a[Search]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "logo",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     12,
+     42,
+     55,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Facebook",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     10,
+     377,
+     53,
+     421
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "a[WhatsApp]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social WhatsApp",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     54,
+     377,
+     97,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Facebook]",
+     "right": "a[Telegram]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Telegram",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     98,
+     377,
+     141,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[WhatsApp]",
+     "right": "a[YouTube]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social YouTube",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     142,
+     377,
+     185,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Telegram]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Privacy",
+    "found": true,
+    "rect": [
+     42,
+     16
+    ],
+    "effective": [
+     51,
+     45
+    ],
+    "box": [
+     61,
+     753,
+     111,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Contact",
+    "found": true,
+    "rect": [
+     45,
+     16
+    ],
+    "effective": [
+     53,
+     45
+    ],
+    "box": [
+     196,
+     753,
+     248,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   }
+  ]
+ },
+ {
+  "path": "/sarkari-naukri/west-bengal-gram-panchayat-sahayak-2026",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 30,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ],
+    "groups44": [
+     {
+      "key": "a|\"Skip to main content\"",
+      "w": 1,
+      "h": 1,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Contact\"",
+      "w": 45,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Disclaimer\"",
+      "w": 60,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Browse every vacancy, 20 to a page\"",
+      "w": 224,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"SSC Jobs\"",
+      "w": 58,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Banking Jobs\"",
+      "w": 78,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Railway Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Defence Jobs\"",
+      "w": 79,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"State Jobs\"",
+      "w": 61,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Govt Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"JEE Main\"",
+      "w": 55,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"NEET UG\"",
+      "w": 57,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"CAT\"",
+      "w": 25,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Admit Card\"",
+      "w": 65,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Results\"",
+      "w": 43,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Syllabus\"",
+      "w": 49,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"About Us\"",
+      "w": 53,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Privacy Policy\"",
+      "w": 81,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Blog\"",
+      "w": 26,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Join WhatsApp Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Join Telegram Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Privacy\"",
+      "w": 42,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"About\"",
+      "w": 34,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"More jobs in west bengal\"",
+      "w": 177,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"More Panchayat Jobs\"",
+      "w": 146,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Government Jobs\"",
+      "w": 140,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Home\"",
+      "w": 40,
+      "h": 20,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Facebook\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"WhatsApp\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Telegram\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Search\"",
+      "w": 34,
+      "h": 34,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"IndianExamInfo\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "button|\"Toggle menu\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     }
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,3,3,3,3,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  },
+  "hitboxes": [
+   {
+    "name": "header search",
+    "found": true,
+    "rect": [
+     34,
+     34
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     260,
+     42,
+     303,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "button[Toggle menu]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "header menu",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     304,
+     42,
+     347,
+     85
+    ],
+    "stoppedOn": {
+     "left": "a[Search]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "logo",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     12,
+     42,
+     55,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Facebook",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     10,
+     377,
+     53,
+     421
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "a[WhatsApp]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social WhatsApp",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     54,
+     377,
+     97,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Facebook]",
+     "right": "a[Telegram]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Telegram",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     98,
+     377,
+     141,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[WhatsApp]",
+     "right": "a[YouTube]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social YouTube",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     142,
+     377,
+     185,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Telegram]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Privacy",
+    "found": true,
+    "rect": [
+     42,
+     16
+    ],
+    "effective": [
+     51,
+     45
+    ],
+    "box": [
+     61,
+     753,
+     111,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Contact",
+    "found": true,
+    "rect": [
+     45,
+     16
+    ],
+    "effective": [
+     53,
+     45
+    ],
+    "box": [
+     196,
+     753,
+     248,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   }
+  ]
+ },
+ {
+  "path": "/sarkari-naukri/gujarat-anganwadi-worker-helper-bharti-2026-ahmedabad",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 30,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ],
+    "groups44": [
+     {
+      "key": "a|\"Skip to main content\"",
+      "w": 1,
+      "h": 1,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Contact\"",
+      "w": 45,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Disclaimer\"",
+      "w": 60,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Browse every vacancy, 20 to a page\"",
+      "w": 224,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"SSC Jobs\"",
+      "w": 58,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Banking Jobs\"",
+      "w": 78,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Railway Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Defence Jobs\"",
+      "w": 79,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"State Jobs\"",
+      "w": 61,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Govt Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"JEE Main\"",
+      "w": 55,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"NEET UG\"",
+      "w": 57,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"CAT\"",
+      "w": 25,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Admit Card\"",
+      "w": 65,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Results\"",
+      "w": 43,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Syllabus\"",
+      "w": 49,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"About Us\"",
+      "w": 53,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Privacy Policy\"",
+      "w": 81,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Blog\"",
+      "w": 26,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Join WhatsApp Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Join Telegram Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Privacy\"",
+      "w": 42,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"About\"",
+      "w": 34,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"More jobs in gujarat\"",
+      "w": 141,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"More Anganwadi Recruitment\"",
+      "w": 198,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Government Jobs\"",
+      "w": 140,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Home\"",
+      "w": 40,
+      "h": 20,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Facebook\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"WhatsApp\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Telegram\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Search\"",
+      "w": 34,
+      "h": 34,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"IndianExamInfo\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "button|\"Toggle menu\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     }
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,3,3,3,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  },
+  "hitboxes": [
+   {
+    "name": "header search",
+    "found": true,
+    "rect": [
+     34,
+     34
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     260,
+     42,
+     303,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "button[Toggle menu]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "header menu",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     304,
+     42,
+     347,
+     85
+    ],
+    "stoppedOn": {
+     "left": "a[Search]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "logo",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     12,
+     42,
+     55,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Facebook",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     10,
+     377,
+     53,
+     421
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "a[WhatsApp]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social WhatsApp",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     54,
+     377,
+     97,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Facebook]",
+     "right": "a[Telegram]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Telegram",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     98,
+     377,
+     141,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[WhatsApp]",
+     "right": "a[YouTube]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social YouTube",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     142,
+     377,
+     185,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Telegram]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Privacy",
+    "found": true,
+    "rect": [
+     42,
+     16
+    ],
+    "effective": [
+     51,
+     45
+    ],
+    "box": [
+     61,
+     753,
+     111,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Contact",
+    "found": true,
+    "rect": [
+     45,
+     16
+    ],
+    "effective": [
+     53,
+     45
+    ],
+    "box": [
+     196,
+     753,
+     248,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   }
+  ]
+ },
+ {
+  "path": "/sarkari-naukri/up-nagar-nigam-safai-karmi-2026-kanpur",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 30,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ],
+    "groups44": [
+     {
+      "key": "a|\"Skip to main content\"",
+      "w": 1,
+      "h": 1,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Contact\"",
+      "w": 45,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Disclaimer\"",
+      "w": 60,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Browse every vacancy, 20 to a page\"",
+      "w": 224,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"SSC Jobs\"",
+      "w": 58,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Banking Jobs\"",
+      "w": 78,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Railway Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Defence Jobs\"",
+      "w": 79,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"State Jobs\"",
+      "w": 61,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Govt Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"JEE Main\"",
+      "w": 55,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"NEET UG\"",
+      "w": 57,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"CAT\"",
+      "w": 25,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Admit Card\"",
+      "w": 65,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Results\"",
+      "w": 43,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Syllabus\"",
+      "w": 49,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"About Us\"",
+      "w": 53,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Privacy Policy\"",
+      "w": 81,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Blog\"",
+      "w": 26,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Join WhatsApp Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Join Telegram Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Privacy\"",
+      "w": 42,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"About\"",
+      "w": 34,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"More jobs in uttar pradesh\"",
+      "w": 185,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"More Municipal Corporation Jobs\"",
+      "w": 222,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Government Jobs\"",
+      "w": 140,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Home\"",
+      "w": 40,
+      "h": 20,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Facebook\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"WhatsApp\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Telegram\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Search\"",
+      "w": 34,
+      "h": 34,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"IndianExamInfo\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "button|\"Toggle menu\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     }
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,3,3,3,3,3,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  },
+  "hitboxes": [
+   {
+    "name": "header search",
+    "found": true,
+    "rect": [
+     34,
+     34
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     260,
+     42,
+     303,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "button[Toggle menu]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "header menu",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     304,
+     42,
+     347,
+     85
+    ],
+    "stoppedOn": {
+     "left": "a[Search]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "logo",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     12,
+     42,
+     55,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Facebook",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     10,
+     377,
+     53,
+     421
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "a[WhatsApp]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social WhatsApp",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     54,
+     377,
+     97,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Facebook]",
+     "right": "a[Telegram]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Telegram",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     98,
+     377,
+     141,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[WhatsApp]",
+     "right": "a[YouTube]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social YouTube",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     142,
+     377,
+     185,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Telegram]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Privacy",
+    "found": true,
+    "rect": [
+     42,
+     16
+    ],
+    "effective": [
+     51,
+     45
+    ],
+    "box": [
+     61,
+     753,
+     111,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Contact",
+    "found": true,
+    "rect": [
+     45,
+     16
+    ],
+    "effective": [
+     53,
+     45
+    ],
+    "box": [
+     196,
+     753,
+     248,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   }
+  ]
+ },
+ {
+  "path": "/sarkari-naukri/up-nagar-nigam-safai-karmi-2026-lucknow",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 30,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ],
+    "groups44": [
+     {
+      "key": "a|\"Skip to main content\"",
+      "w": 1,
+      "h": 1,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Contact\"",
+      "w": 45,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Disclaimer\"",
+      "w": 60,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Browse every vacancy, 20 to a page\"",
+      "w": 224,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"SSC Jobs\"",
+      "w": 58,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Banking Jobs\"",
+      "w": 78,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Railway Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Defence Jobs\"",
+      "w": 79,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"State Jobs\"",
+      "w": 61,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Govt Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"JEE Main\"",
+      "w": 55,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"NEET UG\"",
+      "w": 57,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"CAT\"",
+      "w": 25,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Admit Card\"",
+      "w": 65,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Results\"",
+      "w": 43,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Syllabus\"",
+      "w": 49,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"About Us\"",
+      "w": 53,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Privacy Policy\"",
+      "w": 81,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Blog\"",
+      "w": 26,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Join WhatsApp Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Join Telegram Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Privacy\"",
+      "w": 42,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"About\"",
+      "w": 34,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"More jobs in uttar pradesh\"",
+      "w": 185,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"More Municipal Corporation Jobs\"",
+      "w": 222,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Government Jobs\"",
+      "w": 140,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Home\"",
+      "w": 40,
+      "h": 20,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Facebook\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"WhatsApp\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Telegram\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Search\"",
+      "w": 34,
+      "h": 34,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"IndianExamInfo\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "button|\"Toggle menu\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     }
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,3,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  },
+  "hitboxes": [
+   {
+    "name": "header search",
+    "found": true,
+    "rect": [
+     34,
+     34
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     260,
+     42,
+     303,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "button[Toggle menu]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "header menu",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     304,
+     42,
+     347,
+     85
+    ],
+    "stoppedOn": {
+     "left": "a[Search]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "logo",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     12,
+     42,
+     55,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Facebook",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     10,
+     377,
+     53,
+     421
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "a[WhatsApp]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social WhatsApp",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     54,
+     377,
+     97,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Facebook]",
+     "right": "a[Telegram]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Telegram",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     98,
+     377,
+     141,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[WhatsApp]",
+     "right": "a[YouTube]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social YouTube",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     142,
+     377,
+     185,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Telegram]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Privacy",
+    "found": true,
+    "rect": [
+     42,
+     16
+    ],
+    "effective": [
+     51,
+     45
+    ],
+    "box": [
+     61,
+     753,
+     111,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Contact",
+    "found": true,
+    "rect": [
+     45,
+     16
+    ],
+    "effective": [
+     53,
+     45
+    ],
+    "box": [
+     196,
+     753,
+     248,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   }
+  ]
+ },
+ {
+  "path": "/sarkari-naukri/uttarakhand-anganwadi-bharti-2026-haridwar",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 30,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ],
+    "groups44": [
+     {
+      "key": "a|\"Skip to main content\"",
+      "w": 1,
+      "h": 1,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Contact\"",
+      "w": 45,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Disclaimer\"",
+      "w": 60,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Browse every vacancy, 20 to a page\"",
+      "w": 224,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"SSC Jobs\"",
+      "w": 58,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Banking Jobs\"",
+      "w": 78,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Railway Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Defence Jobs\"",
+      "w": 79,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"State Jobs\"",
+      "w": 61,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Govt Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"JEE Main\"",
+      "w": 55,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"NEET UG\"",
+      "w": 57,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"CAT\"",
+      "w": 25,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Admit Card\"",
+      "w": 65,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Results\"",
+      "w": 43,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Syllabus\"",
+      "w": 49,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"About Us\"",
+      "w": 53,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Privacy Policy\"",
+      "w": 81,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Blog\"",
+      "w": 26,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Join WhatsApp Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Join Telegram Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Privacy\"",
+      "w": 42,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"About\"",
+      "w": 34,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"More jobs in uttarakhand\"",
+      "w": 174,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"More Anganwadi Recruitment\"",
+      "w": 198,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Government Jobs\"",
+      "w": 140,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Home\"",
+      "w": 40,
+      "h": 20,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Facebook\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"WhatsApp\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Telegram\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Search\"",
+      "w": 34,
+      "h": 34,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"IndianExamInfo\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "button|\"Toggle menu\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     }
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  },
+  "hitboxes": [
+   {
+    "name": "header search",
+    "found": true,
+    "rect": [
+     34,
+     34
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     260,
+     42,
+     303,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "button[Toggle menu]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "header menu",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     304,
+     42,
+     347,
+     85
+    ],
+    "stoppedOn": {
+     "left": "a[Search]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "logo",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     12,
+     42,
+     55,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Facebook",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     10,
+     377,
+     53,
+     421
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "a[WhatsApp]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social WhatsApp",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     54,
+     377,
+     97,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Facebook]",
+     "right": "a[Telegram]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Telegram",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     98,
+     377,
+     141,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[WhatsApp]",
+     "right": "a[YouTube]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social YouTube",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     142,
+     377,
+     185,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Telegram]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Privacy",
+    "found": true,
+    "rect": [
+     42,
+     16
+    ],
+    "effective": [
+     51,
+     45
+    ],
+    "box": [
+     61,
+     753,
+     111,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Contact",
+    "found": true,
+    "rect": [
+     45,
+     16
+    ],
+    "effective": [
+     53,
+     45
+    ],
+    "box": [
+     196,
+     753,
+     248,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   }
+  ]
+ },
+ {
+  "path": "/sarkari-naukri/jharkhand-forest-guard-2026",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 42,
+    "under44": 36,
+    "under24": 29,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ],
+    "groups44": [
+     {
+      "key": "a|\"Skip to main content\"",
+      "w": 1,
+      "h": 1,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Contact\"",
+      "w": 45,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Disclaimer\"",
+      "w": 60,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Browse every vacancy, 20 to a page\"",
+      "w": 224,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"SSC Jobs\"",
+      "w": 58,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Banking Jobs\"",
+      "w": 78,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Railway Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Defence Jobs\"",
+      "w": 79,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"State Jobs\"",
+      "w": 61,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Govt Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"JEE Main\"",
+      "w": 55,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"NEET UG\"",
+      "w": 57,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"CAT\"",
+      "w": 25,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Admit Card\"",
+      "w": 65,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Results\"",
+      "w": 43,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Syllabus\"",
+      "w": 49,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"About Us\"",
+      "w": 53,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Privacy Policy\"",
+      "w": 81,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Blog\"",
+      "w": 26,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Join WhatsApp Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Join Telegram Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Privacy\"",
+      "w": 42,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"About\"",
+      "w": 34,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"More Forest Department Jobs\"",
+      "w": 201,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Government Jobs\"",
+      "w": 140,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Home\"",
+      "w": 40,
+      "h": 20,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Facebook\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"WhatsApp\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Telegram\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Search\"",
+      "w": 34,
+      "h": 34,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"IndianExamInfo\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "button|\"Toggle menu\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     }
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 63,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,3,3,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  },
+  "hitboxes": [
+   {
+    "name": "header search",
+    "found": true,
+    "rect": [
+     34,
+     34
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     260,
+     42,
+     303,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "button[Toggle menu]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "header menu",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     304,
+     42,
+     347,
+     85
+    ],
+    "stoppedOn": {
+     "left": "a[Search]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "logo",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     12,
+     42,
+     55,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Facebook",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     10,
+     377,
+     53,
+     421
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "a[WhatsApp]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social WhatsApp",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     54,
+     377,
+     97,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Facebook]",
+     "right": "a[Telegram]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Telegram",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     98,
+     377,
+     141,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[WhatsApp]",
+     "right": "a[YouTube]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social YouTube",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     142,
+     377,
+     185,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Telegram]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Privacy",
+    "found": true,
+    "rect": [
+     42,
+     16
+    ],
+    "effective": [
+     51,
+     45
+    ],
+    "box": [
+     61,
+     753,
+     111,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Contact",
+    "found": true,
+    "rect": [
+     45,
+     16
+    ],
+    "effective": [
+     53,
+     45
+    ],
+    "box": [
+     196,
+     753,
+     248,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   }
+  ]
+ },
+ {
+  "path": "/sarkari-naukri/chhattisgarh-mitanin-asha-bharti-2026-raipur",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 29,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ],
+    "groups44": [
+     {
+      "key": "a|\"Skip to main content\"",
+      "w": 1,
+      "h": 1,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Contact\"",
+      "w": 45,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Disclaimer\"",
+      "w": 60,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Browse every vacancy, 20 to a page\"",
+      "w": 224,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"SSC Jobs\"",
+      "w": 58,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Banking Jobs\"",
+      "w": 78,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Railway Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Defence Jobs\"",
+      "w": 79,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"State Jobs\"",
+      "w": 61,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Govt Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"JEE Main\"",
+      "w": 55,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"NEET UG\"",
+      "w": 57,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"CAT\"",
+      "w": 25,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Admit Card\"",
+      "w": 65,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Results\"",
+      "w": 43,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Syllabus\"",
+      "w": 49,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"About Us\"",
+      "w": 53,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Privacy Policy\"",
+      "w": 81,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Blog\"",
+      "w": 26,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Join WhatsApp Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Join Telegram Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Privacy\"",
+      "w": 42,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"About\"",
+      "w": 34,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"More jobs in chhattisgarh\"",
+      "w": 177,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Government Jobs\"",
+      "w": 140,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Home\"",
+      "w": 40,
+      "h": 20,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Facebook\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"WhatsApp\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Telegram\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Search\"",
+      "w": 34,
+      "h": 34,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"IndianExamInfo\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "button|\"Toggle menu\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"More ASHA / NHM (National Health M\"",
+      "w": 238,
+      "h": 37,
+      "n": 1,
+      "prose": true
+     }
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,3,3,3,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  },
+  "hitboxes": [
+   {
+    "name": "header search",
+    "found": true,
+    "rect": [
+     34,
+     34
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     260,
+     42,
+     303,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "button[Toggle menu]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "header menu",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     304,
+     42,
+     347,
+     85
+    ],
+    "stoppedOn": {
+     "left": "a[Search]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "logo",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     12,
+     42,
+     55,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Facebook",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     10,
+     377,
+     53,
+     421
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "a[WhatsApp]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social WhatsApp",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     54,
+     377,
+     97,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Facebook]",
+     "right": "a[Telegram]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Telegram",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     98,
+     377,
+     141,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[WhatsApp]",
+     "right": "a[YouTube]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social YouTube",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     142,
+     377,
+     185,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Telegram]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Privacy",
+    "found": true,
+    "rect": [
+     42,
+     16
+    ],
+    "effective": [
+     51,
+     45
+    ],
+    "box": [
+     61,
+     753,
+     111,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Contact",
+    "found": true,
+    "rect": [
+     45,
+     16
+    ],
+    "effective": [
+     53,
+     45
+    ],
+    "box": [
+     196,
+     753,
+     248,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   }
+  ]
+ },
+ {
+  "path": "/sarkari-naukri/up-asha-bharti-2026-gorakhpur-division",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 29,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ],
+    "groups44": [
+     {
+      "key": "a|\"Skip to main content\"",
+      "w": 1,
+      "h": 1,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Contact\"",
+      "w": 45,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Disclaimer\"",
+      "w": 60,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Browse every vacancy, 20 to a page\"",
+      "w": 224,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"SSC Jobs\"",
+      "w": 58,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Banking Jobs\"",
+      "w": 78,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Railway Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Defence Jobs\"",
+      "w": 79,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"State Jobs\"",
+      "w": 61,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Govt Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"JEE Main\"",
+      "w": 55,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"NEET UG\"",
+      "w": 57,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"CAT\"",
+      "w": 25,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Admit Card\"",
+      "w": 65,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Results\"",
+      "w": 43,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Syllabus\"",
+      "w": 49,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"About Us\"",
+      "w": 53,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Privacy Policy\"",
+      "w": 81,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Blog\"",
+      "w": 26,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Join WhatsApp Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Join Telegram Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Privacy\"",
+      "w": 42,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"About\"",
+      "w": 34,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"More jobs in uttar pradesh\"",
+      "w": 185,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Government Jobs\"",
+      "w": 140,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Home\"",
+      "w": 40,
+      "h": 20,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Facebook\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"WhatsApp\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Telegram\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Search\"",
+      "w": 34,
+      "h": 34,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"IndianExamInfo\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "button|\"Toggle menu\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"More ASHA / NHM (National Health M\"",
+      "w": 238,
+      "h": 37,
+      "n": 1,
+      "prose": true
+     }
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  },
+  "hitboxes": [
+   {
+    "name": "header search",
+    "found": true,
+    "rect": [
+     34,
+     34
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     260,
+     42,
+     303,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "button[Toggle menu]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "header menu",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     304,
+     42,
+     347,
+     85
+    ],
+    "stoppedOn": {
+     "left": "a[Search]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "logo",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     12,
+     42,
+     55,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Facebook",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     10,
+     377,
+     53,
+     421
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "a[WhatsApp]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social WhatsApp",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     54,
+     377,
+     97,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Facebook]",
+     "right": "a[Telegram]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Telegram",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     98,
+     377,
+     141,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[WhatsApp]",
+     "right": "a[YouTube]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social YouTube",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     142,
+     377,
+     185,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Telegram]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Privacy",
+    "found": true,
+    "rect": [
+     42,
+     16
+    ],
+    "effective": [
+     51,
+     45
+    ],
+    "box": [
+     61,
+     753,
+     111,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Contact",
+    "found": true,
+    "rect": [
+     45,
+     16
+    ],
+    "effective": [
+     53,
+     45
+    ],
+    "box": [
+     196,
+     753,
+     248,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   }
+  ]
+ },
+ {
+  "path": "/sarkari-naukri/up-district-hospital-ward-boy-2026-gorakhpur",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 30,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ],
+    "groups44": [
+     {
+      "key": "a|\"Skip to main content\"",
+      "w": 1,
+      "h": 1,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Contact\"",
+      "w": 45,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Disclaimer\"",
+      "w": 60,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Browse every vacancy, 20 to a page\"",
+      "w": 224,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"SSC Jobs\"",
+      "w": 58,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Banking Jobs\"",
+      "w": 78,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Railway Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Defence Jobs\"",
+      "w": 79,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"State Jobs\"",
+      "w": 61,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Govt Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"JEE Main\"",
+      "w": 55,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"NEET UG\"",
+      "w": 57,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"CAT\"",
+      "w": 25,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Admit Card\"",
+      "w": 65,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Results\"",
+      "w": 43,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Syllabus\"",
+      "w": 49,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"About Us\"",
+      "w": 53,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Privacy Policy\"",
+      "w": 81,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Blog\"",
+      "w": 26,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Join WhatsApp Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Join Telegram Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Privacy\"",
+      "w": 42,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"About\"",
+      "w": 34,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"More jobs in uttar pradesh\"",
+      "w": 185,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"More Hospital & Health Jobs\"",
+      "w": 191,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Government Jobs\"",
+      "w": 140,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Home\"",
+      "w": 40,
+      "h": 20,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Facebook\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"WhatsApp\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Telegram\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Search\"",
+      "w": 34,
+      "h": 34,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"IndianExamInfo\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "button|\"Toggle menu\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     }
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,3,3,3,3,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  },
+  "hitboxes": [
+   {
+    "name": "header search",
+    "found": true,
+    "rect": [
+     34,
+     34
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     260,
+     42,
+     303,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "button[Toggle menu]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "header menu",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     304,
+     42,
+     347,
+     85
+    ],
+    "stoppedOn": {
+     "left": "a[Search]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "logo",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     12,
+     42,
+     55,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Facebook",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     10,
+     377,
+     53,
+     421
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "a[WhatsApp]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social WhatsApp",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     54,
+     377,
+     97,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Facebook]",
+     "right": "a[Telegram]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Telegram",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     98,
+     377,
+     141,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[WhatsApp]",
+     "right": "a[YouTube]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social YouTube",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     142,
+     377,
+     185,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Telegram]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Privacy",
+    "found": true,
+    "rect": [
+     42,
+     16
+    ],
+    "effective": [
+     51,
+     45
+    ],
+    "box": [
+     61,
+     753,
+     111,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Contact",
+    "found": true,
+    "rect": [
+     45,
+     16
+    ],
+    "effective": [
+     53,
+     45
+    ],
+    "box": [
+     196,
+     753,
+     248,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   }
+  ]
+ },
+ {
+  "path": "/sarkari-naukri/tamil-nadu-anganwadi-worker-2026-chennai",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 30,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ],
+    "groups44": [
+     {
+      "key": "a|\"Skip to main content\"",
+      "w": 1,
+      "h": 1,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Contact\"",
+      "w": 45,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Disclaimer\"",
+      "w": 60,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Browse every vacancy, 20 to a page\"",
+      "w": 224,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"SSC Jobs\"",
+      "w": 58,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Banking Jobs\"",
+      "w": 78,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Railway Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Defence Jobs\"",
+      "w": 79,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"State Jobs\"",
+      "w": 61,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Govt Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"JEE Main\"",
+      "w": 55,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"NEET UG\"",
+      "w": 57,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"CAT\"",
+      "w": 25,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Admit Card\"",
+      "w": 65,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Results\"",
+      "w": 43,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Syllabus\"",
+      "w": 49,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"About Us\"",
+      "w": 53,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Privacy Policy\"",
+      "w": 81,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Blog\"",
+      "w": 26,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Join WhatsApp Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Join Telegram Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Privacy\"",
+      "w": 42,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"About\"",
+      "w": 34,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"More jobs in tamil nadu\"",
+      "w": 167,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"More Anganwadi Recruitment\"",
+      "w": 198,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Government Jobs\"",
+      "w": 140,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Home\"",
+      "w": 40,
+      "h": 20,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Facebook\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"WhatsApp\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Telegram\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Search\"",
+      "w": 34,
+      "h": 34,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"IndianExamInfo\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "button|\"Toggle menu\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     }
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,3,3,3,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  },
+  "hitboxes": [
+   {
+    "name": "header search",
+    "found": true,
+    "rect": [
+     34,
+     34
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     260,
+     42,
+     303,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "button[Toggle menu]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "header menu",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     304,
+     42,
+     347,
+     85
+    ],
+    "stoppedOn": {
+     "left": "a[Search]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "logo",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     12,
+     42,
+     55,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Facebook",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     10,
+     377,
+     53,
+     421
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "a[WhatsApp]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social WhatsApp",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     54,
+     377,
+     97,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Facebook]",
+     "right": "a[Telegram]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Telegram",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     98,
+     377,
+     141,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[WhatsApp]",
+     "right": "a[YouTube]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social YouTube",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     142,
+     377,
+     185,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Telegram]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Privacy",
+    "found": true,
+    "rect": [
+     42,
+     16
+    ],
+    "effective": [
+     51,
+     45
+    ],
+    "box": [
+     61,
+     753,
+     111,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Contact",
+    "found": true,
+    "rect": [
+     45,
+     16
+    ],
+    "effective": [
+     53,
+     45
+    ],
+    "box": [
+     196,
+     753,
+     248,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   }
+  ]
+ },
+ {
+  "path": "/sarkari-naukri/up-swasthya-vibhag-pharmacist-2026",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 42,
+    "under44": 36,
+    "under24": 29,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ],
+    "groups44": [
+     {
+      "key": "a|\"Skip to main content\"",
+      "w": 1,
+      "h": 1,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Contact\"",
+      "w": 45,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Disclaimer\"",
+      "w": 60,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Browse every vacancy, 20 to a page\"",
+      "w": 224,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"SSC Jobs\"",
+      "w": 58,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Banking Jobs\"",
+      "w": 78,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Railway Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Defence Jobs\"",
+      "w": 79,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"State Jobs\"",
+      "w": 61,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Govt Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"JEE Main\"",
+      "w": 55,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"NEET UG\"",
+      "w": 57,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"CAT\"",
+      "w": 25,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Admit Card\"",
+      "w": 65,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Results\"",
+      "w": 43,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Syllabus\"",
+      "w": 49,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"About Us\"",
+      "w": 53,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Privacy Policy\"",
+      "w": 81,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Blog\"",
+      "w": 26,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Join WhatsApp Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Join Telegram Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Privacy\"",
+      "w": 42,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"About\"",
+      "w": 34,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"More Hospital & Health Jobs\"",
+      "w": 191,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Government Jobs\"",
+      "w": 140,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Home\"",
+      "w": 40,
+      "h": 20,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Facebook\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"WhatsApp\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Telegram\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Search\"",
+      "w": 34,
+      "h": 34,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"IndianExamInfo\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "button|\"Toggle menu\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     }
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 63,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,3,3,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  },
+  "hitboxes": [
+   {
+    "name": "header search",
+    "found": true,
+    "rect": [
+     34,
+     34
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     260,
+     42,
+     303,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "button[Toggle menu]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "header menu",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     304,
+     42,
+     347,
+     85
+    ],
+    "stoppedOn": {
+     "left": "a[Search]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "logo",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     12,
+     42,
+     55,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Facebook",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     10,
+     377,
+     53,
+     421
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "a[WhatsApp]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social WhatsApp",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     54,
+     377,
+     97,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Facebook]",
+     "right": "a[Telegram]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Telegram",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     98,
+     377,
+     141,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[WhatsApp]",
+     "right": "a[YouTube]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social YouTube",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     142,
+     377,
+     185,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Telegram]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Privacy",
+    "found": true,
+    "rect": [
+     42,
+     16
+    ],
+    "effective": [
+     51,
+     45
+    ],
+    "box": [
+     61,
+     753,
+     111,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Contact",
+    "found": true,
+    "rect": [
+     45,
+     16
+    ],
+    "effective": [
+     53,
+     45
+    ],
+    "box": [
+     196,
+     753,
+     248,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   }
+  ]
+ },
+ {
+  "path": "/sarkari-naukri/mp-gds-bharti-2026-jabalpur-division",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 30,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ],
+    "groups44": [
+     {
+      "key": "a|\"Skip to main content\"",
+      "w": 1,
+      "h": 1,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Contact\"",
+      "w": 45,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Disclaimer\"",
+      "w": 60,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Browse every vacancy, 20 to a page\"",
+      "w": 224,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"SSC Jobs\"",
+      "w": 58,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Banking Jobs\"",
+      "w": 78,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Railway Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Defence Jobs\"",
+      "w": 79,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"State Jobs\"",
+      "w": 61,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Govt Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"JEE Main\"",
+      "w": 55,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"NEET UG\"",
+      "w": 57,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"CAT\"",
+      "w": 25,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Admit Card\"",
+      "w": 65,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Results\"",
+      "w": 43,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Syllabus\"",
+      "w": 49,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"About Us\"",
+      "w": 53,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Privacy Policy\"",
+      "w": 81,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Blog\"",
+      "w": 26,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Join WhatsApp Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Join Telegram Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Privacy\"",
+      "w": 42,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"About\"",
+      "w": 34,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"More jobs in madhya pradesh\"",
+      "w": 206,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"More Postal Department Jobs\"",
+      "w": 200,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Government Jobs\"",
+      "w": 140,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Home\"",
+      "w": 40,
+      "h": 20,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Facebook\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"WhatsApp\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Telegram\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Search\"",
+      "w": 34,
+      "h": 34,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"IndianExamInfo\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "button|\"Toggle menu\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     }
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  },
+  "hitboxes": [
+   {
+    "name": "header search",
+    "found": true,
+    "rect": [
+     34,
+     34
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     260,
+     42,
+     303,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "button[Toggle menu]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "header menu",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     304,
+     42,
+     347,
+     85
+    ],
+    "stoppedOn": {
+     "left": "a[Search]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "logo",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     12,
+     42,
+     55,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Facebook",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     10,
+     377,
+     53,
+     421
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "a[WhatsApp]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social WhatsApp",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     54,
+     377,
+     97,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Facebook]",
+     "right": "a[Telegram]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Telegram",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     98,
+     377,
+     141,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[WhatsApp]",
+     "right": "a[YouTube]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social YouTube",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     142,
+     377,
+     185,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Telegram]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Privacy",
+    "found": true,
+    "rect": [
+     42,
+     16
+    ],
+    "effective": [
+     51,
+     45
+    ],
+    "box": [
+     61,
+     753,
+     111,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Contact",
+    "found": true,
+    "rect": [
+     45,
+     16
+    ],
+    "effective": [
+     53,
+     45
+    ],
+    "box": [
+     196,
+     753,
+     248,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   }
+  ]
+ },
+ {
+  "path": "/sarkari-naukri/mp-mahila-supervisor-icds-2026",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 30,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ],
+    "groups44": [
+     {
+      "key": "a|\"Skip to main content\"",
+      "w": 1,
+      "h": 1,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Contact\"",
+      "w": 45,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Disclaimer\"",
+      "w": 60,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Browse every vacancy, 20 to a page\"",
+      "w": 224,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"SSC Jobs\"",
+      "w": 58,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Banking Jobs\"",
+      "w": 78,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Railway Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Defence Jobs\"",
+      "w": 79,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"State Jobs\"",
+      "w": 61,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Govt Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"JEE Main\"",
+      "w": 55,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"NEET UG\"",
+      "w": 57,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"CAT\"",
+      "w": 25,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Admit Card\"",
+      "w": 65,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Results\"",
+      "w": 43,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Syllabus\"",
+      "w": 49,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"About Us\"",
+      "w": 53,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Privacy Policy\"",
+      "w": 81,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Blog\"",
+      "w": 26,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Join WhatsApp Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Join Telegram Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Privacy\"",
+      "w": 42,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"About\"",
+      "w": 34,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"More jobs in madhya pradesh\"",
+      "w": 206,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"More Anganwadi Recruitment\"",
+      "w": 198,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Government Jobs\"",
+      "w": 140,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Home\"",
+      "w": 40,
+      "h": 20,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Facebook\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"WhatsApp\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Telegram\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Search\"",
+      "w": 34,
+      "h": 34,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"IndianExamInfo\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "button|\"Toggle menu\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     }
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,3,3,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  },
+  "hitboxes": [
+   {
+    "name": "header search",
+    "found": true,
+    "rect": [
+     34,
+     34
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     260,
+     42,
+     303,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "button[Toggle menu]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "header menu",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     304,
+     42,
+     347,
+     85
+    ],
+    "stoppedOn": {
+     "left": "a[Search]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "logo",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     12,
+     42,
+     55,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Facebook",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     10,
+     377,
+     53,
+     421
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "a[WhatsApp]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social WhatsApp",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     54,
+     377,
+     97,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Facebook]",
+     "right": "a[Telegram]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Telegram",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     98,
+     377,
+     141,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[WhatsApp]",
+     "right": "a[YouTube]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social YouTube",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     142,
+     377,
+     185,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Telegram]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Privacy",
+    "found": true,
+    "rect": [
+     42,
+     16
+    ],
+    "effective": [
+     51,
+     45
+    ],
+    "box": [
+     61,
+     753,
+     111,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Contact",
+    "found": true,
+    "rect": [
+     45,
+     16
+    ],
+    "effective": [
+     53,
+     45
+    ],
+    "box": [
+     196,
+     753,
+     248,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   }
+  ]
+ },
+ {
+  "path": "/sarkari-naukri/up-nagar-palika-parishad-clerk-2026",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 30,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ],
+    "groups44": [
+     {
+      "key": "a|\"Skip to main content\"",
+      "w": 1,
+      "h": 1,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Contact\"",
+      "w": 45,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Disclaimer\"",
+      "w": 60,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Browse every vacancy, 20 to a page\"",
+      "w": 224,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"SSC Jobs\"",
+      "w": 58,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Banking Jobs\"",
+      "w": 78,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Railway Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Defence Jobs\"",
+      "w": 79,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"State Jobs\"",
+      "w": 61,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Govt Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"JEE Main\"",
+      "w": 55,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"NEET UG\"",
+      "w": 57,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"CAT\"",
+      "w": 25,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Admit Card\"",
+      "w": 65,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Results\"",
+      "w": 43,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Syllabus\"",
+      "w": 49,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"About Us\"",
+      "w": 53,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Privacy Policy\"",
+      "w": 81,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Blog\"",
+      "w": 26,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Join WhatsApp Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Join Telegram Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Privacy\"",
+      "w": 42,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"About\"",
+      "w": 34,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"More jobs in uttar pradesh\"",
+      "w": 185,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"More Municipal Corporation Jobs\"",
+      "w": 222,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Government Jobs\"",
+      "w": 140,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Home\"",
+      "w": 40,
+      "h": 20,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Facebook\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"WhatsApp\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Telegram\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Search\"",
+      "w": 34,
+      "h": 34,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"IndianExamInfo\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "button|\"Toggle menu\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     }
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,3,3,3,3,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  },
+  "hitboxes": [
+   {
+    "name": "header search",
+    "found": true,
+    "rect": [
+     34,
+     34
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     260,
+     42,
+     303,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "button[Toggle menu]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "header menu",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     304,
+     42,
+     347,
+     85
+    ],
+    "stoppedOn": {
+     "left": "a[Search]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "logo",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     12,
+     42,
+     55,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Facebook",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     10,
+     377,
+     53,
+     421
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "a[WhatsApp]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social WhatsApp",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     54,
+     377,
+     97,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Facebook]",
+     "right": "a[Telegram]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Telegram",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     98,
+     377,
+     141,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[WhatsApp]",
+     "right": "a[YouTube]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social YouTube",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     142,
+     377,
+     185,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Telegram]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Privacy",
+    "found": true,
+    "rect": [
+     42,
+     16
+    ],
+    "effective": [
+     51,
+     45
+    ],
+    "box": [
+     61,
+     753,
+     111,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Contact",
+    "found": true,
+    "rect": [
+     45,
+     16
+    ],
+    "effective": [
+     53,
+     45
+    ],
+    "box": [
+     196,
+     753,
+     248,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   }
+  ]
+ },
+ {
+  "path": "/sarkari-naukri/up-district-court-peon-2026-kanpur",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 30,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ],
+    "groups44": [
+     {
+      "key": "a|\"Skip to main content\"",
+      "w": 1,
+      "h": 1,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Contact\"",
+      "w": 45,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Disclaimer\"",
+      "w": 60,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Browse every vacancy, 20 to a page\"",
+      "w": 224,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"SSC Jobs\"",
+      "w": 58,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Banking Jobs\"",
+      "w": 78,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Railway Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Defence Jobs\"",
+      "w": 79,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"State Jobs\"",
+      "w": 61,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Govt Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"JEE Main\"",
+      "w": 55,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"NEET UG\"",
+      "w": 57,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"CAT\"",
+      "w": 25,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Admit Card\"",
+      "w": 65,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Results\"",
+      "w": 43,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Syllabus\"",
+      "w": 49,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"About Us\"",
+      "w": 53,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Privacy Policy\"",
+      "w": 81,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Blog\"",
+      "w": 26,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Join WhatsApp Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Join Telegram Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Privacy\"",
+      "w": 42,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"About\"",
+      "w": 34,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"More jobs in uttar pradesh\"",
+      "w": 185,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"More Court & Judiciary Jobs\"",
+      "w": 190,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Government Jobs\"",
+      "w": 140,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Home\"",
+      "w": 40,
+      "h": 20,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Facebook\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"WhatsApp\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Telegram\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Search\"",
+      "w": 34,
+      "h": 34,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"IndianExamInfo\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "button|\"Toggle menu\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     }
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,3,3,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  },
+  "hitboxes": [
+   {
+    "name": "header search",
+    "found": true,
+    "rect": [
+     34,
+     34
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     260,
+     42,
+     303,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "button[Toggle menu]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "header menu",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     304,
+     42,
+     347,
+     85
+    ],
+    "stoppedOn": {
+     "left": "a[Search]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "logo",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     12,
+     42,
+     55,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Facebook",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     10,
+     377,
+     53,
+     421
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "a[WhatsApp]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social WhatsApp",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     54,
+     377,
+     97,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Facebook]",
+     "right": "a[Telegram]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Telegram",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     98,
+     377,
+     141,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[WhatsApp]",
+     "right": "a[YouTube]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social YouTube",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     142,
+     377,
+     185,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Telegram]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Privacy",
+    "found": true,
+    "rect": [
+     42,
+     16
+    ],
+    "effective": [
+     51,
+     45
+    ],
+    "box": [
+     61,
+     753,
+     111,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Contact",
+    "found": true,
+    "rect": [
+     45,
+     16
+    ],
+    "effective": [
+     53,
+     45
+    ],
+    "box": [
+     196,
+     753,
+     248,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   }
+  ]
+ },
+ {
+  "path": "/sarkari-naukri/rajasthan-pwd-work-charged-2026",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 30,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ],
+    "groups44": [
+     {
+      "key": "a|\"Skip to main content\"",
+      "w": 1,
+      "h": 1,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Contact\"",
+      "w": 45,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Disclaimer\"",
+      "w": 60,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Browse every vacancy, 20 to a page\"",
+      "w": 224,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"SSC Jobs\"",
+      "w": 58,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Banking Jobs\"",
+      "w": 78,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Railway Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Defence Jobs\"",
+      "w": 79,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"State Jobs\"",
+      "w": 61,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Govt Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"JEE Main\"",
+      "w": 55,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"NEET UG\"",
+      "w": 57,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"CAT\"",
+      "w": 25,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Admit Card\"",
+      "w": 65,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Results\"",
+      "w": 43,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Syllabus\"",
+      "w": 49,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"About Us\"",
+      "w": 53,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Privacy Policy\"",
+      "w": 81,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Blog\"",
+      "w": 26,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Join WhatsApp Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Join Telegram Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Privacy\"",
+      "w": 42,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"About\"",
+      "w": 34,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"More jobs in rajasthan\"",
+      "w": 159,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"More Group D Jobs\"",
+      "w": 132,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Government Jobs\"",
+      "w": 140,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Home\"",
+      "w": 40,
+      "h": 20,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Facebook\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"WhatsApp\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Telegram\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Search\"",
+      "w": 34,
+      "h": 34,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"IndianExamInfo\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "button|\"Toggle menu\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     }
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,3,3,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  },
+  "hitboxes": [
+   {
+    "name": "header search",
+    "found": true,
+    "rect": [
+     34,
+     34
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     260,
+     42,
+     303,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "button[Toggle menu]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "header menu",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     304,
+     42,
+     347,
+     85
+    ],
+    "stoppedOn": {
+     "left": "a[Search]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "logo",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     12,
+     42,
+     55,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Facebook",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     10,
+     377,
+     53,
+     421
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "a[WhatsApp]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social WhatsApp",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     54,
+     377,
+     97,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Facebook]",
+     "right": "a[Telegram]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Telegram",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     98,
+     377,
+     141,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[WhatsApp]",
+     "right": "a[YouTube]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social YouTube",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     142,
+     377,
+     185,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Telegram]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Privacy",
+    "found": true,
+    "rect": [
+     42,
+     16
+    ],
+    "effective": [
+     51,
+     45
+    ],
+    "box": [
+     61,
+     753,
+     111,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Contact",
+    "found": true,
+    "rect": [
+     45,
+     16
+    ],
+    "effective": [
+     53,
+     45
+    ],
+    "box": [
+     196,
+     753,
+     248,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   }
+  ]
+ },
+ {
+  "path": "/sarkari-naukri/up-gramin-dak-sevak-2026-kanpur-division",
+  "status": 200,
+  "axe": [],
+  "dom": {
+   "overflow": {
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflows": false,
+    "wide": []
+   },
+   "tap": {
+    "total": 43,
+    "under44": 37,
+    "under24": 30,
+    "under24NonProse": 8,
+    "examplesUnder44": [
+     "1x1 \"Skip to main content\"",
+     "16x16 \"Join WhatsApp Channel\"",
+     "16x16 \"Join Telegram Channel\"",
+     "16x16 \"YouTube Channel\"",
+     "36x36 \"IndianExamInfo\"",
+     "34x34 \"Search\""
+    ],
+    "groups44": [
+     {
+      "key": "a|\"Skip to main content\"",
+      "w": 1,
+      "h": 1,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Contact\"",
+      "w": 45,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Disclaimer\"",
+      "w": 60,
+      "h": 15,
+      "n": 2,
+      "prose": true
+     },
+     {
+      "key": "a|\"Browse every vacancy, 20 to a page\"",
+      "w": 224,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"SSC Jobs\"",
+      "w": 58,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Banking Jobs\"",
+      "w": 78,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Railway Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Defence Jobs\"",
+      "w": 79,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"State Jobs\"",
+      "w": 61,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Govt Jobs\"",
+      "w": 76,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"JEE Main\"",
+      "w": 55,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"NEET UG\"",
+      "w": 57,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"CAT\"",
+      "w": 25,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Admit Card\"",
+      "w": 65,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Results\"",
+      "w": 43,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Syllabus\"",
+      "w": 49,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"About Us\"",
+      "w": 53,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Privacy Policy\"",
+      "w": 81,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Blog\"",
+      "w": 26,
+      "h": 15,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Join WhatsApp Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Join Telegram Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube Channel\"",
+      "w": 16,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Privacy\"",
+      "w": 42,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"About\"",
+      "w": 34,
+      "h": 16,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"More jobs in uttar pradesh\"",
+      "w": 185,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"More Postal Department Jobs\"",
+      "w": 200,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"All Government Jobs\"",
+      "w": 140,
+      "h": 17,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Home\"",
+      "w": 40,
+      "h": 20,
+      "n": 1,
+      "prose": true
+     },
+     {
+      "key": "a|\"Facebook\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"WhatsApp\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Telegram\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"YouTube\"",
+      "w": 32,
+      "h": 32,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"Search\"",
+      "w": 34,
+      "h": 34,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "a|\"IndianExamInfo\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     },
+     {
+      "key": "button|\"Toggle menu\"",
+      "w": 36,
+      "h": 36,
+      "n": 1,
+      "prose": false
+     }
+    ]
+   },
+   "fontSizes": {
+    "min": 9,
+    "under12": 2,
+    "under14": 38,
+    "under16": 64,
+    "sample": [
+     "10px \"Dates Awaited\"",
+     "9px \"NEW\""
+    ]
+   },
+   "headings": {
+    "h1": 1,
+    "sequence": "1,2,2,2,2,2,3,3,2,2,3,3,3,3",
+    "skips": []
+   },
+   "imgAlt": {
+    "total": 1,
+    "missingAltAttr": 0,
+    "emptyAlt": 0,
+    "examples": []
+   }
+  },
+  "focus": {
+   "tested": 10,
+   "noVisibleIndicator": []
+  },
+  "hitboxes": [
+   {
+    "name": "header search",
+    "found": true,
+    "rect": [
+     34,
+     34
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     260,
+     42,
+     303,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "button[Toggle menu]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "header menu",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     304,
+     42,
+     347,
+     85
+    ],
+    "stoppedOn": {
+     "left": "a[Search]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "logo",
+    "found": true,
+    "rect": [
+     36,
+     36
+    ],
+    "effective": [
+     44,
+     44
+    ],
+    "box": [
+     12,
+     42,
+     55,
+     85
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Facebook",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     10,
+     377,
+     53,
+     421
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "a[WhatsApp]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social WhatsApp",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     54,
+     377,
+     97,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Facebook]",
+     "right": "a[Telegram]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social Telegram",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     98,
+     377,
+     141,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[WhatsApp]",
+     "right": "a[YouTube]",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "social YouTube",
+    "found": true,
+    "rect": [
+     32,
+     32
+    ],
+    "effective": [
+     44,
+     45
+    ],
+    "box": [
+     142,
+     377,
+     185,
+     421
+    ],
+    "stoppedOn": {
+     "left": "a[Telegram]",
+     "right": "div",
+     "up": "div",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Privacy",
+    "found": true,
+    "rect": [
+     42,
+     16
+    ],
+    "effective": [
+     51,
+     45
+    ],
+    "box": [
+     61,
+     753,
+     111,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   },
+   {
+    "name": "bar Contact",
+    "found": true,
+    "rect": [
+     45,
+     16
+    ],
+    "effective": [
+     53,
+     45
+    ],
+    "box": [
+     196,
+     753,
+     248,
+     797
+    ],
+    "stoppedOn": {
+     "left": "div",
+     "right": "div",
+     "up": "p",
+     "down": "div"
+    }
+   }
+  ]
+ }
+]

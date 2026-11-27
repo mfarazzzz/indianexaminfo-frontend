@@ -1,0 +1,1223 @@
+[
+  {
+    "path": "/sarkari-naukri/up-swasthya-vibhag-ambulance-driver-2026",
+    "total": 0,
+    "totalIncludingRecentInput": 0.0002,
+    "marks": [
+      [
+        "DOMContentLoaded",
+        3198
+      ],
+      [
+        "load",
+        3203
+      ]
+    ],
+    "fonts": [
+      {
+        "file": "41ac5fa582a79a1a-s.p.woff2",
+        "start": 230,
+        "end": 1385
+      },
+      {
+        "file": "558ca1a6aa3cb55e-s.p.woff2",
+        "start": 231,
+        "end": 1311
+      },
+      {
+        "file": "d8eaaef4aa8085a5-s.p.woff2",
+        "start": 231,
+        "end": 1814
+      },
+      {
+        "file": "4abaaf15b76a1dbb-s.woff2",
+        "start": 2137,
+        "end": 2666
+      }
+    ],
+    "shifts": [
+      {
+        "score": 0.000212,
+        "recent": true,
+        "time": 3190,
+        "sources": [
+          {
+            "sel": "li.flex.items-center",
+            "id": "",
+            "text": "UP Health Department 108 Ambulance Driver 2026 –",
+            "from": [
+              117,
+              20,
+              202
+            ],
+            "to": [
+              117,
+              20,
+              202
+            ]
+          },
+          {
+            "sel": "span.capitalize",
+            "id": "",
+            "text": "uttar pradesh",
+            "from": [
+              325,
+              20,
+              106
+            ],
+            "to": [
+              325,
+              20,
+              103
+            ]
+          },
+          {
+            "sel": "span.rounded-full.bg-red-600.px-1.5",
+            "id": "",
+            "text": "NEW",
+            "from": [
+              162,
+              18,
+              35
+            ],
+            "to": [
+              162,
+              18,
+              34
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/sarkari-naukri/bihar-mgnrega-rozgar-sewak-2026",
+    "total": 0,
+    "totalIncludingRecentInput": 0,
+    "marks": [
+      [
+        "DOMContentLoaded",
+        3218
+      ],
+      [
+        "load",
+        3221
+      ]
+    ],
+    "fonts": [
+      {
+        "file": "41ac5fa582a79a1a-s.p.woff2",
+        "start": 286,
+        "end": 771
+      },
+      {
+        "file": "558ca1a6aa3cb55e-s.p.woff2",
+        "start": 289,
+        "end": 1037
+      },
+      {
+        "file": "d8eaaef4aa8085a5-s.p.woff2",
+        "start": 289,
+        "end": 1383
+      },
+      {
+        "file": "4abaaf15b76a1dbb-s.woff2",
+        "start": 2379,
+        "end": 2860
+      }
+    ],
+    "shifts": []
+  },
+  {
+    "path": "/sarkari-naukri/rajasthan-health-dept-radiographer-2026",
+    "total": 0,
+    "totalIncludingRecentInput": 0.0005,
+    "marks": [
+      [
+        "DOMContentLoaded",
+        1078
+      ],
+      [
+        "load",
+        3779
+      ]
+    ],
+    "fonts": [
+      {
+        "file": "41ac5fa582a79a1a-s.p.woff2",
+        "start": 253,
+        "end": 1306
+      },
+      {
+        "file": "558ca1a6aa3cb55e-s.p.woff2",
+        "start": 257,
+        "end": 1389
+      },
+      {
+        "file": "d8eaaef4aa8085a5-s.p.woff2",
+        "start": 258,
+        "end": 1757
+      },
+      {
+        "file": "4abaaf15b76a1dbb-s.woff2",
+        "start": 2287,
+        "end": 3040
+      }
+    ],
+    "shifts": [
+      {
+        "score": 0.000476,
+        "recent": true,
+        "time": 3927,
+        "sources": [
+          {
+            "sel": "li.flex.items-center",
+            "id": "",
+            "text": "Rajasthan Health Department Radiographer 2026 – ",
+            "from": [
+              117,
+              20,
+              202
+            ],
+            "to": [
+              117,
+              20,
+              202
+            ]
+          },
+          {
+            "sel": "span.capitalize",
+            "id": "",
+            "text": "rajasthan",
+            "from": [
+              325,
+              20,
+              81
+            ],
+            "to": [
+              325,
+              20,
+              76
+            ]
+          },
+          {
+            "sel": "span.capitalize",
+            "id": "",
+            "text": "hospital",
+            "from": [
+              325,
+              20,
+              68
+            ],
+            "to": [
+              325,
+              20,
+              66
+            ]
+          },
+          {
+            "sel": "span.rounded-full.bg-red-600.px-1.5",
+            "id": "",
+            "text": "NEW",
+            "from": [
+              162,
+              18,
+              35
+            ],
+            "to": [
+              162,
+              18,
+              34
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/sarkari-naukri/west-bengal-gram-panchayat-sahayak-2026",
+    "total": 0,
+    "totalIncludingRecentInput": 0.0003,
+    "marks": [
+      [
+        "DOMContentLoaded",
+        1162
+      ],
+      [
+        "load",
+        2541
+      ]
+    ],
+    "fonts": [
+      {
+        "file": "41ac5fa582a79a1a-s.p.woff2",
+        "start": 225,
+        "end": 1365
+      },
+      {
+        "file": "558ca1a6aa3cb55e-s.p.woff2",
+        "start": 226,
+        "end": 1432
+      },
+      {
+        "file": "d8eaaef4aa8085a5-s.p.woff2",
+        "start": 227,
+        "end": 1740
+      },
+      {
+        "file": "4abaaf15b76a1dbb-s.woff2",
+        "start": 1779,
+        "end": 2295
+      }
+    ],
+    "shifts": [
+      {
+        "score": 0.000347,
+        "recent": true,
+        "time": 2521,
+        "sources": [
+          {
+            "sel": "li.flex.items-center",
+            "id": "",
+            "text": "West Bengal Gram Panchayat Sahayak Recruitment 2",
+            "from": [
+              117,
+              20,
+              202
+            ],
+            "to": [
+              117,
+              20,
+              202
+            ]
+          },
+          {
+            "sel": "span.capitalize",
+            "id": "",
+            "text": "west bengal",
+            "from": [
+              357,
+              20,
+              99
+            ],
+            "to": [
+              357,
+              20,
+              95
+            ]
+          },
+          {
+            "sel": "span.rounded-full.bg-red-600.px-1.5",
+            "id": "",
+            "text": "NEW",
+            "from": [
+              162,
+              18,
+              35
+            ],
+            "to": [
+              162,
+              18,
+              34
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/sarkari-naukri/gujarat-anganwadi-worker-helper-bharti-2026-ahmedabad",
+    "total": 0,
+    "totalIncludingRecentInput": 0.0003,
+    "marks": [
+      [
+        "DOMContentLoaded",
+        2206
+      ],
+      [
+        "load",
+        2977
+      ]
+    ],
+    "fonts": [
+      {
+        "file": "41ac5fa582a79a1a-s.p.woff2",
+        "start": 325,
+        "end": 1549
+      },
+      {
+        "file": "558ca1a6aa3cb55e-s.p.woff2",
+        "start": 361,
+        "end": 1469
+      },
+      {
+        "file": "d8eaaef4aa8085a5-s.p.woff2",
+        "start": 380,
+        "end": 1897
+      },
+      {
+        "file": "4abaaf15b76a1dbb-s.woff2",
+        "start": 2135,
+        "end": 2569
+      }
+    ],
+    "shifts": [
+      {
+        "score": 0.000271,
+        "recent": true,
+        "time": 3254,
+        "sources": [
+          {
+            "sel": "li.flex.items-center",
+            "id": "",
+            "text": "Gujarat Anganwadi Recruitment 2026 Ahmedabad Dis",
+            "from": [
+              117,
+              20,
+              202
+            ],
+            "to": [
+              117,
+              20,
+              202
+            ]
+          },
+          {
+            "sel": "span.capitalize",
+            "id": "",
+            "text": "gujarat",
+            "from": [
+              357,
+              20,
+              64
+            ],
+            "to": [
+              357,
+              20,
+              61
+            ]
+          },
+          {
+            "sel": "span.rounded-full.bg-red-600.px-1.5",
+            "id": "",
+            "text": "NEW",
+            "from": [
+              162,
+              18,
+              35
+            ],
+            "to": [
+              162,
+              18,
+              34
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/sarkari-naukri/up-nagar-nigam-safai-karmi-2026-kanpur",
+    "total": 0,
+    "totalIncludingRecentInput": 0,
+    "marks": [
+      [
+        "DOMContentLoaded",
+        1497
+      ],
+      [
+        "load",
+        2389
+      ]
+    ],
+    "fonts": [
+      {
+        "file": "41ac5fa582a79a1a-s.p.woff2",
+        "start": 409,
+        "end": 1037
+      },
+      {
+        "file": "558ca1a6aa3cb55e-s.p.woff2",
+        "start": 412,
+        "end": 1441
+      },
+      {
+        "file": "d8eaaef4aa8085a5-s.p.woff2",
+        "start": 413,
+        "end": 1973
+      }
+    ],
+    "shifts": []
+  },
+  {
+    "path": "/sarkari-naukri/up-nagar-nigam-safai-karmi-2026-lucknow",
+    "total": 0,
+    "totalIncludingRecentInput": 0,
+    "marks": [
+      [
+        "DOMContentLoaded",
+        2803
+      ],
+      [
+        "load",
+        2805
+      ]
+    ],
+    "fonts": [
+      {
+        "file": "41ac5fa582a79a1a-s.p.woff2",
+        "start": 224,
+        "end": 630
+      },
+      {
+        "file": "558ca1a6aa3cb55e-s.p.woff2",
+        "start": 225,
+        "end": 816
+      },
+      {
+        "file": "d8eaaef4aa8085a5-s.p.woff2",
+        "start": 226,
+        "end": 1191
+      },
+      {
+        "file": "4abaaf15b76a1dbb-s.woff2",
+        "start": 1895,
+        "end": 2471
+      }
+    ],
+    "shifts": []
+  },
+  {
+    "path": "/sarkari-naukri/uttarakhand-anganwadi-bharti-2026-haridwar",
+    "total": 0,
+    "totalIncludingRecentInput": 0,
+    "marks": [
+      [
+        "DOMContentLoaded",
+        1003
+      ],
+      [
+        "load",
+        2167
+      ]
+    ],
+    "fonts": [
+      {
+        "file": "41ac5fa582a79a1a-s.p.woff2",
+        "start": 275,
+        "end": 802
+      },
+      {
+        "file": "558ca1a6aa3cb55e-s.p.woff2",
+        "start": 280,
+        "end": 1337
+      },
+      {
+        "file": "d8eaaef4aa8085a5-s.p.woff2",
+        "start": 281,
+        "end": 1787
+      }
+    ],
+    "shifts": []
+  },
+  {
+    "path": "/sarkari-naukri/jharkhand-forest-guard-2026",
+    "total": 0,
+    "totalIncludingRecentInput": 0.0002,
+    "marks": [
+      [
+        "DOMContentLoaded",
+        1180
+      ],
+      [
+        "load",
+        3322
+      ]
+    ],
+    "fonts": [
+      {
+        "file": "41ac5fa582a79a1a-s.p.woff2",
+        "start": 350,
+        "end": 1521
+      },
+      {
+        "file": "558ca1a6aa3cb55e-s.p.woff2",
+        "start": 357,
+        "end": 1461
+      },
+      {
+        "file": "d8eaaef4aa8085a5-s.p.woff2",
+        "start": 358,
+        "end": 1924
+      },
+      {
+        "file": "4abaaf15b76a1dbb-s.woff2",
+        "start": 2089,
+        "end": 2876
+      }
+    ],
+    "shifts": [
+      {
+        "score": 0.000184,
+        "recent": true,
+        "time": 3406,
+        "sources": [
+          {
+            "sel": "li.flex.items-center",
+            "id": "",
+            "text": "Jharkhand Forest Guard Recruitment 2026 – 650 Po",
+            "from": [
+              117,
+              20,
+              202
+            ],
+            "to": [
+              117,
+              20,
+              202
+            ]
+          },
+          {
+            "sel": "span",
+            "id": "",
+            "text": "All India",
+            "from": [
+              325,
+              20,
+              68
+            ],
+            "to": [
+              325,
+              20,
+              65
+            ]
+          },
+          {
+            "sel": "span.rounded-full.bg-red-600.px-1.5",
+            "id": "",
+            "text": "NEW",
+            "from": [
+              162,
+              18,
+              35
+            ],
+            "to": [
+              162,
+              18,
+              34
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/sarkari-naukri/chhattisgarh-mitanin-asha-bharti-2026-raipur",
+    "total": 0,
+    "totalIncludingRecentInput": 0,
+    "marks": [
+      [
+        "DOMContentLoaded",
+        3354
+      ],
+      [
+        "load",
+        3358
+      ]
+    ],
+    "fonts": [
+      {
+        "file": "41ac5fa582a79a1a-s.p.woff2",
+        "start": 248,
+        "end": 861
+      },
+      {
+        "file": "558ca1a6aa3cb55e-s.p.woff2",
+        "start": 250,
+        "end": 1070
+      },
+      {
+        "file": "d8eaaef4aa8085a5-s.p.woff2",
+        "start": 251,
+        "end": 1458
+      },
+      {
+        "file": "4abaaf15b76a1dbb-s.woff2",
+        "start": 2446,
+        "end": 2947
+      }
+    ],
+    "shifts": []
+  },
+  {
+    "path": "/sarkari-naukri/up-asha-bharti-2026-gorakhpur-division",
+    "total": 0,
+    "totalIncludingRecentInput": 0,
+    "marks": [
+      [
+        "DOMContentLoaded",
+        2960
+      ],
+      [
+        "load",
+        2962
+      ]
+    ],
+    "fonts": [
+      {
+        "file": "41ac5fa582a79a1a-s.p.woff2",
+        "start": 251,
+        "end": 948
+      },
+      {
+        "file": "558ca1a6aa3cb55e-s.p.woff2",
+        "start": 254,
+        "end": 1179
+      },
+      {
+        "file": "d8eaaef4aa8085a5-s.p.woff2",
+        "start": 255,
+        "end": 1644
+      }
+    ],
+    "shifts": []
+  },
+  {
+    "path": "/sarkari-naukri/up-district-hospital-ward-boy-2026-gorakhpur",
+    "total": 0,
+    "totalIncludingRecentInput": 0,
+    "marks": [
+      [
+        "DOMContentLoaded",
+        1253
+      ],
+      [
+        "load",
+        2439
+      ]
+    ],
+    "fonts": [
+      {
+        "file": "41ac5fa582a79a1a-s.p.woff2",
+        "start": 344,
+        "end": 918
+      },
+      {
+        "file": "558ca1a6aa3cb55e-s.p.woff2",
+        "start": 346,
+        "end": 1596
+      },
+      {
+        "file": "d8eaaef4aa8085a5-s.p.woff2",
+        "start": 347,
+        "end": 1913
+      },
+      {
+        "file": "4abaaf15b76a1dbb-s.woff2",
+        "start": 1726,
+        "end": 2398
+      }
+    ],
+    "shifts": []
+  },
+  {
+    "path": "/sarkari-naukri/tamil-nadu-anganwadi-worker-2026-chennai",
+    "total": 0,
+    "totalIncludingRecentInput": 0.0242,
+    "marks": [
+      [
+        "DOMContentLoaded",
+        1439
+      ],
+      [
+        "load",
+        2804
+      ]
+    ],
+    "fonts": [
+      {
+        "file": "41ac5fa582a79a1a-s.p.woff2",
+        "start": 409,
+        "end": 1668
+      },
+      {
+        "file": "558ca1a6aa3cb55e-s.p.woff2",
+        "start": 413,
+        "end": 1440
+      },
+      {
+        "file": "d8eaaef4aa8085a5-s.p.woff2",
+        "start": 414,
+        "end": 1905
+      },
+      {
+        "file": "4abaaf15b76a1dbb-s.woff2",
+        "start": 2205,
+        "end": 2697
+      }
+    ],
+    "shifts": [
+      {
+        "score": 0.024189,
+        "recent": true,
+        "time": 2401,
+        "sources": [
+          {
+            "sel": "div.bg-card.border.border-border",
+            "id": "",
+            "text": "Quick InformationOrganizationWCD Tamil Nadu / IC",
+            "from": [
+              535,
+              142,
+              328
+            ],
+            "to": [
+              567,
+              142,
+              328
+            ]
+          },
+          {
+            "sel": "p.mb-6.text-sm.leading-relaxed",
+            "id": "",
+            "text": "यह जानकारी अभी आधिकारिक अधिसूचना से सत्यापित नही",
+            "from": [
+              393,
+              118,
+              329
+            ],
+            "to": [
+              425,
+              118,
+              329
+            ]
+          },
+          {
+            "sel": "div.flex.flex-wrap.items-center",
+            "id": "",
+            "text": "WCD Tamil Nadu / ICDS Chennaitamil naduanganwadi",
+            "from": [
+              325,
+              44,
+              329
+            ],
+            "to": [
+              357,
+              44,
+              328
+            ]
+          },
+          {
+            "sel": "p.text-base.text-gray-600.mb-2",
+            "id": "",
+            "text": "तमिलनाडु आंगनवाड़ी कार्यकर्ता भर्ती 2026 चेन्नई",
+            "from": [
+              293,
+              24,
+              329
+            ],
+            "to": [
+              325,
+              24,
+              329
+            ]
+          },
+          {
+            "sel": "div.bg-card.border.border-border",
+            "id": "",
+            "text": "Important Dates",
+            "from": [
+              701,
+              39,
+              328
+            ],
+            "to": [
+              733,
+              7,
+              328
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/sarkari-naukri/up-swasthya-vibhag-pharmacist-2026",
+    "total": 0,
+    "totalIncludingRecentInput": 0,
+    "marks": [
+      [
+        "DOMContentLoaded",
+        1821
+      ],
+      [
+        "load",
+        3264
+      ]
+    ],
+    "fonts": [
+      {
+        "file": "41ac5fa582a79a1a-s.p.woff2",
+        "start": 230,
+        "end": 920
+      },
+      {
+        "file": "558ca1a6aa3cb55e-s.p.woff2",
+        "start": 232,
+        "end": 1232
+      },
+      {
+        "file": "d8eaaef4aa8085a5-s.p.woff2",
+        "start": 234,
+        "end": 1582
+      },
+      {
+        "file": "4abaaf15b76a1dbb-s.woff2",
+        "start": 1790,
+        "end": 2692
+      }
+    ],
+    "shifts": []
+  },
+  {
+    "path": "/sarkari-naukri/mp-gds-bharti-2026-jabalpur-division",
+    "total": 0,
+    "totalIncludingRecentInput": 0.0111,
+    "marks": [
+      [
+        "DOMContentLoaded",
+        751
+      ],
+      [
+        "load",
+        2359
+      ]
+    ],
+    "fonts": [
+      {
+        "file": "41ac5fa582a79a1a-s.p.woff2",
+        "start": 288,
+        "end": 1589
+      },
+      {
+        "file": "558ca1a6aa3cb55e-s.p.woff2",
+        "start": 290,
+        "end": 1547
+      },
+      {
+        "file": "d8eaaef4aa8085a5-s.p.woff2",
+        "start": 291,
+        "end": 1840
+      }
+    ],
+    "shifts": [
+      {
+        "score": 0.011063,
+        "recent": true,
+        "time": 1796,
+        "sources": [
+          {
+            "sel": "span.capitalize",
+            "id": "",
+            "text": "madhya pradesh",
+            "from": [
+              317,
+              20,
+              127
+            ],
+            "to": [
+              293,
+              20,
+              123
+            ]
+          },
+          {
+            "sel": "li.flex.items-center",
+            "id": "",
+            "text": "MP GDS 2026 Jabalpur Postal Division – 620 Posts",
+            "from": [
+              117,
+              20,
+              202
+            ],
+            "to": [
+              117,
+              20,
+              202
+            ]
+          },
+          {
+            "sel": "span.capitalize",
+            "id": "",
+            "text": "postal",
+            "from": [
+              317,
+              20,
+              55
+            ],
+            "to": [
+              317,
+              20,
+              53
+            ]
+          },
+          {
+            "sel": "span.rounded-full.bg-red-600.px-1.5",
+            "id": "",
+            "text": "NEW",
+            "from": [
+              162,
+              18,
+              35
+            ],
+            "to": [
+              162,
+              18,
+              34
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/sarkari-naukri/mp-mahila-supervisor-icds-2026",
+    "total": 0,
+    "totalIncludingRecentInput": 0,
+    "marks": [
+      [
+        "DOMContentLoaded",
+        2678
+      ],
+      [
+        "load",
+        2972
+      ]
+    ],
+    "fonts": [
+      {
+        "file": "41ac5fa582a79a1a-s.p.woff2",
+        "start": 316,
+        "end": 1068
+      },
+      {
+        "file": "558ca1a6aa3cb55e-s.p.woff2",
+        "start": 320,
+        "end": 2001
+      },
+      {
+        "file": "d8eaaef4aa8085a5-s.p.woff2",
+        "start": 320,
+        "end": 2169
+      },
+      {
+        "file": "4abaaf15b76a1dbb-s.woff2",
+        "start": 2329,
+        "end": 2797
+      }
+    ],
+    "shifts": []
+  },
+  {
+    "path": "/sarkari-naukri/up-nagar-palika-parishad-clerk-2026",
+    "total": 0,
+    "totalIncludingRecentInput": 0,
+    "marks": [
+      [
+        "DOMContentLoaded",
+        3715
+      ]
+    ],
+    "fonts": [
+      {
+        "file": "41ac5fa582a79a1a-s.p.woff2",
+        "start": 334,
+        "end": 1148
+      },
+      {
+        "file": "558ca1a6aa3cb55e-s.p.woff2",
+        "start": 341,
+        "end": 1448
+      },
+      {
+        "file": "d8eaaef4aa8085a5-s.p.woff2",
+        "start": 346,
+        "end": 1889
+      }
+    ],
+    "shifts": []
+  },
+  {
+    "path": "/sarkari-naukri/up-district-court-peon-2026-kanpur",
+    "total": 0,
+    "totalIncludingRecentInput": 0,
+    "marks": [],
+    "fonts": [
+      {
+        "file": "41ac5fa582a79a1a-s.p.woff2",
+        "start": 612,
+        "end": 1196
+      },
+      {
+        "file": "558ca1a6aa3cb55e-s.p.woff2",
+        "start": 614,
+        "end": 1717
+      },
+      {
+        "file": "d8eaaef4aa8085a5-s.p.woff2",
+        "start": 616,
+        "end": 2214
+      },
+      {
+        "file": "4abaaf15b76a1dbb-s.woff2",
+        "start": 3327,
+        "end": 4500
+      }
+    ],
+    "shifts": []
+  },
+  {
+    "path": "/sarkari-naukri/rajasthan-pwd-work-charged-2026",
+    "total": 0,
+    "totalIncludingRecentInput": 0.0005,
+    "marks": [
+      [
+        "DOMContentLoaded",
+        805
+      ],
+      [
+        "load",
+        2887
+      ]
+    ],
+    "fonts": [
+      {
+        "file": "41ac5fa582a79a1a-s.p.woff2",
+        "start": 233,
+        "end": 972
+      },
+      {
+        "file": "558ca1a6aa3cb55e-s.p.woff2",
+        "start": 235,
+        "end": 968
+      },
+      {
+        "file": "d8eaaef4aa8085a5-s.p.woff2",
+        "start": 236,
+        "end": 1109
+      },
+      {
+        "file": "4abaaf15b76a1dbb-s.woff2",
+        "start": 2110,
+        "end": 2781
+      }
+    ],
+    "shifts": [
+      {
+        "score": 0.000484,
+        "recent": true,
+        "time": 3093,
+        "sources": [
+          {
+            "sel": "li.flex.items-center",
+            "id": "",
+            "text": "Rajasthan PWD Work-Charged Staff (Beldar/Helper)",
+            "from": [
+              117,
+              20,
+              202
+            ],
+            "to": [
+              117,
+              20,
+              202
+            ]
+          },
+          {
+            "sel": "span.capitalize",
+            "id": "",
+            "text": "rajasthan",
+            "from": [
+              357,
+              20,
+              81
+            ],
+            "to": [
+              357,
+              20,
+              76
+            ]
+          },
+          {
+            "sel": "span.capitalize",
+            "id": "",
+            "text": "group d",
+            "from": [
+              357,
+              20,
+              71
+            ],
+            "to": [
+              357,
+              20,
+              67
+            ]
+          },
+          {
+            "sel": "span.rounded-full.bg-red-600.px-1.5",
+            "id": "",
+            "text": "NEW",
+            "from": [
+              162,
+              18,
+              35
+            ],
+            "to": [
+              162,
+              18,
+              34
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/sarkari-naukri/up-gramin-dak-sevak-2026-kanpur-division",
+    "total": 0,
+    "totalIncludingRecentInput": 0,
+    "marks": [
+      [
+        "DOMContentLoaded",
+        1050
+      ],
+      [
+        "load",
+        2566
+      ]
+    ],
+    "fonts": [
+      {
+        "file": "41ac5fa582a79a1a-s.p.woff2",
+        "start": 240,
+        "end": 891
+      },
+      {
+        "file": "558ca1a6aa3cb55e-s.p.woff2",
+        "start": 242,
+        "end": 972
+      },
+      {
+        "file": "d8eaaef4aa8085a5-s.p.woff2",
+        "start": 242,
+        "end": 1179
+      },
+      {
+        "file": "4abaaf15b76a1dbb-s.woff2",
+        "start": 1750,
+        "end": 2200
+      }
+    ],
+    "shifts": []
+  }
+]

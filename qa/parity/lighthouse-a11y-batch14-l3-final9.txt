@@ -1,0 +1,30 @@
+LIGHTHOUSE ACCESSIBILITY batch14-l3-final9 (2026-11-24T16:48:41.323Z)  mobile slow-4G + 4x CPU, median of 3
+pages=9  a11y median-of-medians=1.00  LCP median=3425ms  CLS max=0.000
+
+/sarkari-naukri/up-swasthya-vibhag-ambulance-driver-2026  [http://localhost:3002/sarkari-naukri/up-swasthya-vibhag-ambulance-driver-2026]  (n=3)
+  a11y=1 (runs 1, 1, 1)  perf=0.77  LCP=3588ms  CLS=0
+  failed audits: none
+/sarkari-naukri/bihar-mgnrega-rozgar-sewak-2026  [http://localhost:3002/sarkari-naukri/bihar-mgnrega-rozgar-sewak-2026]  (n=3)
+  a11y=1 (runs 1, 1, 1)  perf=0.73  LCP=3663ms  CLS=0
+  failed audits: none
+/sarkari-naukri/rajasthan-health-dept-radiographer-2026  [http://localhost:3002/sarkari-naukri/rajasthan-health-dept-radiographer-2026]  (n=3)
+  a11y=1 (runs 1, 1, 1)  perf=0.76  LCP=3598ms  CLS=0
+  failed audits: none
+/sarkari-naukri/west-bengal-gram-panchayat-sahayak-2026  [http://localhost:3002/sarkari-naukri/west-bengal-gram-panchayat-sahayak-2026]  (n=3)
+  a11y=1 (runs 1, 1, 1)  perf=0.76  LCP=3473ms  CLS=0
+  failed audits: none
+/sarkari-naukri/gujarat-anganwadi-worker-helper-bharti-2026-ahmedabad  [http://localhost:3002/sarkari-naukri/gujarat-anganwadi-worker-helper-bharti-2026-ahmedabad]  (n=3)
+  a11y=1 (runs 1, 1, 1)  perf=0.8  LCP=3425ms  CLS=0
+  failed audits: none
+/sarkari-naukri/up-nagar-nigam-safai-karmi-2026-kanpur  [http://localhost:3002/sarkari-naukri/up-nagar-nigam-safai-karmi-2026-kanpur]  (n=3)
+  a11y=1 (runs 1, 1, 1)  perf=0.81  LCP=3375ms  CLS=0
+  failed audits: none
+/sarkari-naukri/up-nagar-nigam-safai-karmi-2026-lucknow  [http://localhost:3002/sarkari-naukri/up-nagar-nigam-safai-karmi-2026-lucknow]  (n=3)
+  a11y=1 (runs 1, 1, 1)  perf=0.89  LCP=3126ms  CLS=0
+  failed audits: none
+/sarkari-naukri/up-asha-bharti-2026-gorakhpur-division  [http://localhost:3002/sarkari-naukri/up-asha-bharti-2026-gorakhpur-division]  (n=3)
+  a11y=1 (runs 1, 1, 1)  perf=0.78  LCP=3351ms  CLS=0
+  failed audits: none
+/sarkari-naukri/up-gramin-dak-sevak-2026-kanpur-division  [http://localhost:3002/sarkari-naukri/up-gramin-dak-sevak-2026-kanpur-division]  (n=3)
+  a11y=1 (runs 1, 1, 1)  perf=0.93  LCP=3121ms  CLS=0
+  failed audits: none

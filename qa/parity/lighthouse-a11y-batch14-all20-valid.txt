@@ -1,0 +1,63 @@
+LIGHTHOUSE ACCESSIBILITY batch14-all20-valid (2026-11-25T07:03:05.392Z)  mobile slow-4G + 4x CPU, median of 3
+pages=20  a11y median-of-medians=1.00  LCP median=3071ms  CLS max=0.000
+
+/sarkari-naukri/up-swasthya-vibhag-ambulance-driver-2026  [http://localhost:3002/sarkari-naukri/up-swasthya-vibhag-ambulance-driver-2026]  (n=3)
+  a11y=1 (runs 1, 1, 1)  perf=0.93  LCP=3095ms  CLS=0
+  failed audits: none
+/sarkari-naukri/bihar-mgnrega-rozgar-sewak-2026  [http://localhost:3002/sarkari-naukri/bihar-mgnrega-rozgar-sewak-2026]  (n=3)
+  a11y=1 (runs 1, 1, 1)  perf=0.93  LCP=3070ms  CLS=0
+  failed audits: none
+/sarkari-naukri/rajasthan-health-dept-radiographer-2026  [http://localhost:3002/sarkari-naukri/rajasthan-health-dept-radiographer-2026]  (n=3)
+  a11y=1 (runs 1, 1, 1)  perf=0.93  LCP=3074ms  CLS=0
+  failed audits: none
+/sarkari-naukri/west-bengal-gram-panchayat-sahayak-2026  [http://localhost:3002/sarkari-naukri/west-bengal-gram-panchayat-sahayak-2026]  (n=3)
+  a11y=1 (runs 1, 1, 1)  perf=0.93  LCP=3078ms  CLS=0
+  failed audits: none
+/sarkari-naukri/gujarat-anganwadi-worker-helper-bharti-2026-ahmedabad  [http://localhost:3002/sarkari-naukri/gujarat-anganwadi-worker-helper-bharti-2026-ahmedabad]  (n=3)
+  a11y=1 (runs 1, 1, 1)  perf=0.93  LCP=3089ms  CLS=0
+  failed audits: none
+/sarkari-naukri/up-nagar-nigam-safai-karmi-2026-kanpur  [http://localhost:3002/sarkari-naukri/up-nagar-nigam-safai-karmi-2026-kanpur]  (n=3)
+  a11y=1 (runs 1, 1, 1)  perf=0.95  LCP=2853ms  CLS=0
+  failed audits: none
+/sarkari-naukri/up-nagar-nigam-safai-karmi-2026-lucknow  [http://localhost:3002/sarkari-naukri/up-nagar-nigam-safai-karmi-2026-lucknow]  (n=3)
+  a11y=1 (runs 1, 1, 1)  perf=0.93  LCP=3084ms  CLS=0
+  failed audits: none
+/sarkari-naukri/uttarakhand-anganwadi-bharti-2026-haridwar  [http://localhost:3002/sarkari-naukri/uttarakhand-anganwadi-bharti-2026-haridwar]  (n=3)
+  a11y=1 (runs 1, 1, 1)  perf=0.94  LCP=2883ms  CLS=0
+  failed audits: none
+/sarkari-naukri/jharkhand-forest-guard-2026  [http://localhost:3002/sarkari-naukri/jharkhand-forest-guard-2026]  (n=3)
+  a11y=1 (runs 1, 1, 1)  perf=0.93  LCP=3083ms  CLS=0
+  failed audits: none
+/sarkari-naukri/chhattisgarh-mitanin-asha-bharti-2026-raipur  [http://localhost:3002/sarkari-naukri/chhattisgarh-mitanin-asha-bharti-2026-raipur]  (n=3)
+  a11y=1 (runs 1, 1, 1)  perf=0.93  LCP=3063ms  CLS=0
+  failed audits: none
+/sarkari-naukri/up-asha-bharti-2026-gorakhpur-division  [http://localhost:3002/sarkari-naukri/up-asha-bharti-2026-gorakhpur-division]  (n=3)
+  a11y=1 (runs 1, 1, 1)  perf=0.95  LCP=2820ms  CLS=0
+  failed audits: none
+/sarkari-naukri/up-district-hospital-ward-boy-2026-gorakhpur  [http://localhost:3002/sarkari-naukri/up-district-hospital-ward-boy-2026-gorakhpur]  (n=3)
+  a11y=1 (runs 1, 1, 1)  perf=0.93  LCP=3073ms  CLS=0
+  failed audits: none
+/sarkari-naukri/tamil-nadu-anganwadi-worker-2026-chennai  [http://localhost:3002/sarkari-naukri/tamil-nadu-anganwadi-worker-2026-chennai]  (n=3)
+  a11y=1 (runs 1, 1, 1)  perf=0.93  LCP=3071ms  CLS=0
+  failed audits: none
+/sarkari-naukri/up-swasthya-vibhag-pharmacist-2026  [http://localhost:3002/sarkari-naukri/up-swasthya-vibhag-pharmacist-2026]  (n=3)
+  a11y=1 (runs 1, 1, 1)  perf=0.93  LCP=3048ms  CLS=0
+  failed audits: none
+/sarkari-naukri/mp-gds-bharti-2026-jabalpur-division  [http://localhost:3002/sarkari-naukri/mp-gds-bharti-2026-jabalpur-division]  (n=3)
+  a11y=1 (runs 1, 1, 1)  perf=0.95  LCP=2800ms  CLS=0
+  failed audits: none
+/sarkari-naukri/mp-mahila-supervisor-icds-2026  [http://localhost:3002/sarkari-naukri/mp-mahila-supervisor-icds-2026]  (n=3)
+  a11y=1 (runs 1, 1, 1)  perf=0.93  LCP=3044ms  CLS=0
+  failed audits: none
+/sarkari-naukri/up-nagar-palika-parishad-clerk-2026  [http://localhost:3002/sarkari-naukri/up-nagar-palika-parishad-clerk-2026]  (n=3)
+  a11y=1 (runs 1, 1, 1)  perf=0.95  LCP=2847ms  CLS=0
+  failed audits: none
+/sarkari-naukri/up-district-court-peon-2026-kanpur  [http://localhost:3002/sarkari-naukri/up-district-court-peon-2026-kanpur]  (n=3)
+  a11y=1 (runs 1, 1, 1)  perf=0.93  LCP=3076ms  CLS=0
+  failed audits: none
+/sarkari-naukri/rajasthan-pwd-work-charged-2026  [http://localhost:3002/sarkari-naukri/rajasthan-pwd-work-charged-2026]  (n=3)
+  a11y=1 (runs 1, 1, 1)  perf=0.93  LCP=3055ms  CLS=0
+  failed audits: none
+/sarkari-naukri/up-gramin-dak-sevak-2026-kanpur-division  [http://localhost:3002/sarkari-naukri/up-gramin-dak-sevak-2026-kanpur-division]  (n=3)
+  a11y=1 (runs 1, 1, 1)  perf=0.93  LCP=3078ms  CLS=0
+  failed audits: none
