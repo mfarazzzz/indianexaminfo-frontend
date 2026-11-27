@@ -5,7 +5,7 @@
 //   node qa/parity/mobile-a11y.mjs <base> qa/parity/top_vacancy_pages_gsc_nov2026.csv [--label=before] [--taps] [--hits]
 //
 // --hits runs the effective hit-area probe (elementFromPoint walk) for the header search, menu
-// and logo, the four footer social icons and two footer bottom-bar links, and summarises the
+// and logo, the four footer social icons and four footer bottom-bar links, and summarises the
 // worst case per control across pages.
 //
 // Read-only: it GETs the base URL, never writes to the site. It prints one JSON blob per page
@@ -151,7 +151,9 @@ function hits() {
     { name: "social Telegram", sel: 'footer a[aria-label="Telegram"]' },
     { name: "social YouTube", sel: 'footer a[aria-label="YouTube"]' },
     { name: "bar Privacy", sel: 'footer .border-t a[href="/privacy-policy"]' },
+    { name: "bar Disclaimer", sel: 'footer .border-t a[href="/disclaimer"]' },
     { name: "bar Contact", sel: 'footer .border-t a[href="/contact"]' },
+    { name: "bar About", sel: 'footer .border-t a[href="/about"]' },
   ];
   const hitOf = (el) => (x, y) => {
     const e = document.elementFromPoint(x, y);

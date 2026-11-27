@@ -62,6 +62,15 @@ function runOnce(url, tmp) {
   if (!existsSync(tmp)) throw new Error(`no report (exit ${r.status}): ${(r.stderr || "").slice(0, 200)}`);
   const j = JSON.parse(readFileSync(tmp, "utf8"));
   const a = j.audits;
+  // A failed navigation has null category scores and absent metrics, not zero CLS.
+  // Refuse it so a stopped server can never produce apparent acceptance evidence.
+  if (r.status !== 0 || j.runtimeError ||
+      !Number.isFinite(j.categories?.accessibility?.score) ||
+      !Number.isFinite(j.categories?.performance?.score) ||
+      !Number.isFinite(a?.["largest-contentful-paint"]?.numericValue) ||
+      !Number.isFinite(a?.["cumulative-layout-shift"]?.numericValue)) {
+    throw new Error(`invalid measurement: ${j.runtimeError?.code ?? `exit ${r.status}`}`);
+  }
   // Lighthouse's accessibility category is a set of audits; the ones that failed are the
   // axe rules a reader actually hits. Keep id + how many elements, nothing else.
   const failures = Object.values(a)
@@ -138,3 +147,4 @@ const report = lines.join("\n");
 writeFileSync(resolve(dir, `lighthouse-a11y-${label}.txt`), report + "\n");
 writeFileSync(resolve(dir, `lighthouse-a11y-${label}.json`), JSON.stringify(out, null, 2));
 console.log("\n" + report);
+if (out.some((m) => m.error || m.n !== RUNS)) process.exitCode = 1;
