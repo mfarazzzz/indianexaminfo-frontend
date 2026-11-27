@@ -155,11 +155,12 @@ export async function Footer() {
           <div className="flex items-center gap-4 text-xs text-gray-300">
             {/* T1 (owner batch 14): 12 px text is a 16 px box. The pseudo-element adds 14 px
                 above and below (16 + 28 = 44) and 4 px at each side; it sits inside the bar's
-                py-4 and inside gap-4, so no visible edge moves and no two targets overlap. */}
+                py-4 and inside gap-4, so no visible edge moves and no two targets overlap.
+                About is 34 px wide, so its sides use 5 px to reach the same 44 px minimum. */}
             <Link href="/privacy-policy" className="relative hover:text-white transition-colors after:absolute after:content-[''] after:[inset:-14px_-4px]">Privacy</Link>
             <Link href="/disclaimer" className="relative hover:text-white transition-colors after:absolute after:content-[''] after:[inset:-14px_-4px]">Disclaimer</Link>
             <Link href="/contact" className="relative hover:text-white transition-colors after:absolute after:content-[''] after:[inset:-14px_-4px]">Contact</Link>
-            <Link href="/about" className="relative hover:text-white transition-colors after:absolute after:content-[''] after:[inset:-14px_-4px]">About</Link>
+            <Link href="/about" className="relative hover:text-white transition-colors after:absolute after:content-[''] after:[inset:-14px_-5px]">About</Link>
           </div>
         </div>
       </div>
