@@ -1,25 +1,18 @@
 /**
  * HeaderWithMenu.tsx — Server component that resolves navigation data
  * and passes it to the client-side HeaderMegaNav.
- * 
- * Uses STATIC hardcoded navigation to avoid dependency on Supabase taxonomy_nodes.
+ *
+ * Initial HTML carries only the five pillar links. The full mega-menu trees are
+ * fetched from /api/navigation on first open, so every page does not serialize
+ * hundreds of taxonomy nodes into its RSC payload.
  */
 import Link from "next/link";
 import { HeaderMegaNav } from "@/components/navigation/HeaderMegaNav";
-import { buildNavigationTrees, STATIC_QUICK_ACCESS } from "@/lib/navigation/static-data";
-import { getCategoryList } from "@/services/sarkariNaukriService";
-import { getUniversityNavRecords } from "@/services/examService";
+import { STATIC_QUICK_ACCESS } from "@/lib/navigation/static-data";
+import { getNavigationPillarSummaries } from "@/services/navigationService";
 
-export async function HeaderWithMenu() {
-  // Real DB-backed nav data, injected server-side:
-  //  - sarkari_naukri categories (count desc) → "Sarkari Naukri" pillar
-  //  - published university records → "University" pillar (Central group + per-region)
-  // Both fall back to the static tree for their pillar if the fetch is empty.
-  const [realCategories, universityRecords] = await Promise.all([
-    getCategoryList(),
-    getUniversityNavRecords(),
-  ]);
-  const navigationTrees = buildNavigationTrees(realCategories, universityRecords);
+export function HeaderWithMenu() {
+  const pillars = getNavigationPillarSummaries();
 
   return (
     <>
@@ -39,7 +32,7 @@ export async function HeaderWithMenu() {
 
             {/* Navigation (client component). STATIC_QUICK_ACCESS is still passed for the
                 mobile mega-menu's "Quick Links" row inside HeaderMegaNav. */}
-            <HeaderMegaNav pillars={navigationTrees} quickAccessItems={STATIC_QUICK_ACCESS} />
+            <HeaderMegaNav pillars={pillars} quickAccessItems={STATIC_QUICK_ACCESS} />
           </div>
         </div>
       </header>

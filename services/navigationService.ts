@@ -6,11 +6,15 @@
  */
 import { createServerClient } from "@/lib/supabase/server";
 import { cached } from "@/lib/cache";
-import { fetchDerivedStatuses } from "@/services/examService";
+import { fetchDerivedStatuses, getUniversityNavRecords } from "@/services/examService";
 import { TEST_SLUG_LIKE } from "@/lib/testContent";
 import type { Pillar } from "@/types/exam";
+import type { NavigationTree } from "@/types/navigation";
+import { getCategoryList } from "@/services/sarkariNaukriService";
+import { buildNavigationTrees } from "@/lib/navigation/static-data";
+import { SITE_LINKS } from "@/lib/navigation/siteLinks";
 
-// ── Types ──────────────────────────────────────────────────────────────────
+// --- Types -------------------------------------------------------------------
 
 export interface NavigationCategory {
   id: string;
@@ -40,7 +44,7 @@ export interface NavigationExam {
   pillar: Pillar;
 }
 
-// ── Server-side: Categories (ISR cached) ────────────────────────────────────
+// --- Server-side: Categories (ISR cached) ------------------------------------
 
 export async function getNavigationCategories(pillar: Pillar): Promise<NavigationCategory[]> {
   return cached(async () => {
@@ -144,7 +148,7 @@ export async function getNavigationCategories(pillar: Pillar): Promise<Navigatio
   }, ["navigation", `nav:${pillar}`], { revalidate: 3600 });
 }
 
-// ── Client-side: Exams for a category (called on hover/tap) ─────────────────
+// --- Client-side: Exams for a category (called on hover/tap) ------------------
 
 export async function getExamsForCategory(
   categoryId: string,
@@ -198,7 +202,7 @@ export async function getExamsForCategory(
   }
 }
 
-// ── Client-side: Search exams within a pillar ───────────────────────────────
+// --- Client-side: Search exams within a pillar -------------------------------
 
 export async function searchExamsInPillar(
   pillar: Pillar,
@@ -245,7 +249,7 @@ export async function searchExamsInPillar(
   }
 }
 
-// ── Get all pillar categories (for header server rendering) ─────────────────
+// --- Get all pillar categories (for header server rendering) -----------------
 
 export interface PrebuiltCardData {
   id: string;
@@ -326,4 +330,28 @@ export async function getAllNavigationData(): Promise<Record<string, NavigationC
     "govt-vacancy":   [],
     "news":           [],
   };
+}
+
+// --- Full header trees are loaded only when navigation opens -----------------
+
+export type NavigationPillarSummary = Pick<NavigationTree, "pillar" | "label" | "href">;
+
+/** Small, DB-free payload safe to send in every page's initial HTML. */
+export function getNavigationPillarSummaries(): NavigationPillarSummary[] {
+  return [
+    { pillar: "government-exam", ...SITE_LINKS.pillars.governmentJobs },
+    { pillar: "entrance-exam", ...SITE_LINKS.pillars.admissions },
+    { pillar: "board-exam", ...SITE_LINKS.pillars.boardExams },
+    { pillar: "university-exam", ...SITE_LINKS.pillars.university },
+    { pillar: "news", ...SITE_LINKS.pillars.news },
+  ];
+}
+
+/** Full menu trees are fetched only when a reader opens navigation. */
+export async function getNavigationTrees(): Promise<NavigationTree[]> {
+  const [realCategories, universityRecords] = await Promise.all([
+    getCategoryList(),
+    getUniversityNavRecords(),
+  ]);
+  return buildNavigationTrees(realCategories, universityRecords);
 }
