@@ -79,6 +79,8 @@ describe("the JobPosting gate and the visible last date are separate decisions",
     expect(jobPostings(html)).toHaveLength(0);
     expect(html).toContain("Dates Awaited");
     expect(html).not.toContain("Application End");     // nothing honest to show yet
+    expect(html).not.toContain(">Important Dates<");    // no empty bordered card
+    expect(html).not.toContain(">Important Links<");    // no empty bordered card
   });
 
   it("shows the last date even when the window has closed and no JobPosting is allowed", () => {
@@ -137,5 +139,16 @@ describe("the JobPosting gate and the visible last date are separate decisions",
     expect(html).not.toContain("Pass Percentage");
     expect(html).not.toContain("Cutoff Marks");
     expect(html).not.toContain("Total Vacancies");
+  });
+
+  it("uses Hindi language markup and row headers without repeating the department", () => {
+    const html = markup(vacancy({
+      titleHindi: "यूपी आशा कार्यकर्ता भर्ती 2026",
+      department: "Department of Women Development and Child Services",
+    }));
+    expect(html).toContain('lang="hi"');
+    expect(html).toMatch(/<th scope="row"[^>]*>Organization<\/th>/);
+    expect(html).not.toContain(">Department<");
+    expect(html).not.toContain("<main");
   });
 });

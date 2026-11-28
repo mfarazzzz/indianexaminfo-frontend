@@ -491,7 +491,7 @@ export async function EntityDetailPage({ exam, breadcrumbs, contentType, edition
 
         <div className="grid grid-cols-1 lg:grid-cols-[1fr_300px] gap-6 mt-4">
           {/* Main */}
-          <main className="exam-content">
+          <div className="exam-content">
             {/* Reference TEST record: loud, non-dismissible honesty banner. The
                 page is reachable by direct URL (owner inspection) but is forced
                 noindex/nofollow in metadata; aggregate surfaces exclude it. */}
@@ -738,7 +738,7 @@ export async function EntityDetailPage({ exam, breadcrumbs, contentType, edition
                 })()}
               </div>
             </section>
-          </main>
+          </div>
 
           {/* Sidebar */}
           {/* Mock parity (@700px aside sticky): the sidebar holds position while

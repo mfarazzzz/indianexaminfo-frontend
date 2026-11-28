@@ -140,11 +140,13 @@ describe("nothing is claimed when there is nothing to suggest", () => {
 describe("the block is an addition, not a rewrite", () => {
   it("keeps the record's own content and puts the block after it", () => {
     const html = markup(SIX);
-    for (const heading of ["Quick Information", "Important Dates", "Important Links"]) {
+    for (const heading of ["Quick Information", "Details"]) {
       expect(html).toContain(heading);
     }
+    expect(html).not.toContain(">Important Dates<");
+    expect(html).not.toContain(">Important Links<");
     expect(html).toContain("UP Asha Worker Bharti 2026");
-    expect(html.indexOf("Important Links")).toBeLessThan(html.indexOf('data-testid="more-vacancies"'));
+    expect(html.indexOf("Quick Information")).toBeLessThan(html.indexOf('data-testid="more-vacancies"'));
   });
 });
 

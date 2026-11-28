@@ -50,6 +50,15 @@ export function SarkariNaukriDetailView({ item, slug, todayISO, related }: Props
    * above always states that none of it has been checked.
    */
   const showSeededStats = showsSeededStatistics(item);
+  const hasImportantDates = !!(
+    item.notificationDate || item.applicationStartDate || item.applicationEndDate ||
+    (isExam && (item.examDate || item.admitCardDate || item.answerKeyDate)) ||
+    (!isExam && (item.interviewDate || item.documentVerificationDate || item.meritListDate))
+  );
+  const hasImportantLinks = !!(
+    item.applicationUrl || (item.resultUrl && item.verifiedAt) || item.officialNotificationUrl ||
+    (isExam && item.admitCardUrl) || (!isExam && item.meritListUrl)
+  );
 
   return (
     <div className="container mx-auto px-4 py-4">
@@ -66,7 +75,7 @@ export function SarkariNaukriDetailView({ item, slug, todayISO, related }: Props
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-[1fr_300px] gap-6">
-        <main>
+        <div>
           {/* Header */}
           <div className="mb-6">
             <div className="flex items-center gap-2 mb-2">
@@ -79,7 +88,7 @@ export function SarkariNaukriDetailView({ item, slug, todayISO, related }: Props
               {item.isNew && <span className="rounded-full bg-red-600 px-1.5 py-0.5 text-[9px] font-bold text-white">NEW</span>}
             </div>
             <h1 className="font-heading font-bold text-2xl text-gray-900 mb-2">{item.title}</h1>
-            {item.titleHindi && <p className="text-base text-gray-600 mb-2">{item.titleHindi}</p>}
+            {item.titleHindi && <p lang="hi" className="text-base text-gray-600 mb-2">{item.titleHindi}</p>}
             <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-gray-500 [&>span:not(:first-child)]:before:content-['·'] [&>span:not(:first-child)]:before:mr-2 [&>span:not(:first-child)]:before:text-gray-300">
               <span>{item.organization}</span>
               {item.state && item.state !== "all-india" && <span className="capitalize">{item.state.replace(/-/g, " ")}</span>}
@@ -92,7 +101,7 @@ export function SarkariNaukriDetailView({ item, slug, todayISO, related }: Props
           {/* J4: unverified notice — one plain line, no icon (gated by SHOW_UNVERIFIED_NOTICE) */}
           {SHOW_UNVERIFIED_NOTICE && !item.verifiedAt && (
             <p className="mb-6 text-sm leading-relaxed text-gray-600">
-              यह जानकारी अभी आधिकारिक अधिसूचना से सत्यापित नहीं है। आवेदन से पहले विभाग की आधिकारिक वेबसाइट अवश्य देखें।
+              <span lang="hi" className="block">यह जानकारी अभी आधिकारिक अधिसूचना से सत्यापित नहीं है। आवेदन से पहले विभाग की आधिकारिक वेबसाइट अवश्य देखें।</span>
               <span className="mt-0.5 block text-xs text-gray-500">
                 This information has not yet been verified against the official notification. Please check the department&rsquo;s official website before applying.
               </span>
@@ -106,21 +115,22 @@ export function SarkariNaukriDetailView({ item, slug, todayISO, related }: Props
             </div>
             <table className="w-full text-sm">
               <tbody className="divide-y divide-border">
-                <tr><td className="px-4 py-2.5 text-gray-500 w-40">Organization</td><td className="px-4 py-2.5 font-medium text-gray-900">{item.organization}</td></tr>
-                {item.department && <tr><td className="px-4 py-2.5 text-gray-500">Department</td><td className="px-4 py-2.5 text-gray-900">{item.department}</td></tr>}
-                {showSeededStats && item.vacancyCount && <tr><td className="px-4 py-2.5 text-gray-500">Total Vacancies</td><td className="px-4 py-2.5 font-semibold text-gray-900">{item.vacancyCount.toLocaleString("en-IN")}</td></tr>}
-                {item.eligibility && <tr><td className="px-4 py-2.5 text-gray-500">Eligibility</td><td className="px-4 py-2.5 text-gray-900">{item.eligibility}</td></tr>}
-                {item.ageLimit && <tr><td className="px-4 py-2.5 text-gray-500">Age Limit</td><td className="px-4 py-2.5 text-gray-900">{item.ageLimit}</td></tr>}
-                {item.payScale && <tr><td className="px-4 py-2.5 text-gray-500">Salary / Pay Scale</td><td className="px-4 py-2.5 text-gray-900">{item.payScale}</td></tr>}
-                {isExam && item.examMode && <tr><td className="px-4 py-2.5 text-gray-500">Exam Mode</td><td className="px-4 py-2.5 text-gray-900 capitalize">{item.examMode}</td></tr>}
-                {showSeededStats && item.cutoffMarks && <tr><td className="px-4 py-2.5 text-gray-500">Cutoff Marks</td><td className="px-4 py-2.5 text-gray-900">{item.cutoffMarks}</td></tr>}
-                {showSeededStats && item.totalCandidates && <tr><td className="px-4 py-2.5 text-gray-500">Total Candidates</td><td className="px-4 py-2.5 text-gray-900">{item.totalCandidates.toLocaleString("en-IN")}</td></tr>}
-                {showSeededStats && item.passPercentage && <tr><td className="px-4 py-2.5 text-gray-500">Pass Percentage</td><td className="px-4 py-2.5 text-gray-900">{item.passPercentage}%</td></tr>}
+                <tr><th scope="row" className="px-4 py-2.5 text-left font-normal text-gray-500 w-40">Organization</th><td className="px-4 py-2.5 font-medium text-gray-900">{item.organization}</td></tr>
+                {item.department && item.department !== item.organization && <tr><th scope="row" className="px-4 py-2.5 text-left font-normal text-gray-500">Department</th><td className="px-4 py-2.5 text-gray-900">{item.department}</td></tr>}
+                {showSeededStats && item.vacancyCount && <tr><th scope="row" className="px-4 py-2.5 text-left font-normal text-gray-500">Total Vacancies</th><td className="px-4 py-2.5 font-semibold text-gray-900">{item.vacancyCount.toLocaleString("en-IN")}</td></tr>}
+                {item.eligibility && <tr><th scope="row" className="px-4 py-2.5 text-left font-normal text-gray-500">Eligibility</th><td className="px-4 py-2.5 text-gray-900">{item.eligibility}</td></tr>}
+                {item.ageLimit && <tr><th scope="row" className="px-4 py-2.5 text-left font-normal text-gray-500">Age Limit</th><td className="px-4 py-2.5 text-gray-900">{item.ageLimit}</td></tr>}
+                {item.payScale && <tr><th scope="row" className="px-4 py-2.5 text-left font-normal text-gray-500">Salary / Pay Scale</th><td className="px-4 py-2.5 text-gray-900">{item.payScale}</td></tr>}
+                {isExam && item.examMode && <tr><th scope="row" className="px-4 py-2.5 text-left font-normal text-gray-500">Exam Mode</th><td className="px-4 py-2.5 text-gray-900 capitalize">{item.examMode}</td></tr>}
+                {showSeededStats && item.cutoffMarks && <tr><th scope="row" className="px-4 py-2.5 text-left font-normal text-gray-500">Cutoff Marks</th><td className="px-4 py-2.5 text-gray-900">{item.cutoffMarks}</td></tr>}
+                {showSeededStats && item.totalCandidates && <tr><th scope="row" className="px-4 py-2.5 text-left font-normal text-gray-500">Total Candidates</th><td className="px-4 py-2.5 text-gray-900">{item.totalCandidates.toLocaleString("en-IN")}</td></tr>}
+                {showSeededStats && item.passPercentage && <tr><th scope="row" className="px-4 py-2.5 text-left font-normal text-gray-500">Pass Percentage</th><td className="px-4 py-2.5 text-gray-900">{item.passPercentage}%</td></tr>}
               </tbody>
             </table>
           </div>
 
           {/* Important Dates */}
+          {hasImportantDates && (
           <div className="bg-card border border-border rounded-lg overflow-hidden mb-6">
             <div className="bg-gray-50 px-4 py-2 border-b border-border">
               <h2 className="font-heading font-semibold text-sm text-gray-800">Important Dates</h2>
@@ -141,8 +151,10 @@ export function SarkariNaukriDetailView({ item, slug, todayISO, related }: Props
               </tbody>
             </table>
           </div>
+          )}
 
           {/* Important Links */}
+          {hasImportantLinks && (
           <div className="bg-card border border-border rounded-lg overflow-hidden mb-6">
             <div className="bg-gray-50 px-4 py-2 border-b border-border">
               <h2 className="font-heading font-semibold text-sm text-gray-800">Important Links</h2>
@@ -182,6 +194,7 @@ export function SarkariNaukriDetailView({ item, slug, todayISO, related }: Props
               )}
             </div>
           </div>
+          )}
 
           {/* Description/Content */}
           {item.description && (
@@ -213,7 +226,7 @@ export function SarkariNaukriDetailView({ item, slug, todayISO, related }: Props
           {/* O1 (owner batch 12): crawlable links onward. Plain <a href> anchors, no page
               created and no canonical/sitemap/title touched — see the component's header. */}
           <MoreVacancies items={related ?? []} />
-        </main>
+        </div>
 
         <aside className="flex flex-col gap-4">
           <AdSlot position="detail-sidebar" size="300x250" />

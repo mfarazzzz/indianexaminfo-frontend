@@ -117,7 +117,7 @@ export default async function SarkariNaukriPage() {
       <AdSlot position="category-top" size="728x90" hideWhenEmpty />
 
       <div className="grid grid-cols-1 lg:grid-cols-[1fr_300px] gap-6">
-        <main>
+        <div>
           <h1 className="font-heading font-bold text-2xl text-gray-900 mb-1">
             Sarkari Naukri {YEAR} — Government Jobs & Bharti
           </h1>
@@ -126,7 +126,7 @@ export default async function SarkariNaukriPage() {
             const lu = latestContentDate(items.map((i) => i.publishedAt));
             return (
               <p className="text-sm text-gray-500 mb-4">
-                {items.length} active listings
+                {items.length} published listings
                 {lu ? <>· Last updated {new Date(lu).toLocaleDateString("en-IN")}</> : null}
               </p>
             );
@@ -182,7 +182,7 @@ export default async function SarkariNaukriPage() {
             total={sorted.filter((i) => !isTestSlug(i.slug)).length}
             pages={vacancyPageCount(sorted.filter((i) => !isTestSlug(i.slug)).length)}
           />
-        </main>
+        </div>
 
         <aside className="flex flex-col gap-4">
           {/* Sidebar ad — hidden until a real creative is served */}
