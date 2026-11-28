@@ -96,6 +96,7 @@ vi.mock("@/services/regionService", () => ({ getRegionsWithRecords: vi.fn(async 
 vi.mock("@/services/contentPostService", () => ({
   ctPagesWithOwnContent: vi.fn(async () => ({ e1: ["result"] })),
   examPostUpdatedAts: vi.fn(async () => ({})),
+  getPublishedBulletins: vi.fn(async () => []),
 }));
 // The J1b content-type view gate: these fixtures exercise the FALLBACK path (no view), so
 // the generator must not reach for the network. The answered path is app/sitemap.ctgate.test.ts.

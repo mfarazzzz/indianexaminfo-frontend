@@ -19,7 +19,7 @@ const expiryOr = () => "expires_at.is.null,expires_at.gt." + new Date().toISOStr
 /** The exam join for ticker/home cells: the reader link is the EXAM page,
  *  built from the stored exam row's own slug/pillar/category - never invented. */
 const EXAM_EMBED =
-  "exam:exams!content_posts_exam_id_fkey(slug, pillar, cat:categories!exams_category_id_fkey(slug))";
+  "exam:exams!content_posts_exam_id_fkey(slug, pillar, is_verified, verified_at, cat:categories!exams_category_id_fkey(slug))";
 
 // ── Row mapper ───────────────────────────────────────────────────────────
 function mapRow(row: Record<string, unknown>): ContentPost {
@@ -59,6 +59,13 @@ function mapRow(row: Record<string, unknown>): ContentPost {
     examSlug: ((row as any).exam?.slug as string) ?? null,
     examCategorySlug: ((row as any).exam?.cat?.slug as string) ?? null,
     examPillar: ((row as any).exam?.pillar as string) ?? null,
+    section: (row.section as string) ?? null,
+    sourceLink: (row.source_link as string) ?? null,
+    bulletinKind: ((row.content_type_data as any)?.bulletin?.kind as ContentPost["bulletinKind"]) ?? null,
+    bulletinDate: ((row.content_type_data as any)?.bulletin?.date as string) ?? null,
+    relatedVacancySlug: ((row.content_type_data as any)?.bulletin?.link?.type === "vacancy"
+      ? (row.content_type_data as any)?.bulletin?.link?.value as string : null) ?? null,
+    linkedVerified: typeof (row as any).exam?.is_verified === "boolean" ? (row as any).exam.is_verified : null,
   };
 }
 
@@ -375,6 +382,31 @@ export async function getTickerUpdates(limit = TICKER_CAP): Promise<ContentPost[
   }, ["exams", "content-posts", "ticker"], { revalidate: 600 });
 }
 
+/** Public dated bulletins authored in the CMS. Empty is a real answer; a failed read throws. */
+export async function getPublishedBulletins(limit = 50): Promise<ContentPost[]> {
+  return cached(async () => {
+    const supabase = createServerClient();
+    const { data, error } = await supabase.from("content_posts")
+      .select("*, " + EXAM_EMBED)
+      .eq("status", "published")
+      .eq("section", "bulletin")
+      .or(expiryOr())
+      .order("published_at", { ascending: false, nullsFirst: false })
+      .limit(limit);
+    if (error) throw error;
+    const posts = excludeTest((data ?? []).map((r: any) => mapRow(r)));
+    const vacancySlugs = [...new Set(posts.map((p) => p.relatedVacancySlug).filter((s): s is string => !!s))];
+    if (vacancySlugs.length === 0) return posts;
+    const { data: vacancies, error: vacancyError } = await supabase.from("sarkari_naukri")
+      .select("slug, verified_at").in("slug", vacancySlugs);
+    if (vacancyError) throw vacancyError;
+    const verified = new Map((vacancies ?? []).map((v: any) => [String(v.slug), !!v.verified_at]));
+    return posts.map((p) => p.relatedVacancySlug
+      ? { ...p, linkedVerified: verified.get(p.relatedVacancySlug) ?? false }
+      : p);
+  }, ["exams", "content-posts", "bulletins"], { revalidate: 300 });
+}
+
 /**
  * B4 home pool: same eligibility as the ticker, but pinned first (reader cap
  * 3) and filled to 6 total. Empty -> the home section renders NOTHING.
@@ -383,16 +415,21 @@ export async function getHomeBulletin(): Promise<ContentPost[]> {
   return cached(async () => {
     try {
       const supabase = createServerClient();
-      const { data, error } = await supabase
-        .from("content_posts")
-        .select("*, " + EXAM_EMBED)
-        .eq("status", "published")
-        .not("exam_id", "is", null)
-        .or(expiryOr())
-        .order("updated_at", { ascending: false })
-        .limit(24);
-      if (error) throw error;
-      return excludeTest(homeBulletinPool((data ?? []).map((r: any) => mapRow(r)), new Date().toISOString()));
+      const [updates, bulletins] = await Promise.all([
+        supabase.from("content_posts")
+          .select("*, " + EXAM_EMBED)
+          .eq("status", "published")
+          .not("exam_id", "is", null)
+          .or(expiryOr())
+          .order("updated_at", { ascending: false })
+          .limit(24),
+        getPublishedBulletins(24),
+      ]);
+      if (updates.error) throw updates.error;
+      return excludeTest(homeBulletinPool([
+        ...(updates.data ?? []).map((r: any) => mapRow(r)),
+        ...bulletins,
+      ], new Date().toISOString()));
     } catch (err) {
       console.error("[contentPostService] getHomeBulletin failed:", err);
       return [];

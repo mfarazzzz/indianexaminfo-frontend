@@ -40,6 +40,7 @@ vi.mock("@/services/contentPostService", () => ({
   // ownership gate lets a notification sub-page through whenever the DATA gate allows it.
   ctPagesWithOwnContent: vi.fn(async () => ({ e1: ["notification"], e2: ["notification"] })),
   examPostUpdatedAts: vi.fn(async () => ({})),
+  getPublishedBulletins: vi.fn(async () => []),
 }));
 vi.mock("@/lib/hubs/contentHubs", () => ({
   CONTENT_HUBS: [],

@@ -11,10 +11,12 @@ vi.mock("@/lib/cache", () => ({ cached: (fn: () => Promise<unknown>) => fn() }))
 
 type Filter = [string, string, unknown];
 let lastFilters: Filter[] = [];
+const allFilters: Filter[][] = [];
 
 function fakeClient() {
   const make = (): any => {
     const filters: Filter[] = [];
+    allFilters.push(filters);
     lastFilters = filters;
     const chain: any = {
       select: () => chain,
@@ -46,9 +48,10 @@ import {
   getTickerUpdates, getHomeBulletin,
 } from "@/services/contentPostService";
 
-const hasExamNull = () => lastFilters.some(([c, op, v]) => c === "exam_id" && op === "is" && v === null);
+const hasExamNull = (filters: Filter[] = lastFilters) => filters.some(([c, op, v]) => c === "exam_id" && op === "is" && v === null);
+const hasExamNotNull = (filters: Filter[] = lastFilters) => filters.some(([c, op, v]) => c === "exam_id" && op === "not:is" && v === null);
 
-beforeEach(() => { clientRef = fakeClient(); lastFilters = []; });
+beforeEach(() => { clientRef = fakeClient(); lastFilters = []; allFilters.length = 0; });
 
 describe("generic content_post readers exclude exam-linked updates", () => {
   it("getLatestByContentType", async () => { await getLatestByContentType("result", 5); expect(hasExamNull()).toBe(true); });
@@ -77,15 +80,15 @@ describe("the exam-page reader is the ONLY one that reads by exam_id", () => {
 // generic readers above). These two must filter exam_id NOT NULL and must never
 // carry the generic exam_id-is-null filter.
 describe("ticker/home pools are exam-linked by design", () => {
-  const hasExamNotNull = () => lastFilters.some(([c, op, v]) => c === "exam_id" && op === "not:is" && v === null);
   it("getTickerUpdates filters exam-linked, never generic", async () => {
     await getTickerUpdates(8);
     expect(hasExamNotNull()).toBe(true);
     expect(hasExamNull()).toBe(false);
   });
-  it("getHomeBulletin filters exam-linked, never generic", async () => {
+  it("getHomeBulletin combines exam-linked updates with the public bulletin pool", async () => {
     await getHomeBulletin();
-    expect(hasExamNotNull()).toBe(true);
-    expect(hasExamNull()).toBe(false);
+    expect(allFilters.some(hasExamNotNull)).toBe(true);
+    expect(allFilters.some((filters) => filters.some(([c, op, v]) => c === "section" && op === "eq" && v === "bulletin"))).toBe(true);
+    expect(allFilters.some(hasExamNull)).toBe(false);
   });
 });

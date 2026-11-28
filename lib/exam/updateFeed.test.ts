@@ -69,6 +69,11 @@ describe("tickerPool / homeBulletinPool", () => {
     const many = Array.from({ length: 12 }, (_, i) => post({ id: "m" + i, updatedAt: "2026-10-2" + ((i % 8) + 1) }));
     expect(tickerPool(many, NOW)).toHaveLength(8);
   });
+  it("admits a dated public bulletin with a real official or related link", () => {
+    const bulletin = post({ id: "bulletin", section: "bulletin", sourceLink: "https://official.example/notice", examEntityId: "", examSlug: null, examPillar: null });
+    expect(homeBulletinPool([bulletin], NOW).map((p) => p.id)).toEqual(["bulletin"]);
+    expect(tickerPool([bulletin], NOW).map((p) => p.id)).toEqual([]);
+  });
   it("isLinkable requires the stored exam join - no invented URLs", () => {
     expect(isLinkable(post({ examSlug: null }))).toBe(false);
     expect(isLinkable(post({}))).toBe(true);

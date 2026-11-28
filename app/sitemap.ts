@@ -9,7 +9,7 @@ import {
 import { getRegionsWithRecords } from "@/services/regionService";
 import { HIGH_PRIORITY_SLUGS } from "@/lib/seo/keywords";
 import { contentTypeHasData, type HasDataView } from "@/lib/sectionRegistry";
-import { ctPagesWithOwnContent, examPostUpdatedAts } from "@/services/contentPostService";
+import { ctPagesWithOwnContent, examPostUpdatedAts, getPublishedBulletins } from "@/services/contentPostService";
 import { ctCanonicalVerdict } from "@/lib/seo/canonicalOwnership";
 import { pillarToUrlSegment } from "@/lib/exam/pillarUrl";
 import { CONTENT_HUBS, resolveHubPresence, resolveHubLatestDates } from "@/lib/hubs/contentHubs";
@@ -290,7 +290,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
 /** The full, database-backed sitemap — unchanged in behaviour, now callable from the wrapper. */
 async function buildFullSitemap(): Promise<MetadataRoute.Sitemap> {
-  const [exams, blogPosts, cmsPages, sarkariEntries, regionsWithRecords, ctOwnContent, postDates] = await Promise.all([
+  const [exams, blogPosts, cmsPages, sarkariEntries, regionsWithRecords, ctOwnContent, postDates, bulletins] = await Promise.all([
     getAllExams(),
     getAllBlogPosts(),
     getAllPublishedPages(),
@@ -300,6 +300,8 @@ async function buildFullSitemap(): Promise<MetadataRoute.Sitemap> {
     ctPagesWithOwnContent(),
     // Trustworthy freshness: newest published update date per exam (one resolveLastUpdated source).
     examPostUpdatedAts(),
+    // A bulletin index is submitted only after an editor publishes real content.
+    getPublishedBulletins(1),
   ]);
 
   // ── Content-type hubs ────────────────────────────
@@ -333,6 +335,9 @@ async function buildFullSitemap(): Promise<MetadataRoute.Sitemap> {
   // The list itself now lives at module scope (E2), so the degraded build emits exactly this
   // block and the two can never drift apart.
   const staticPages: MetadataRoute.Sitemap = STATIC_PAGES;
+  const bulletinPages: MetadataRoute.Sitemap = bulletins.length > 0
+    ? [{ url: `${BASE}/bulletins`, changeFrequency: "daily" as const, priority: 0.7 }]
+    : [];
 
   // ── Content-type data gate: the view when it answers, the old rule when it does not ──
   // getAllExams() omits exam_editions.content_modules, so contentTypeHasData() can only
@@ -540,6 +545,7 @@ async function buildFullSitemap(): Promise<MetadataRoute.Sitemap> {
 
   return submitted([
     ...staticPages,
+    ...bulletinPages,
     ...hubPages,
     ...sarkariHubPages,
     ...examPages,

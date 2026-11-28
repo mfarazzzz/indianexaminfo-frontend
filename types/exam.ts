@@ -257,4 +257,11 @@ export type ContentPost = {
   examSlug?: string | null;
   examCategorySlug?: string | null;
   examPillar?: string | null;
+  /** Batch 15 public bulletin fields, stored on a news content_post. */
+  section?: string | null;
+  sourceLink?: string | null;
+  bulletinKind?: "alert" | "result" | "admit-card" | "correction" | null;
+  bulletinDate?: string | null;
+  relatedVacancySlug?: string | null;
+  linkedVerified?: boolean | null;
 };

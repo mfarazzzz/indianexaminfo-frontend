@@ -16,8 +16,11 @@ const KIND_TONE: Record<string, string> = { provisional: "is-neutral", final: "i
  * timestamps, palette kind badges.
  */
 export function LatestUpdatesSection({ posts }: { posts: ContentPost[] }) {
-  const items = posts.filter((p) => p.title?.trim() && p.examSlug && p.examPillar);
+  const items = posts.filter((p) => p.title?.trim() && (p.examSlug && p.examPillar || p.section === "bulletin" && (p.sourceLink || p.relatedVacancySlug)));
   if (items.length === 0) return null;
+  const hrefFor = (p: ContentPost) => p.examSlug && p.examPillar
+    ? getExamEntityHref({ pillar: p.examPillar, category: p.examCategorySlug ?? "", slug: p.examSlug })
+    : p.relatedVacancySlug ? `/sarkari-naukri/${p.relatedVacancySlug}` : p.sourceLink || "/bulletins";
   return (
     <section aria-label="Latest updates" className="bg-card border border-border rounded-[14px] p-4" data-testid="home-latest-updates">
       <h2 className="font-heading font-semibold text-[1.05rem] text-gray-800 mb-2">Latest Updates / ताज़ा अपडेट</h2>
@@ -25,19 +28,21 @@ export function LatestUpdatesSection({ posts }: { posts: ContentPost[] }) {
         {items.map((p) => (
           <li key={p.id}>
             <Link
-              href={getExamEntityHref({ pillar: p.examPillar!, category: p.examCategorySlug ?? "", slug: p.examSlug! })}
+              href={hrefFor(p)}
               prefetch={false}
               className="group flex items-start justify-between gap-3 py-2"
             >
               <span className="min-w-0">
                 <span className="block text-sm font-semibold text-gray-900 group-hover:text-[#1d4ed8] leading-snug">{p.title}</span>
-                <span className="block text-xs text-gray-500 mt-0.5 truncate">{p.examEntityName || p.examSlug}</span>
+                <span className="block text-xs text-gray-500 mt-0.5 truncate">{p.section === "bulletin" ? p.excerpt : p.examEntityName || p.examSlug}</span>
               </span>
               <span className="flex items-center gap-2 shrink-0">
                 {p.kind && p.kind !== "withdrawn" && (
                   <span className={`exam-kind ${KIND_TONE[p.kind] ?? "is-neutral"}`}>{KIND_LABEL[p.kind] ?? p.kind}</span>
                 )}
                 {p.verifiedBy && <span className="exam-kind is-final">Verified</span>}
+                {p.linkedVerified === false && <span className="exam-kind is-withdrawn">Unverified</span>}
+                {p.linkedVerified === true && !p.verifiedBy && <span className="exam-kind is-final">Verified</span>}
                 <time className="text-xs text-gray-500">{formatDate(p.publishedAt || p.updatedAt)}</time>
               </span>
             </Link>

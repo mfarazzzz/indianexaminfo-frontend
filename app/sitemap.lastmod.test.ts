@@ -28,6 +28,7 @@ vi.mock("@/services/contentTypesService", () => ({ getContentTypesByExam: vi.fn(
 vi.mock("@/services/contentPostService", () => ({
   ctPagesWithOwnContent: vi.fn(async () => ({})),
   examPostUpdatedAts: vi.fn(async () => ({ b1: ["2026-10-05T00:00:00Z"] } as Record<string, string[]>)),
+  getPublishedBulletins: vi.fn(async () => []),
 }));
 vi.mock("@/lib/hubs/contentHubs", () => ({
   CONTENT_HUBS: [

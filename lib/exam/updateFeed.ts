@@ -64,6 +64,11 @@ export function isLinkable(post: ContentPost): boolean {
   return !!(post.examEntityId && post.examSlug && post.examPillar);
 }
 
+/** A public bulletin may link to an official source or a related vacancy instead of an exam. */
+export function isPublicBulletin(post: ContentPost): boolean {
+  return post.section === "bulletin" && !!(post.sourceLink || post.relatedVacancySlug || (post.examEntityId && post.examSlug && post.examPillar));
+}
+
 /** B3 ticker pool: published, exam-linked, not withdrawn, not expired,
  *  newest first, capped. Empty array → the ticker renders NOTHING. */
 export function tickerPool(posts: ContentPost[], nowISO: string, cap = TICKER_CAP): ContentPost[] {
@@ -75,6 +80,6 @@ export function tickerPool(posts: ContentPost[], nowISO: string, cap = TICKER_CA
 
 /** B4 home pool: same eligibility, pinned-first (cap 3), fill to 6 total. */
 export function homeBulletinPool(posts: ContentPost[], nowISO: string): ContentPost[] {
-  const live = posts.filter((p) => isLiveUpdate(p, nowISO) && isLinkable(p) && p.title?.trim());
+  const live = posts.filter((p) => isLiveUpdate(p, nowISO) && (isLinkable(p) || isPublicBulletin(p)) && p.title?.trim());
   return orderUpdatesForReader(live, { pinnedCap: PINNED_CAP, totalCap: HOME_CAP });
 }

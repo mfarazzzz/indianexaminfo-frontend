@@ -61,6 +61,7 @@ vi.mock("@/services/contentTypesService", () => ({
 vi.mock("@/services/contentPostService", () => ({
   ctPagesWithOwnContent: vi.fn(async () => ({})),
   examPostUpdatedAts: vi.fn(async () => ({})),
+  getPublishedBulletins: vi.fn(async () => []),
 }));
 vi.mock("@/lib/hubs/contentHubs", () => ({
   CONTENT_HUBS: [],
