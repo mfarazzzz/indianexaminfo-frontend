@@ -1,0 +1,6 @@
+BATCH16 LIGHTHOUSE deps-step3-mobile preset=mobile runs=1
+/: LCP=3535ms CLS=0 TBT=1053ms a11y=0.95 perf=0.66 total=342KB failures=color-contrast(5),heading-order(1)
+/sarkari-naukri/ssc/ssc-cgl: LCP=3420ms CLS=0 TBT=397ms a11y=0.93 perf=0.81 total=347KB failures=color-contrast(2),aria-hidden-focus(1)
+/sarkari-naukri/up-swasthya-vibhag-ambulance-driver-2026: LCP=3481ms CLS=0 TBT=390ms a11y=1 perf=0.8 total=342KB failures=none
+/sarkari-naukri: LCP=3634ms CLS=0 TBT=691ms a11y=0.96 perf=0.71 total=836KB failures=color-contrast(30)
+/blog/exam-prep/clat-2026-preparation-strategy: LCP=3294ms CLS=0 TBT=646ms a11y=0.96 perf=0.74 total=345KB failures=color-contrast(20)
