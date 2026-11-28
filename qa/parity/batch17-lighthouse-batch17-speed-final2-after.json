@@ -1,0 +1,816 @@
+[
+  {
+    "path": "/",
+    "n": 3,
+    "lcpMs": 3373,
+    "cls": 0,
+    "tbtMs": 390,
+    "totalKB": 316,
+    "a11y": 0.95,
+    "perf": 0.82,
+    "ttfbMs": 38,
+    "lcpElements": [
+      {
+        "selector": "details.sm:hidden > summary.flex > div.min-w-0 > span.block",
+        "snippet": "<span class=\"block text-sm font-semibold text-gray-900 leading-snug mt-0.5 break-words\">",
+        "nodeLabel": "UP Sahayak Lekhakar (Assistant Accountant)",
+        "boundingRect": {
+          "top": 139,
+          "bottom": 158,
+          "left": 32,
+          "right": 336,
+          "width": 304,
+          "height": 19
+        }
+      }
+    ],
+    "lcpPhases": [
+      {
+        "phase": "TTFB",
+        "timing": 495.299,
+        "percent": "15%"
+      },
+      {
+        "phase": "Load Delay",
+        "timing": 0,
+        "percent": "0%"
+      },
+      {
+        "phase": "Load Time",
+        "timing": 0,
+        "percent": "0%"
+      },
+      {
+        "phase": "Render Delay",
+        "timing": 2877.299,
+        "percent": "85%"
+      }
+    ],
+    "renderBlocking": [
+      {
+        "url": "http://localhost:3108/_next/static/css/1c784498064256ca.css",
+        "totalBytes": 12334,
+        "wastedMs": 195
+      }
+    ],
+    "topResources": [
+      {
+        "url": "http://localhost:3108/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+        "resourceType": "Script",
+        "transferSize": 55682,
+        "startTime": null,
+        "endTime": null,
+        "priority": "Low"
+      },
+      {
+        "url": "http://localhost:3108/_next/static/media/d8eaaef4aa8085a5-s.p.woff2",
+        "resourceType": "Font",
+        "transferSize": 50106,
+        "startTime": null,
+        "endTime": null,
+        "priority": "VeryHigh"
+      },
+      {
+        "url": "http://localhost:3108/_next/static/chunks/1255-b84741b894bb9354.js",
+        "resourceType": "Script",
+        "transferSize": 48023,
+        "startTime": null,
+        "endTime": null,
+        "priority": "Low"
+      },
+      {
+        "url": "http://localhost:3108/_next/static/media/41ac5fa582a79a1a-s.p.woff2",
+        "resourceType": "Font",
+        "transferSize": 47922,
+        "startTime": null,
+        "endTime": null,
+        "priority": "VeryHigh"
+      },
+      {
+        "url": "http://localhost:3108/",
+        "resourceType": "Document",
+        "transferSize": 41545,
+        "startTime": null,
+        "endTime": null,
+        "priority": "VeryHigh"
+      },
+      {
+        "url": "http://localhost:3108/icons/icon.svg",
+        "resourceType": "Other",
+        "transferSize": 15613,
+        "startTime": null,
+        "endTime": null,
+        "priority": "High"
+      },
+      {
+        "url": "http://localhost:3108/_next/static/css/1c784498064256ca.css",
+        "resourceType": "Stylesheet",
+        "transferSize": 12334,
+        "startTime": null,
+        "endTime": null,
+        "priority": "VeryHigh"
+      },
+      {
+        "url": "http://localhost:3108/_next/static/chunks/app/layout-ad401f998fee29b8.js",
+        "resourceType": "Script",
+        "transferSize": 8794,
+        "startTime": null,
+        "endTime": null,
+        "priority": "Low"
+      }
+    ],
+    "mainthread": [
+      {
+        "group": "Style & Layout",
+        "duration": 1534.4720000000002
+      },
+      {
+        "group": "Script Evaluation",
+        "duration": 1071.351999999999
+      },
+      {
+        "group": "Other",
+        "duration": 861.5919999999995
+      },
+      {
+        "group": "Script Parsing & Compilation",
+        "duration": 198.46
+      },
+      {
+        "group": "Parse HTML & CSS",
+        "duration": 87.90399999999997
+      },
+      {
+        "group": "Rendering",
+        "duration": 87.23999999999997
+      }
+    ],
+    "longTasks": [
+      {
+        "url": "http://localhost:3108/",
+        "startTime": 1057.299,
+        "duration": 681
+      },
+      {
+        "url": "http://localhost:3108/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+        "startTime": 2985.897,
+        "duration": 346
+      },
+      {
+        "url": "Unattributable",
+        "startTime": 893.299,
+        "duration": 133
+      },
+      {
+        "url": "Unattributable",
+        "startTime": 800.299,
+        "duration": 93
+      },
+      {
+        "url": "http://localhost:3108/_next/static/chunks/1255-b84741b894bb9354.js",
+        "startTime": 3530.897,
+        "duration": 74
+      },
+      {
+        "url": "http://localhost:3108/",
+        "startTime": 1876.299,
+        "duration": 59
+      },
+      {
+        "url": "http://localhost:3108/_next/static/chunks/1255-b84741b894bb9354.js",
+        "startTime": 2835.897,
+        "duration": 57
+      },
+      {
+        "url": "http://localhost:3108/_next/static/chunks/1255-b84741b894bb9354.js",
+        "startTime": 3476.897,
+        "duration": 54
+      },
+      {
+        "url": "http://localhost:3108/_next/static/chunks/3401-0dcb64e5e6c2b808.js",
+        "startTime": 3331.897,
+        "duration": 52
+      },
+      {
+        "url": "http://localhost:3108/",
+        "startTime": 1985.299,
+        "duration": 50
+      }
+    ],
+    "failures": [
+      {
+        "id": "color-contrast",
+        "nodes": 5
+      },
+      {
+        "id": "heading-order",
+        "nodes": 1
+      }
+    ],
+    "finalUrl": "http://localhost:3108/",
+    "runs": [
+      {
+        "lcp": 3420,
+        "cls": 0,
+        "tbt": 475,
+        "a11y": 0.95,
+        "perf": 0.78
+      },
+      {
+        "lcp": 3325,
+        "cls": 0,
+        "tbt": 390,
+        "a11y": 0.95,
+        "perf": 0.82
+      },
+      {
+        "lcp": 3373,
+        "cls": 0,
+        "tbt": 328,
+        "a11y": 0.95,
+        "perf": 0.83
+      }
+    ]
+  },
+  {
+    "path": "/sarkari-naukri/up-swasthya-vibhag-ambulance-driver-2026",
+    "n": 3,
+    "lcpMs": 3355,
+    "cls": 0,
+    "tbtMs": 287,
+    "totalKB": 334,
+    "a11y": 1,
+    "perf": 0.85,
+    "ttfbMs": 216,
+    "lcpElements": [
+      {
+        "selector": "div.grid > div > div.mb-6 > h1.font-heading",
+        "snippet": "<h1 class=\"font-heading font-bold text-2xl text-gray-900 mb-2\">",
+        "nodeLabel": "UP Health Department 108 Ambulance Driver 2026 – 1,200 Posts",
+        "boundingRect": {
+          "top": 193,
+          "bottom": 289,
+          "left": 16,
+          "right": 396,
+          "width": 380,
+          "height": 96
+        }
+      }
+    ],
+    "lcpPhases": [
+      {
+        "phase": "TTFB",
+        "timing": 481.25125,
+        "percent": "14%"
+      },
+      {
+        "phase": "Load Delay",
+        "timing": 0,
+        "percent": "0%"
+      },
+      {
+        "phase": "Load Time",
+        "timing": 0,
+        "percent": "0%"
+      },
+      {
+        "phase": "Render Delay",
+        "timing": 2873.2512500000003,
+        "percent": "86%"
+      }
+    ],
+    "renderBlocking": [
+      {
+        "url": "http://localhost:3108/_next/static/css/1c784498064256ca.css",
+        "totalBytes": 12334,
+        "wastedMs": 181
+      }
+    ],
+    "topResources": [
+      {
+        "url": "http://localhost:3108/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+        "resourceType": "Script",
+        "transferSize": 55682,
+        "startTime": null,
+        "endTime": null,
+        "priority": "Low"
+      },
+      {
+        "url": "http://localhost:3108/_next/static/media/d8eaaef4aa8085a5-s.p.woff2",
+        "resourceType": "Font",
+        "transferSize": 50106,
+        "startTime": null,
+        "endTime": null,
+        "priority": "VeryHigh"
+      },
+      {
+        "url": "http://localhost:3108/_next/static/chunks/1255-b84741b894bb9354.js",
+        "resourceType": "Script",
+        "transferSize": 48023,
+        "startTime": null,
+        "endTime": null,
+        "priority": "Low"
+      },
+      {
+        "url": "http://localhost:3108/_next/static/media/41ac5fa582a79a1a-s.p.woff2",
+        "resourceType": "Font",
+        "transferSize": 47922,
+        "startTime": null,
+        "endTime": null,
+        "priority": "VeryHigh"
+      },
+      {
+        "url": "http://localhost:3108/_next/static/media/4abaaf15b76a1dbb-s.woff2",
+        "resourceType": "Font",
+        "transferSize": 44262,
+        "startTime": null,
+        "endTime": null,
+        "priority": "VeryHigh"
+      },
+      {
+        "url": "http://localhost:3108/sarkari-naukri/up-swasthya-vibhag-ambulance-driver-2026",
+        "resourceType": "Document",
+        "transferSize": 16046,
+        "startTime": null,
+        "endTime": null,
+        "priority": "VeryHigh"
+      },
+      {
+        "url": "http://localhost:3108/icons/icon.svg",
+        "resourceType": "Other",
+        "transferSize": 15613,
+        "startTime": null,
+        "endTime": null,
+        "priority": "High"
+      },
+      {
+        "url": "http://localhost:3108/_next/static/css/1c784498064256ca.css",
+        "resourceType": "Stylesheet",
+        "transferSize": 12334,
+        "startTime": null,
+        "endTime": null,
+        "priority": "VeryHigh"
+      }
+    ],
+    "mainthread": [
+      {
+        "group": "Style & Layout",
+        "duration": 1048.496
+      },
+      {
+        "group": "Script Evaluation",
+        "duration": 774.2919999999999
+      },
+      {
+        "group": "Other",
+        "duration": 598.5200000000004
+      },
+      {
+        "group": "Script Parsing & Compilation",
+        "duration": 117.89599999999999
+      },
+      {
+        "group": "Parse HTML & CSS",
+        "duration": 63.684000000000005
+      },
+      {
+        "group": "Rendering",
+        "duration": 33.96000000000001
+      }
+    ],
+    "longTasks": [
+      {
+        "url": "http://localhost:3108/sarkari-naukri/up-swasthya-vibhag-ambulance-driver-2026",
+        "startTime": 923.25125,
+        "duration": 486
+      },
+      {
+        "url": "http://localhost:3108/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+        "startTime": 3093.75375,
+        "duration": 334
+      },
+      {
+        "url": "Unattributable",
+        "startTime": 781.25125,
+        "duration": 108
+      },
+      {
+        "url": "http://localhost:3108/_next/static/chunks/1255-b84741b894bb9354.js",
+        "startTime": 3471.75375,
+        "duration": 62
+      },
+      {
+        "url": "http://localhost:3108/_next/static/chunks/1255-b84741b894bb9354.js",
+        "startTime": 3533.75375,
+        "duration": 59
+      }
+    ],
+    "failures": [],
+    "finalUrl": "http://localhost:3108/sarkari-naukri/up-swasthya-vibhag-ambulance-driver-2026",
+    "runs": [
+      {
+        "lcp": 3355,
+        "cls": 0,
+        "tbt": 287,
+        "a11y": 1,
+        "perf": 0.85
+      },
+      {
+        "lcp": 3508,
+        "cls": 0,
+        "tbt": 349,
+        "a11y": 1,
+        "perf": 0.81
+      },
+      {
+        "lcp": 2898,
+        "cls": 0,
+        "tbt": 132,
+        "a11y": 1,
+        "perf": 0.93
+      }
+    ]
+  },
+  {
+    "path": "/sarkari-naukri/ssc/ssc-cgl",
+    "n": 3,
+    "lcpMs": 3107,
+    "cls": 0.027,
+    "tbtMs": 281,
+    "totalKB": 339,
+    "a11y": 0.93,
+    "perf": 0.81,
+    "ttfbMs": 15,
+    "lcpElements": [
+      {
+        "selector": "div.exam-page > div.grid > div.exam-content > p.exam-notice-warn",
+        "snippet": "<p class=\"exam-notice-warn mb-3\">",
+        "nodeLabel": "Compiled from the official notification. Not yet verified by our editors. Alway…",
+        "boundingRect": {
+          "top": 237,
+          "bottom": 323,
+          "left": 16,
+          "right": 396,
+          "width": 380,
+          "height": 86
+        }
+      }
+    ],
+    "lcpPhases": [
+      {
+        "phase": "TTFB",
+        "timing": 476.0209,
+        "percent": "15%"
+      },
+      {
+        "phase": "Load Delay",
+        "timing": 0,
+        "percent": "0%"
+      },
+      {
+        "phase": "Load Time",
+        "timing": 0,
+        "percent": "0%"
+      },
+      {
+        "phase": "Render Delay",
+        "timing": 2631.0209,
+        "percent": "85%"
+      }
+    ],
+    "renderBlocking": [
+      {
+        "url": "http://localhost:3108/_next/static/css/1c784498064256ca.css",
+        "totalBytes": 12334,
+        "wastedMs": 176
+      }
+    ],
+    "topResources": [
+      {
+        "url": "http://localhost:3108/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+        "resourceType": "Script",
+        "transferSize": 55682,
+        "startTime": null,
+        "endTime": null,
+        "priority": "Low"
+      },
+      {
+        "url": "http://localhost:3108/_next/static/media/d8eaaef4aa8085a5-s.p.woff2",
+        "resourceType": "Font",
+        "transferSize": 50106,
+        "startTime": null,
+        "endTime": null,
+        "priority": "VeryHigh"
+      },
+      {
+        "url": "http://localhost:3108/_next/static/chunks/1255-b84741b894bb9354.js",
+        "resourceType": "Script",
+        "transferSize": 48023,
+        "startTime": null,
+        "endTime": null,
+        "priority": "Low"
+      },
+      {
+        "url": "http://localhost:3108/_next/static/media/41ac5fa582a79a1a-s.p.woff2",
+        "resourceType": "Font",
+        "transferSize": 47922,
+        "startTime": null,
+        "endTime": null,
+        "priority": "VeryHigh"
+      },
+      {
+        "url": "http://localhost:3108/_next/static/media/558ca1a6aa3cb55e-s.p.woff2",
+        "resourceType": "Font",
+        "transferSize": 32526,
+        "startTime": null,
+        "endTime": null,
+        "priority": "VeryHigh"
+      },
+      {
+        "url": "http://localhost:3108/sarkari-naukri/ssc/ssc-cgl",
+        "resourceType": "Document",
+        "transferSize": 21764,
+        "startTime": null,
+        "endTime": null,
+        "priority": "VeryHigh"
+      },
+      {
+        "url": "http://localhost:3108/icons/icon.svg",
+        "resourceType": "Other",
+        "transferSize": 15613,
+        "startTime": null,
+        "endTime": null,
+        "priority": "High"
+      },
+      {
+        "url": "http://localhost:3108/_next/static/css/1c784498064256ca.css",
+        "resourceType": "Stylesheet",
+        "transferSize": 12334,
+        "startTime": null,
+        "endTime": null,
+        "priority": "VeryHigh"
+      }
+    ],
+    "mainthread": [
+      {
+        "group": "Style & Layout",
+        "duration": 717.58
+      },
+      {
+        "group": "Other",
+        "duration": 404.9000000000001
+      },
+      {
+        "group": "Script Evaluation",
+        "duration": 398.9160000000007
+      },
+      {
+        "group": "Script Parsing & Compilation",
+        "duration": 79.15599999999998
+      },
+      {
+        "group": "Parse HTML & CSS",
+        "duration": 27.508
+      },
+      {
+        "group": "Rendering",
+        "duration": 21.375999999999994
+      }
+    ],
+    "longTasks": [
+      {
+        "url": "http://localhost:3108/sarkari-naukri/ssc/ssc-cgl",
+        "startTime": 824.0209,
+        "duration": 331
+      },
+      {
+        "url": "http://localhost:3108/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+        "startTime": 3078.0627,
+        "duration": 158
+      }
+    ],
+    "failures": [
+      {
+        "id": "color-contrast",
+        "nodes": 2
+      },
+      {
+        "id": "aria-hidden-focus",
+        "nodes": 1
+      }
+    ],
+    "finalUrl": "http://localhost:3108/sarkari-naukri/ssc/ssc-cgl",
+    "runs": [
+      {
+        "lcp": 3370,
+        "cls": 0,
+        "tbt": 281,
+        "a11y": 0.93,
+        "perf": 0.81
+      },
+      {
+        "lcp": 3107,
+        "cls": 0.027,
+        "tbt": 54,
+        "a11y": 0.93,
+        "perf": 0.93
+      },
+      {
+        "lcp": 2963,
+        "cls": 0.027,
+        "tbt": 506,
+        "a11y": 0.93,
+        "perf": 0.81
+      }
+    ]
+  },
+  {
+    "path": "/sarkari-naukri",
+    "n": 3,
+    "lcpMs": 2937,
+    "cls": 0,
+    "tbtMs": 47,
+    "totalKB": 340,
+    "a11y": 0.96,
+    "perf": 0.94,
+    "ttfbMs": 23,
+    "lcpElements": [
+      {
+        "selector": "div.container > div.grid > div > h1.font-heading",
+        "snippet": "<h1 class=\"font-heading font-bold text-2xl text-gray-900 mb-1\">",
+        "nodeLabel": "Sarkari Naukri 2026 — Government Jobs & Bharti",
+        "boundingRect": {
+          "top": 145,
+          "bottom": 209,
+          "left": 16,
+          "right": 396,
+          "width": 380,
+          "height": 64
+        }
+      }
+    ],
+    "lcpPhases": [
+      {
+        "phase": "TTFB",
+        "timing": 471.98645,
+        "percent": "16%"
+      },
+      {
+        "phase": "Load Delay",
+        "timing": 0,
+        "percent": "0%"
+      },
+      {
+        "phase": "Load Time",
+        "timing": 0,
+        "percent": "0%"
+      },
+      {
+        "phase": "Render Delay",
+        "timing": 2464.98645,
+        "percent": "84%"
+      }
+    ],
+    "renderBlocking": [
+      {
+        "url": "http://localhost:3108/_next/static/css/1c784498064256ca.css",
+        "totalBytes": 12334,
+        "wastedMs": 172
+      }
+    ],
+    "topResources": [
+      {
+        "url": "http://localhost:3108/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+        "resourceType": "Script",
+        "transferSize": 55682,
+        "startTime": null,
+        "endTime": null,
+        "priority": "Low"
+      },
+      {
+        "url": "http://localhost:3108/_next/static/media/d8eaaef4aa8085a5-s.p.woff2",
+        "resourceType": "Font",
+        "transferSize": 50106,
+        "startTime": null,
+        "endTime": null,
+        "priority": "VeryHigh"
+      },
+      {
+        "url": "http://localhost:3108/_next/static/chunks/1255-b84741b894bb9354.js",
+        "resourceType": "Script",
+        "transferSize": 48023,
+        "startTime": null,
+        "endTime": null,
+        "priority": "Low"
+      },
+      {
+        "url": "http://localhost:3108/_next/static/media/41ac5fa582a79a1a-s.p.woff2",
+        "resourceType": "Font",
+        "transferSize": 47922,
+        "startTime": null,
+        "endTime": null,
+        "priority": "VeryHigh"
+      },
+      {
+        "url": "http://localhost:3108/sarkari-naukri",
+        "resourceType": "Document",
+        "transferSize": 24431,
+        "startTime": null,
+        "endTime": null,
+        "priority": "VeryHigh"
+      },
+      {
+        "url": "http://localhost:3108/icons/icon.svg",
+        "resourceType": "Other",
+        "transferSize": 15613,
+        "startTime": null,
+        "endTime": null,
+        "priority": "High"
+      },
+      {
+        "url": "http://localhost:3108/_next/static/css/1c784498064256ca.css",
+        "resourceType": "Stylesheet",
+        "transferSize": 12334,
+        "startTime": null,
+        "endTime": null,
+        "priority": "VeryHigh"
+      },
+      {
+        "url": "http://localhost:3108/sarkari-naukri/karnataka-anganwadi-2026-mysore?_rsc=gSIrdcfyftxb-c9f",
+        "resourceType": "Fetch",
+        "transferSize": 10591,
+        "startTime": null,
+        "endTime": null,
+        "priority": "Low"
+      }
+    ],
+    "mainthread": [
+      {
+        "group": "Other",
+        "duration": 414.0440000000006
+      },
+      {
+        "group": "Script Evaluation",
+        "duration": 389.45600000000013
+      },
+      {
+        "group": "Style & Layout",
+        "duration": 342.78
+      },
+      {
+        "group": "Script Parsing & Compilation",
+        "duration": 56.211999999999996
+      },
+      {
+        "group": "Parse HTML & CSS",
+        "duration": 22.959999999999997
+      },
+      {
+        "group": "Rendering",
+        "duration": 20.639999999999997
+      }
+    ],
+    "longTasks": [
+      {
+        "url": "http://localhost:3108/sarkari-naukri",
+        "startTime": 821.98645,
+        "duration": 151
+      },
+      {
+        "url": "http://localhost:3108/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+        "startTime": 2915.95935,
+        "duration": 144
+      }
+    ],
+    "failures": [
+      {
+        "id": "color-contrast",
+        "nodes": 30
+      }
+    ],
+    "finalUrl": "http://localhost:3108/sarkari-naukri",
+    "runs": [
+      {
+        "lcp": 2937,
+        "cls": 0,
+        "tbt": 47,
+        "a11y": 0.96,
+        "perf": 0.94
+      },
+      {
+        "lcp": 2953,
+        "cls": 0,
+        "tbt": 68,
+        "a11y": 0.96,
+        "perf": 0.94
+      },
+      {
+        "lcp": 2810,
+        "cls": 0,
+        "tbt": 33,
+        "a11y": 0.96,
+        "perf": 0.95
+      }
+    ]
+  }
+]

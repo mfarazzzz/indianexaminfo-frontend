@@ -1,0 +1,5 @@
+BATCH17 LIGHTHOUSE batch17-speed-final2-after preset=mobile runs=3
+/: LCP=3373ms CLS=0 TBT=390ms a11y=0.95 perf=0.82 total=316KB TTFB=38ms failures=color-contrast(5),heading-order(1)
+/sarkari-naukri/up-swasthya-vibhag-ambulance-driver-2026: LCP=3355ms CLS=0 TBT=287ms a11y=1 perf=0.85 total=334KB TTFB=216ms failures=none
+/sarkari-naukri/ssc/ssc-cgl: LCP=3107ms CLS=0.027 TBT=281ms a11y=0.93 perf=0.81 total=339KB TTFB=15ms failures=color-contrast(2),aria-hidden-focus(1)
+/sarkari-naukri: LCP=2937ms CLS=0 TBT=47ms a11y=0.96 perf=0.94 total=340KB TTFB=23ms failures=color-contrast(30)

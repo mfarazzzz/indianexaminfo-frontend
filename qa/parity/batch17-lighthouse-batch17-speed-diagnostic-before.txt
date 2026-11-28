@@ -1,0 +1,5 @@
+BATCH17 LIGHTHOUSE batch17-speed-diagnostic-before preset=mobile runs=1
+/: LCP=3177ms CLS=0 TBT=93ms a11y=0.95 perf=0.92 total=342KB TTFB=18ms failures=color-contrast(5),heading-order(1)
+/sarkari-naukri/up-swasthya-vibhag-ambulance-driver-2026: LCP=3099ms CLS=0 TBT=103ms a11y=1 perf=0.92 total=349KB TTFB=11ms failures=none
+/sarkari-naukri/ssc/ssc-cgl: LCP=3123ms CLS=0.027 TBT=94ms a11y=0.93 perf=0.92 total=343KB TTFB=27ms failures=color-contrast(2),aria-hidden-focus(1)
+/sarkari-naukri: LCP=3439ms CLS=0 TBT=127ms a11y=0.96 perf=0.88 total=847KB TTFB=18ms failures=color-contrast(30)
