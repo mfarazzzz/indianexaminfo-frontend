@@ -70,7 +70,7 @@ export async function EditorialSpotlight() {
         </article>
 
         {/* Three smaller articles with colored section borders */}
-        <div className="flex flex-col gap-0 border border-border bg-white shadow-sm divide-y divide-border">
+        <div className="hidden lg:flex flex-col gap-0 border border-border bg-white shadow-sm divide-y divide-border">
           {rest.slice(0, 3).map((post) => {
             const border   = sectionBorder[post.section] ?? "border-l-4 border-gray-300";
             const textCol  = sectionText[post.section]   ?? "text-gray-500";

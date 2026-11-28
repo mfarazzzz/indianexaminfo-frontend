@@ -1,0 +1,168 @@
+[
+  {
+    "path": "/",
+    "n": 5,
+    "lcpMs": 793,
+    "cls": 0,
+    "tbtMs": 45,
+    "totalKB": 552,
+    "a11y": 0.94,
+    "perf": 0.99,
+    "failures": [
+      {
+        "id": "color-contrast",
+        "nodes": 29
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "nodes": 3
+      },
+      {
+        "id": "heading-order",
+        "nodes": 1
+      },
+      {
+        "id": "image-redundant-alt",
+        "nodes": 1
+      }
+    ],
+    "finalUrl": "http://localhost:3105/",
+    "runs": [
+      {
+        "lcp": 729.33565,
+        "cls": 0.000008410028941232017,
+        "tbt": 0,
+        "bytes": 565319,
+        "a11y": 0.94,
+        "perf": 1,
+        "finalUrl": "http://localhost:3105/",
+        "failures": [
+          {
+            "id": "color-contrast",
+            "nodes": 29
+          },
+          {
+            "id": "label-content-name-mismatch",
+            "nodes": 3
+          },
+          {
+            "id": "heading-order",
+            "nodes": 1
+          },
+          {
+            "id": "image-redundant-alt",
+            "nodes": 1
+          }
+        ]
+      },
+      {
+        "lcp": 809.6701999999998,
+        "cls": 0.000008410028941232017,
+        "tbt": 65,
+        "bytes": 565319,
+        "a11y": 0.94,
+        "perf": 0.99,
+        "finalUrl": "http://localhost:3105/",
+        "failures": [
+          {
+            "id": "color-contrast",
+            "nodes": 29
+          },
+          {
+            "id": "label-content-name-mismatch",
+            "nodes": 3
+          },
+          {
+            "id": "heading-order",
+            "nodes": 1
+          },
+          {
+            "id": "image-redundant-alt",
+            "nodes": 1
+          }
+        ]
+      },
+      {
+        "lcp": 791.31995,
+        "cls": 0.000008410028941232017,
+        "tbt": 45,
+        "bytes": 565319,
+        "a11y": 0.94,
+        "perf": 0.99,
+        "finalUrl": "http://localhost:3105/",
+        "failures": [
+          {
+            "id": "color-contrast",
+            "nodes": 29
+          },
+          {
+            "id": "label-content-name-mismatch",
+            "nodes": 3
+          },
+          {
+            "id": "heading-order",
+            "nodes": 1
+          },
+          {
+            "id": "image-redundant-alt",
+            "nodes": 1
+          }
+        ]
+      },
+      {
+        "lcp": 793.2199,
+        "cls": 0.000008410028941232017,
+        "tbt": 41,
+        "bytes": 565319,
+        "a11y": 0.94,
+        "perf": 0.99,
+        "finalUrl": "http://localhost:3105/",
+        "failures": [
+          {
+            "id": "color-contrast",
+            "nodes": 29
+          },
+          {
+            "id": "label-content-name-mismatch",
+            "nodes": 3
+          },
+          {
+            "id": "heading-order",
+            "nodes": 1
+          },
+          {
+            "id": "image-redundant-alt",
+            "nodes": 1
+          }
+        ]
+      },
+      {
+        "lcp": 814.01515,
+        "cls": 0.000008410028941232017,
+        "tbt": 49,
+        "bytes": 565319,
+        "a11y": 0.94,
+        "perf": 0.99,
+        "finalUrl": "http://localhost:3105/",
+        "failures": [
+          {
+            "id": "color-contrast",
+            "nodes": 29
+          },
+          {
+            "id": "label-content-name-mismatch",
+            "nodes": 3
+          },
+          {
+            "id": "heading-order",
+            "nodes": 1
+          },
+          {
+            "id": "image-redundant-alt",
+            "nodes": 1
+          }
+        ]
+      }
+    ]
+  }
+]

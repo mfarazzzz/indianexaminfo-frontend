@@ -1,0 +1,90 @@
+[
+  {
+    "key": "home",
+    "url": "/",
+    "width": 360,
+    "status": 200,
+    "overflow": 0,
+    "mainCount": 1,
+    "challenge": false,
+    "title": "Indian Exam Info: Sarkari Naukri, Result, Admit Card 2026",
+    "file": "batch16-home-after-home-360.png"
+  },
+  {
+    "key": "home",
+    "url": "/",
+    "width": 1366,
+    "status": 304,
+    "overflow": 0,
+    "mainCount": 1,
+    "challenge": false,
+    "title": "Indian Exam Info: Sarkari Naukri, Result, Admit Card 2026",
+    "file": "batch16-home-after-home-1366.png"
+  },
+  {
+    "key": "exam",
+    "url": "/board-exam/state/cbse/cbse-class-10",
+    "width": 360,
+    "status": 200,
+    "overflow": 0,
+    "mainCount": 1,
+    "challenge": false,
+    "title": "CBSE Class 10 Board Exam 2026 - Date Sheet, Result, Syllabus | IndianExamInfo",
+    "file": "batch16-home-after-exam-360.png"
+  },
+  {
+    "key": "exam",
+    "url": "/board-exam/state/cbse/cbse-class-10",
+    "width": 1366,
+    "status": 304,
+    "overflow": 0,
+    "mainCount": 1,
+    "challenge": false,
+    "title": "CBSE Class 10 Board Exam 2026 - Date Sheet, Result, Syllabus | IndianExamInfo",
+    "file": "batch16-home-after-exam-1366.png"
+  },
+  {
+    "key": "vacancy",
+    "url": "/sarkari-naukri/up-swasthya-vibhag-ambulance-driver-2026",
+    "width": 360,
+    "status": 200,
+    "overflow": 0,
+    "mainCount": 1,
+    "challenge": false,
+    "title": "UP Health Department 108 Ambulance Driver 2026 – 1,200 Posts | IndianExamInfo",
+    "file": "batch16-home-after-vacancy-360.png"
+  },
+  {
+    "key": "vacancy",
+    "url": "/sarkari-naukri/up-swasthya-vibhag-ambulance-driver-2026",
+    "width": 1366,
+    "status": 304,
+    "overflow": 0,
+    "mainCount": 1,
+    "challenge": false,
+    "title": "UP Health Department 108 Ambulance Driver 2026 – 1,200 Posts | IndianExamInfo",
+    "file": "batch16-home-after-vacancy-1366.png"
+  },
+  {
+    "key": "listing",
+    "url": "/sarkari-naukri",
+    "width": 360,
+    "status": 200,
+    "overflow": 0,
+    "mainCount": 1,
+    "challenge": false,
+    "title": "Sarkari Naukri 2026 — Latest Government Jobs & Bharti India | IndianExamInfo",
+    "file": "batch16-home-after-listing-360.png"
+  },
+  {
+    "key": "listing",
+    "url": "/sarkari-naukri",
+    "width": 1366,
+    "status": 304,
+    "overflow": 0,
+    "mainCount": 1,
+    "challenge": false,
+    "title": "Sarkari Naukri 2026 — Latest Government Jobs & Bharti India | IndianExamInfo",
+    "file": "batch16-home-after-listing-1366.png"
+  }
+]

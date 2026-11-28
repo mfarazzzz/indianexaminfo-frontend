@@ -26,7 +26,7 @@ export function BoardUniversityClient({
   const [active, setActive] = useState<string>("all");
   const activeSlug = tabs.find((t) => (active === "all" && t.slug === null) || t.slug === active)?.slug ?? null;
   const filtered = activeSlug ? exams.filter((e) => e.category === activeSlug) : exams;
-  const shown = filtered.slice(0, 6);
+  const shown = filtered.slice(0, 4);
 
   const headingId = `${heading.toLowerCase().replace(/\s+/g, "-")}-heading`;
 

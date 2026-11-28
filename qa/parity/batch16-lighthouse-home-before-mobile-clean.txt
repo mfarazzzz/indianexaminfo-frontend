@@ -1,0 +1,2 @@
+BATCH16 LIGHTHOUSE home-before-mobile-clean preset=mobile runs=3
+/ : LCP=3656ms CLS=0 TBT=588ms a11y=0.95 perf=0.73 total=552KB failures=color-contrast(24),label-content-name-mismatch(3),heading-order(1)

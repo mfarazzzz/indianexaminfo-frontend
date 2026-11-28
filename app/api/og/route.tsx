@@ -13,7 +13,7 @@ export const runtime = "edge";
 export async function GET(request: NextRequest) {
   const { searchParams } = new URL(request.url);
   const title  = searchParams.get("title")  ?? "IndianExamInfo";
-  const sub    = searchParams.get("sub")    ?? "India's Most Trusted Exam Portal";
+  const sub    = searchParams.get("sub")    ?? "Government jobs, exams, results and admit cards";
   const type   = searchParams.get("type")   ?? "default";
 
   const accentColor =

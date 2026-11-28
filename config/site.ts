@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: "IndianExamInfo",
-  tagline: "India's Most Trusted Exam Information Portal",
+  tagline: "Government jobs, exams, results and admit cards",
   url: "https://www.indianexaminfo.com",
   description:
     "Get latest updates on government jobs, entrance exams, board exams and university results. Admit cards, answer keys, syllabus, study material for all Indian competitive exams.",

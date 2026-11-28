@@ -12,7 +12,7 @@ export function SarkariNaukriClient({ exams, tabs }: { exams: ExamEntity[]; tabs
   const [active, setActive] = useState<string>("all");
   const activeSlug = tabs.find((t) => (active === "all" && t.slug === null) || t.slug === active)?.slug ?? null;
   const filtered = activeSlug ? exams.filter((e) => e.category === activeSlug) : exams;
-  const shown = filtered.slice(0, 6);
+  const shown = filtered.slice(0, 4);
 
   return (
     <section aria-labelledby="govt-jobs-heading" className="py-6 border-b border-gray-100">

@@ -1,0 +1,26 @@
+[
+  {
+    "path": "/",
+    "n": 3,
+    "lcpMs": 3302,
+    "cls": 0,
+    "tbtMs": 76,
+    "totalKB": 553,
+    "a11y": 0.95,
+    "perf": 0.91,
+    "failures": [
+      {
+        "id": "color-contrast",
+        "nodes": 24
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "nodes": 3
+      },
+      {
+        "id": "heading-order",
+        "nodes": 1
+      }
+    ]
+  }
+]

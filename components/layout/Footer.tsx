@@ -66,7 +66,7 @@ export async function Footer() {
               <span className="font-heading font-bold text-white text-base">IndianExamInfo</span>
             </div>
             <p className="text-xs text-white/60 leading-relaxed mb-4">
-              India&apos;s most trusted exam information portal. Government Jobs, Entrance Exams, Board &amp; University Results.
+              Government jobs, entrance exams, board results and university updates.
             </p>
             <div className="flex gap-3 flex-wrap">
               {[

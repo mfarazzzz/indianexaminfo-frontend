@@ -1,0 +1,2 @@
+BATCH16 LIGHTHOUSE home-before-desktop-clean preset=desktop runs=5
+/ : LCP=793ms CLS=0 TBT=45ms a11y=0.94 perf=0.99 total=552KB failures=color-contrast(29),label-content-name-mismatch(3),heading-order(1),image-redundant-alt(1)

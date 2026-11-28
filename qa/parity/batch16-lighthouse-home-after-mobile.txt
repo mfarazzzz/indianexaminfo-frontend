@@ -1,0 +1,2 @@
+BATCH16 LIGHTHOUSE home-after-mobile preset=mobile runs=3
+/: LCP=3160ms CLS=0 TBT=71ms a11y=0.95 perf=0.92 total=341KB failures=color-contrast(5),heading-order(1)

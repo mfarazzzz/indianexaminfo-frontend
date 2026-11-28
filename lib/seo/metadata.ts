@@ -4,7 +4,7 @@ import { gscVerificationMeta } from "@/config/env";
 import { isTestSlug, TEST_SLUG_PREFIX } from "@/lib/testContent";
 import type { BuildMetadataProps } from "@/types/seo";
 
-const DEFAULT_OG_IMAGE = `${siteConfig.url}/api/og?title=${encodeURIComponent("IndianExamInfo — India's Most Trusted Exam Portal")}&type=default`;
+const DEFAULT_OG_IMAGE = `${siteConfig.url}/api/og?title=${encodeURIComponent("IndianExamInfo — Government jobs, exams, results and admit cards")}&type=default`;
 
 /**
  * K2 — the layout's `title.template` ("%s | IndianExamInfo") is the ONLY place the brand
@@ -30,7 +30,7 @@ export function buildExamMetadata({
   keywords = [],
   canonicalUrl,
   ogImage = DEFAULT_OG_IMAGE,
-  ogAlt = "IndianExamInfo — India's Most Trusted Exam Portal",
+  ogAlt = "IndianExamInfo — Government jobs, exams, results and admit cards",
   section,
   publishedAt,
   updatedAt,
@@ -135,14 +135,14 @@ export function buildExamMetadata({
 
 export function buildHomepageMetadata(): Metadata {
   return {
-    title: "IndianExamInfo — India's #1 Exam Portal | Sarkari Naukri, Entrance & Board Exams",
+    title: "IndianExamInfo — Government Jobs, Exams, Results and Admit Cards",
     description: siteConfig.description,
     keywords: [...siteConfig.keywords],
     alternates: {
       canonical: siteConfig.url,
     },
     openGraph: {
-      title: "IndianExamInfo — India's Most Trusted Exam Information Portal",
+      title: "IndianExamInfo — Government jobs, exams, results and admit cards",
       description: siteConfig.description,
       url: siteConfig.url,
       siteName: "IndianExamInfo",
@@ -153,7 +153,7 @@ export function buildHomepageMetadata(): Metadata {
     twitter: {
       card: "summary_large_image",
       site: siteConfig.twitterHandle,
-      title: "IndianExamInfo — India's #1 Exam Portal",
+      title: "IndianExamInfo — Government jobs, exams, results and admit cards",
       description: siteConfig.description,
       images: [DEFAULT_OG_IMAGE],
     },

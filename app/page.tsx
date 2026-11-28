@@ -77,7 +77,7 @@ export default async function HomePage() {
   return (
     <>
       <h1 className="sr-only">
-        {siteConfig.name} — India&apos;s Most Trusted Exam Information Portal
+        {siteConfig.name} — Government jobs, exams, results and admit cards
       </h1>
 
       {/* ── Top leaderboard ad — hidden until a real creative is served ── */}
@@ -98,8 +98,12 @@ export default async function HomePage() {
         </div>
       </div>
 
-      {/* ③ Five destination cards — full width, below the hero */}
-      <section className="py-6">
+      <div className="container mx-auto px-4 pt-4">
+        <LatestUpdatesSection posts={homeUpdates} />
+      </div>
+
+      {/* ③ Compact category gateway — two rows on phone, one on desktop */}
+      <section className="py-4">
         <div className="container mx-auto px-4">
           <AudienceGateway />
         </div>
@@ -112,18 +116,12 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* ⑤ Main two-column layout: Latest Updates + sidebar, then sections */}
+      {/* ⑤ Main two-column layout: exam lists + desktop sidebar */}
       <div className="container mx-auto px-4 py-6">
         <div className="grid grid-cols-1 lg:grid-cols-[1fr_300px] gap-6">
 
           {/* Main column */}
           <div className="min-w-0 space-y-8">
-
-            {/* B4 (owner decision 22 Oct): the home "Latest Updates" card - pinned
-                exam updates first (max 3), newest fill, 6 total, NOTHING when empty.
-                Generic news stays out (it has /news); the deadline strip + sidebar
-                keep their distinct roles. */}
-            <LatestUpdatesSection posts={homeUpdates} />
 
             {/* Mid-page leaderboard — hidden until a real creative is served */}
             <div className="flex justify-center empty:hidden">

@@ -76,7 +76,7 @@ export async function HomeSidebar({
   const importantDates = buildImportantDateRows(exams, todayISO, stripExamIds ?? []);
 
   return (
-    <aside className="flex flex-col gap-5">
+    <aside className="hidden lg:flex flex-col gap-5">
       {/* Sidebar top ad — hidden until a real creative is served */}
       <AdSlot position="homepage-sidebar" size="300x250" hideWhenEmpty />
 

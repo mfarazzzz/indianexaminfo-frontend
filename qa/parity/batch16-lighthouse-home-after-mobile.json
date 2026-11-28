@@ -1,0 +1,22 @@
+[
+  {
+    "path": "/",
+    "n": 3,
+    "lcpMs": 3160,
+    "cls": 0,
+    "tbtMs": 71,
+    "totalKB": 341,
+    "a11y": 0.95,
+    "perf": 0.92,
+    "failures": [
+      {
+        "id": "color-contrast",
+        "nodes": 5
+      },
+      {
+        "id": "heading-order",
+        "nodes": 1
+      }
+    ]
+  }
+]
