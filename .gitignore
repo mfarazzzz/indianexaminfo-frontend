@@ -43,6 +43,14 @@ tc-done.txt
 # QA screenshot drop (local evidence only, not versioned)
 qa/screenshots/
 
+# Exploratory Lighthouse/debug artifacts. Dated batch evidence with non-scratch
+# names remains versioned; failed/parallel probes and raw inspect dumps do not.
+qa/parity/_*.json
+qa/parity/batch16-lighthouse-home-*-2.*
+qa/parity/batch16-lighthouse-home-*-final.*
+qa/parity/batch16-lighthouse-home-before-desktop-valid.*
+qa/parity/batch16-lighthouse-targets-after-home-*
+
 # Playwright session state (npm run cms:login lives in the CMS repo; this repo
 # only ever shoots public pages, but .auth/ is ignored here too so a stray
 # storageState can never be committed)
