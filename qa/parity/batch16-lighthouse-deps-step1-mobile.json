@@ -1,0 +1,178 @@
+[
+  {
+    "path": "/",
+    "n": 1,
+    "lcpMs": 3687,
+    "cls": 0,
+    "tbtMs": 682,
+    "totalKB": 342,
+    "a11y": 0.95,
+    "perf": 0.71,
+    "failures": [
+      {
+        "id": "color-contrast",
+        "nodes": 5
+      },
+      {
+        "id": "heading-order",
+        "nodes": 1
+      }
+    ],
+    "finalUrl": "http://localhost:3111/",
+    "runs": [
+      {
+        "lcp": 3686.6887499999993,
+        "cls": 0,
+        "tbt": 682.2075000000002,
+        "bytes": 349912,
+        "a11y": 0.95,
+        "perf": 0.71,
+        "finalUrl": "http://localhost:3111/",
+        "failures": [
+          {
+            "id": "color-contrast",
+            "nodes": 5
+          },
+          {
+            "id": "heading-order",
+            "nodes": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/sarkari-naukri/ssc/ssc-cgl",
+    "n": 1,
+    "lcpMs": 3443,
+    "cls": 0,
+    "tbtMs": 563,
+    "totalKB": 343,
+    "a11y": 0.93,
+    "perf": 0.76,
+    "failures": [
+      {
+        "id": "color-contrast",
+        "nodes": 2
+      },
+      {
+        "id": "aria-hidden-focus",
+        "nodes": 1
+      }
+    ],
+    "finalUrl": "http://localhost:3111/sarkari-naukri/ssc/ssc-cgl",
+    "runs": [
+      {
+        "lcp": 3443.014,
+        "cls": 0,
+        "tbt": 562.9860000000003,
+        "bytes": 351739,
+        "a11y": 0.93,
+        "perf": 0.76,
+        "finalUrl": "http://localhost:3111/sarkari-naukri/ssc/ssc-cgl",
+        "failures": [
+          {
+            "id": "color-contrast",
+            "nodes": 2
+          },
+          {
+            "id": "aria-hidden-focus",
+            "nodes": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/sarkari-naukri/up-swasthya-vibhag-ambulance-driver-2026",
+    "n": 1,
+    "lcpMs": 3293,
+    "cls": 0,
+    "tbtMs": 285,
+    "totalKB": 349,
+    "a11y": 1,
+    "perf": 0.85,
+    "failures": [],
+    "finalUrl": "http://localhost:3111/sarkari-naukri/up-swasthya-vibhag-ambulance-driver-2026",
+    "runs": [
+      {
+        "lcp": 3292.7883,
+        "cls": 0,
+        "tbt": 285,
+        "bytes": 357805,
+        "a11y": 1,
+        "perf": 0.85,
+        "finalUrl": "http://localhost:3111/sarkari-naukri/up-swasthya-vibhag-ambulance-driver-2026",
+        "failures": []
+      }
+    ]
+  },
+  {
+    "path": "/sarkari-naukri",
+    "n": 1,
+    "lcpMs": 3744,
+    "cls": 0,
+    "tbtMs": 642,
+    "totalKB": 851,
+    "a11y": 0.96,
+    "perf": 0.71,
+    "failures": [
+      {
+        "id": "color-contrast",
+        "nodes": 30
+      }
+    ],
+    "finalUrl": "http://localhost:3111/sarkari-naukri",
+    "runs": [
+      {
+        "lcp": 3744.02,
+        "cls": 0,
+        "tbt": 641.9749999999999,
+        "bytes": 870974,
+        "a11y": 0.96,
+        "perf": 0.71,
+        "finalUrl": "http://localhost:3111/sarkari-naukri",
+        "failures": [
+          {
+            "id": "color-contrast",
+            "nodes": 30
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/blog/exam-prep/clat-2026-preparation-strategy",
+    "n": 1,
+    "lcpMs": 3146,
+    "cls": 0,
+    "tbtMs": 382,
+    "totalKB": 345,
+    "a11y": 0.96,
+    "perf": 0.83,
+    "failures": [
+      {
+        "id": "color-contrast",
+        "nodes": 20
+      }
+    ],
+    "finalUrl": "http://localhost:3111/blog/exam-prep/clat-2026-preparation-strategy",
+    "runs": [
+      {
+        "lcp": 3145.8379999999997,
+        "cls": 0,
+        "tbt": 382,
+        "bytes": 353318,
+        "a11y": 0.96,
+        "perf": 0.83,
+        "finalUrl": "http://localhost:3111/blog/exam-prep/clat-2026-preparation-strategy",
+        "failures": [
+          {
+            "id": "color-contrast",
+            "nodes": 20
+          }
+        ]
+      }
+    ]
+  }
+]
