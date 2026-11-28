@@ -8,11 +8,9 @@ import type { ExamEntity } from "@/types/exam";
 
 export type CategoryTab = { label: string; slug: string | null };
 
-export function SarkariNaukriClient({ exams, tabs }: { exams: ExamEntity[]; tabs: CategoryTab[] }) {
+export function SarkariNaukriClient({ groups, tabs }: { groups: Record<string, ExamEntity[]>; tabs: CategoryTab[] }) {
   const [active, setActive] = useState<string>("all");
-  const activeSlug = tabs.find((t) => (active === "all" && t.slug === null) || t.slug === active)?.slug ?? null;
-  const filtered = activeSlug ? exams.filter((e) => e.category === activeSlug) : exams;
-  const shown = filtered.slice(0, 4);
+  const shown = groups[active] ?? [];
 
   return (
     <section aria-labelledby="govt-jobs-heading" className="py-6 border-b border-gray-100">

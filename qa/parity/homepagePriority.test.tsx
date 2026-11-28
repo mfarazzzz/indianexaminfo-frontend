@@ -5,6 +5,8 @@ import { resolve } from "node:path";
 import { renderToStaticMarkup } from "react-dom/server";
 import { createElement } from "react";
 import { AudienceGateway } from "@/components/homepage/AudienceGateway";
+import { buildExamGroups } from "@/lib/homepage/examGroups";
+import type { ExamEntity } from "@/types/exam";
 
 const root = resolve(__dirname, "../..");
 const read = (path: string) => readFileSync(resolve(root, path), "utf8");
@@ -26,9 +28,21 @@ describe("Batch 16 homepage priorities", () => {
     expect(html.match(/<a /g)).toHaveLength(4);
   });
 
-  it("caps each homepage exam list at four rows", () => {
+  it("builds only the four rows each homepage tab can show", () => {
+    const exams = Array.from({ length: 7 }, (_, i) => ({
+      id: String(i),
+      category: i < 5 ? "a" : "b",
+    })) as ExamEntity[];
+    const groups = buildExamGroups(exams, [
+      { label: "All", slug: null },
+      { label: "A", slug: "a" },
+      { label: "B", slug: "b" },
+    ]);
+    expect(groups.all).toHaveLength(4);
+    expect(groups.a).toHaveLength(4);
+    expect(groups.b).toHaveLength(2);
     for (const file of ["SarkariNaukriClient.tsx", "EntranceExamClient.tsx", "BoardUniversityClient.tsx"]) {
-      expect(read(`components/homepage/${file}`)).toContain("filtered.slice(0, 4)");
+      expect(read(`components/homepage/${file}`)).toContain("groups[active] ?? []");
     }
   });
 

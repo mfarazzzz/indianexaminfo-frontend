@@ -94,7 +94,12 @@ function relevantDate(item: SarkariNaukriItem): { label: string; date: string } 
   return null;
 }
 
-export function SarkariNaukriList({ items, todayISO }: { items: SarkariNaukriItem[]; todayISO: string }) {
+export function SarkariNaukriList({ items, todayISO, allListingsHref, totalCount }: {
+  items: SarkariNaukriItem[];
+  todayISO: string;
+  allListingsHref?: string;
+  totalCount?: number;
+}) {
   const [shown, setShown] = useState(PAGE_SIZE);
 
   if (items.length === 0) {
@@ -102,7 +107,7 @@ export function SarkariNaukriList({ items, todayISO }: { items: SarkariNaukriIte
   }
 
   const visible = items.slice(0, shown);
-  const remaining = items.length - shown;
+  const remaining = Math.max(0, (totalCount ?? items.length) - visible.length);
 
   return (
     <div>
@@ -161,14 +166,24 @@ export function SarkariNaukriList({ items, todayISO }: { items: SarkariNaukriIte
       {/* Load more */}
       {remaining > 0 && (
         <div className="mt-4 flex items-center gap-3">
-          <button
-            type="button"
-            onClick={() => setShown((s) => s + PAGE_SIZE)}
-            className="flex-1 sm:flex-none rounded border border-border bg-white px-5 py-2.5 text-sm font-semibold text-gray-700 hover:bg-gray-50 hover:border-gray-300 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
-          >
-            Load more ({remaining} remaining)
-          </button>
-          {shown > PAGE_SIZE && (
+          {allListingsHref ? (
+            <Link
+              href={allListingsHref}
+              prefetch={false}
+              className="flex-1 sm:flex-none rounded border border-border bg-white px-5 py-2.5 text-sm font-semibold text-gray-700 hover:bg-gray-50 hover:border-gray-300 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+            >
+              Browse all listings ({totalCount ?? items.length} total)
+            </Link>
+          ) : (
+            <button
+              type="button"
+              onClick={() => setShown((s) => s + PAGE_SIZE)}
+              className="flex-1 sm:flex-none rounded border border-border bg-white px-5 py-2.5 text-sm font-semibold text-gray-700 hover:bg-gray-50 hover:border-gray-300 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+            >
+              Load more ({remaining} remaining)
+            </button>
+          )}
+          {!allListingsHref && shown > PAGE_SIZE && (
             <button
               type="button"
               onClick={() => setShown(PAGE_SIZE)}

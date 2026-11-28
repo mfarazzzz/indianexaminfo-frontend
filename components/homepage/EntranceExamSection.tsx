@@ -1,5 +1,6 @@
 import { getExamsByPillar } from "@/services/examService";
 import { getCategoriesByPillar } from "@/services/categoryService";
+import { buildExamGroups } from "@/lib/homepage/examGroups";
 import { EntranceExamClient, type CategoryTab } from "./EntranceExamClient";
 import type { ExamEntity } from "@/types/exam";
 
@@ -22,5 +23,5 @@ export async function EntranceExamSection({ exams: examsProp }: { exams?: ExamEn
     })),
   ];
 
-  return <EntranceExamClient exams={sorted} tabs={tabs} />;
+  return <EntranceExamClient groups={buildExamGroups(sorted, tabs)} tabs={tabs} />;
 }

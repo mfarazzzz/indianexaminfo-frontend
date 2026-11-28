@@ -12,21 +12,19 @@ export function BoardUniversityClient({
   heading,
   blurb,
   viewAllHref,
-  exams,
+  groups,
   tabs,
   emptyLabel,
 }: {
   heading: string;
   blurb: string;
   viewAllHref: string;
-  exams: ExamEntity[];
+  groups: Record<string, ExamEntity[]>;
   tabs: CategoryTab[];
   emptyLabel: string;
 }) {
   const [active, setActive] = useState<string>("all");
-  const activeSlug = tabs.find((t) => (active === "all" && t.slug === null) || t.slug === active)?.slug ?? null;
-  const filtered = activeSlug ? exams.filter((e) => e.category === activeSlug) : exams;
-  const shown = filtered.slice(0, 4);
+  const shown = groups[active] ?? [];
 
   const headingId = `${heading.toLowerCase().replace(/\s+/g, "-")}-heading`;
 

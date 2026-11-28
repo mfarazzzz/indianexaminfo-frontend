@@ -1,5 +1,6 @@
 import { getExamsByPillar } from "@/services/examService";
 import { getCategoriesByPillar } from "@/services/categoryService";
+import { buildExamGroups } from "@/lib/homepage/examGroups";
 import { BoardUniversityClient, type CategoryTab } from "./BoardUniversityClient";
 import type { ExamEntity } from "@/types/exam";
 
@@ -46,7 +47,7 @@ export async function BoardUniversitySection({ exams: examsProp }: { exams?: Exa
         heading="Board exams"
         blurb="Class 10 and 12 results, date sheets and admit cards"
         viewAllHref="/board-exam"
-        exams={boards}
+        groups={buildExamGroups(boards, boardTabs)}
         tabs={boardTabs}
         emptyLabel="No board exams found in this category."
       />
@@ -54,7 +55,7 @@ export async function BoardUniversitySection({ exams: examsProp }: { exams?: Exa
         heading="Universities"
         blurb="University admissions, entrance tests and semester results"
         viewAllHref="/university-exam"
-        exams={universities}
+        groups={buildExamGroups(universities, universityTabs)}
         tabs={universityTabs}
         emptyLabel="No universities found in this category."
       />

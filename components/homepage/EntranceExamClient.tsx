@@ -9,11 +9,9 @@ import type { ExamEntity } from "@/types/exam";
 
 export type CategoryTab = { label: string; slug: string | null };
 
-export function EntranceExamClient({ exams, tabs }: { exams: ExamEntity[]; tabs: CategoryTab[] }) {
+export function EntranceExamClient({ groups, tabs }: { groups: Record<string, ExamEntity[]>; tabs: CategoryTab[] }) {
   const [active, setActive] = useState<string>("all");
-  const activeSlug = tabs.find((t) => t.slug === active || (active === "all" && t.slug === null))?.slug ?? null;
-  const filtered = activeSlug ? exams.filter((e) => e.category === activeSlug) : exams;
-  const shown = filtered.slice(0, 4);
+  const shown = groups[active] ?? [];
 
   return (
     <section aria-labelledby="entrance-exam-heading" className="py-6 border-b border-gray-100">

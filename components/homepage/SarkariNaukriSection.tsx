@@ -1,5 +1,6 @@
 import { getExamsByPillar } from "@/services/examService";
 import { getCategoriesByPillar } from "@/services/categoryService";
+import { buildExamGroups } from "@/lib/homepage/examGroups";
 import { SarkariNaukriClient, type CategoryTab } from "./SarkariNaukriClient";
 import type { ExamEntity } from "@/types/exam";
 
@@ -20,5 +21,5 @@ export async function SarkariNaukriSection({ exams: examsProp }: { exams?: ExamE
     })),
   ];
 
-  return <SarkariNaukriClient exams={sorted} tabs={tabs} />;
+  return <SarkariNaukriClient groups={buildExamGroups(sorted, tabs)} tabs={tabs} />;
 }

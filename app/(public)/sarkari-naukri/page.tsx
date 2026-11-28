@@ -15,7 +15,7 @@ import { filterHubLinks } from "@/lib/hubs/contentHubs";
 import { latestContentDate } from "@/lib/exam/lastUpdated";
 import { SarkariNaukriList } from "@/components/sarkari-naukri/SarkariNaukriList";
 import { VacancyListTrail } from "@/components/sarkari-naukri/VacancyListTrail";
-import { vacancyPageCount } from "@/lib/sarkari/vacancyPages";
+import { jobPageHref, vacancyPageCount, VACANCY_PAGE_SIZE } from "@/lib/sarkari/vacancyPages";
 import { isTestSlug } from "@/lib/testContent";
 
 export const revalidate = 1800;
@@ -134,19 +134,19 @@ export default async function SarkariNaukriPage() {
 
           {/* Type filters — overflow-x scrollable on mobile so the three pills never clip */}
           <div className="flex gap-2 mb-5 overflow-x-auto pb-1 scrollbar-none">
-            <Link
+            <Link prefetch={false}
               href="/sarkari-naukri"
               className="rounded-full px-3 py-1.5 text-sm font-medium bg-primary text-white whitespace-nowrap shrink-0"
             >
               All ({items.length})
             </Link>
-            <Link
+            <Link prefetch={false}
               href="/sarkari-naukri/exam"
               className="rounded-full px-3 py-1.5 text-sm font-medium border border-blue-200 text-blue-700 hover:bg-blue-50 whitespace-nowrap shrink-0"
             >
               {SARKARI_LABELS.exams} ({examCount})
             </Link>
-            <Link
+            <Link prefetch={false}
               href="/sarkari-naukri/bharti"
               className="rounded-full px-3 py-1.5 text-sm font-medium border border-green-200 text-green-700 hover:bg-green-50 whitespace-nowrap shrink-0"
             >
@@ -159,7 +159,7 @@ export default async function SarkariNaukriPage() {
             <h2 className="font-heading font-semibold text-base text-gray-800 mb-3">Browse by Category</h2>
             <div className="flex flex-wrap gap-2">
               {categories.slice(0, 12).map((cat) => (
-                <Link
+                <Link prefetch={false}
                   key={cat.category}
                   href={`/sarkari-naukri/${cat.category}`}
                   className="rounded-full border border-border px-3 py-1 text-xs text-gray-700 hover:border-primary hover:text-primary transition-colors"
@@ -170,14 +170,21 @@ export default async function SarkariNaukriPage() {
             </div>
           </section>
 
-          {/* Listings — sorted by urgency, paginated inside the component */}
-          <SarkariNaukriList items={sorted} todayISO={todayISO} />
+          {/* Listings — only the first page crosses the client boundary. The existing
+              crawlable page chain carries the remaining records in the same site section. */}
+          <SarkariNaukriList
+            items={sorted.slice(0, VACANCY_PAGE_SIZE)}
+            todayISO={todayISO}
+            totalCount={sorted.length}
+            allListingsHref={sorted.length > VACANCY_PAGE_SIZE ? jobPageHref(1) : undefined}
+          />
 
-          {/* K5 (batch 4): the crawlable entry into the page-by-page list. "Load more" above is
-              a reader convenience; a crawl that follows links never clicks, and the records
-              below the 20-row fold were orphan pages because of it. Test rows are excluded from
-              the count here for the same reason the pagination spine excludes them — otherwise
-              one reference row could make the trail link to a page that 404s. */}
+          {/* K5 (batch 4): the crawlable entry into the page-by-page list. The full-list
+              link above is a reader convenience; a crawl that follows links never clicks,
+              and the records below the 20-row fold were orphan pages because of it. Test
+              rows are excluded from the count here for the same reason the pagination spine
+              excludes them — otherwise one reference row could make the trail link to a page
+              that 404s. */}
           <VacancyListTrail
             total={sorted.filter((i) => !isTestSlug(i.slug)).length}
             pages={vacancyPageCount(sorted.filter((i) => !isTestSlug(i.slug)).length)}
@@ -196,7 +203,7 @@ export default async function SarkariNaukriPage() {
             <ul className="space-y-1.5 text-sm">
               {regions.slice(0, 10).map((r) => (
                 <li key={r.slug}>
-                  <Link
+                  <Link prefetch={false}
                     href={`/sarkari-naukri/state/${r.slug}`}
                     className="flex justify-between text-gray-700 hover:text-primary hover:underline"
                   >
@@ -206,7 +213,7 @@ export default async function SarkariNaukriPage() {
                 </li>
               ))}
             </ul>
-            <Link href="/sarkari-naukri/state" className="mt-3 inline-block text-xs font-semibold text-primary hover:underline">
+            <Link prefetch={false} href="/sarkari-naukri/state" className="mt-3 inline-block text-xs font-semibold text-primary hover:underline">
               All states →
             </Link>
           </div>
@@ -214,10 +221,10 @@ export default async function SarkariNaukriPage() {
           <div className="bg-card border border-border rounded p-4">
             <h2 className="font-heading font-semibold text-sm text-gray-800 mb-3 uppercase tracking-wide">Quick Links</h2>
             <ul className="space-y-1.5 text-sm">
-              <li><Link href="/sarkari-naukri/exam" className="text-gray-700 hover:text-primary hover:underline">{SARKARI_LABELS.exams}</Link></li>
-              <li><Link href="/sarkari-naukri/bharti" className="text-gray-700 hover:text-primary hover:underline">{SARKARI_LABELS.vacancies}</Link></li>
+              <li><Link prefetch={false} href="/sarkari-naukri/exam" className="text-gray-700 hover:text-primary hover:underline">{SARKARI_LABELS.exams}</Link></li>
+              <li><Link prefetch={false} href="/sarkari-naukri/bharti" className="text-gray-700 hover:text-primary hover:underline">{SARKARI_LABELS.vacancies}</Link></li>
               {quickHubLinks.map((q) => (
-                <li key={q.href}><Link href={q.href} className="text-gray-700 hover:text-primary hover:underline">{q.label}</Link></li>
+                <li key={q.href}><Link prefetch={false} href={q.href} className="text-gray-700 hover:text-primary hover:underline">{q.label}</Link></li>
               ))}
             </ul>
           </div>
