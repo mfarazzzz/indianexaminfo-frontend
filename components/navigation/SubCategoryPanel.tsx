@@ -45,7 +45,7 @@ export function SubCategoryPanel({ parentNode, subCategories, pillar }: Props) {
             <span className="flex-1 truncate">{node.label}</span>
             {node.badge && (
               <span
-                className={`text-[9px] px-1.5 py-0.5 rounded font-medium shrink-0 ${
+                className={`inline-flex min-h-6 items-center text-[11px] px-2 py-0.5 rounded font-medium shrink-0 ${
                   BADGE_COLORS[node.badge] ?? "bg-gray-100 text-gray-600"
                 }`}
               >

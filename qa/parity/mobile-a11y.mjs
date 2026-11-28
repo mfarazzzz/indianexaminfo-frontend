@@ -5,8 +5,8 @@
 //   node qa/parity/mobile-a11y.mjs <base> qa/parity/top_vacancy_pages_gsc_nov2026.csv [--label=before] [--taps] [--hits]
 //
 // --hits runs the effective hit-area probe (elementFromPoint walk) for the header search, menu
-// and logo, the four footer social icons and four footer bottom-bar links, and summarises the
-// worst case per control across pages.
+// and logo, footer social icons, representative CMS footer-column links and footer bottom-bar
+// links, and summarises the worst case per control across pages.
 //
 // Read-only: it GETs the base URL, never writes to the site. It prints one JSON blob per page
 // and a final summary, and writes nothing except when --out=<file> is given.
@@ -150,6 +150,10 @@ function hits() {
     { name: "social WhatsApp", sel: 'footer a[aria-label="WhatsApp"]' },
     { name: "social Telegram", sel: 'footer a[aria-label="Telegram"]' },
     { name: "social YouTube", sel: 'footer a[aria-label="YouTube"]' },
+    { name: "column SSC", sel: 'footer a[href="/sarkari-naukri/ssc"]' },
+    { name: "column JEE Main", sel: 'footer a[href="/admission/engineering/jee-main"]' },
+    { name: "column Admit Card", sel: 'footer a[href="/admit-card"]' },
+    { name: "column About", sel: 'footer a[href="/about"]' },
     { name: "bar Privacy", sel: 'footer .border-t a[href="/privacy-policy"]' },
     { name: "bar Disclaimer", sel: 'footer .border-t a[href="/disclaimer"]' },
     { name: "bar Contact", sel: 'footer .border-t a[href="/contact"]' },
@@ -168,7 +172,7 @@ function hits() {
     // elementFromPoint() takes VIEWPORT coordinates and returns null outside it, so a control in
     // the footer would otherwise report "covered at centre" on a 360x800 phone. Bring it into
     // view first and then read the rect, which is what a thumb would be hitting.
-    el.scrollIntoView({ block: "center", inline: "center" });
+    el.scrollIntoView({ block: "center", inline: "center", behavior: "instant" });
     const r = el.getBoundingClientRect();
     if (r.width === 0 || r.height === 0) return { name, found: false, reason: "zero-size" };
     const cx = Math.round(r.left + r.width / 2);
@@ -178,7 +182,7 @@ function hits() {
 
     const walk = (dx, dy) => {
       let d = 0;
-      for (let i = 1; i <= 48; i++) {
+      for (let i = 1; i <= 160; i++) {
         if (!isHit(cx + dx * i, cy + dy * i)) break;
         d = i;
       }
@@ -196,7 +200,7 @@ function hits() {
       found: true,
       rect: [Math.round(r.width), Math.round(r.height)],
       effective: [L.d + R.d + 1, U.d + D.d + 1],
-      box: [cx - L.d, cy - U.d, cx + R.d, cy + D.d],
+      box: [cx - L.d + window.scrollX, cy - U.d + window.scrollY, cx + R.d + window.scrollX, cy + D.d + window.scrollY],
       stoppedOn: { left: L.stoppedOn, right: R.stoppedOn, up: U.stoppedOn, down: D.stoppedOn },
     };
   });

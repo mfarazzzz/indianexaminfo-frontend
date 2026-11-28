@@ -45,7 +45,7 @@ export function CategoryPanel({ categories, pillar, activeCategoryId, onCategory
 
             <span className="flex items-center gap-1.5 shrink-0 ml-2">
               {cat.badge && (
-                <span className={`text-[9px] px-1.5 py-0.5 rounded-full font-bold uppercase ${BADGE_STYLES[cat.badge] ?? ""}`}>
+                <span className={`inline-flex min-h-6 items-center text-[11px] px-2 py-0.5 rounded-full font-bold uppercase ${BADGE_STYLES[cat.badge] ?? ""}`}>
                   {cat.badge}
                 </span>
               )}

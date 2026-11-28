@@ -68,7 +68,7 @@ export async function Footer() {
             <p className="text-xs text-white/60 leading-relaxed mb-4">
               Government jobs, entrance exams, board results and university updates.
             </p>
-            <div className="flex gap-3 flex-wrap">
+            <div className="flex gap-4 flex-wrap">
               {[
                 { href: siteConfig.facebookPage, label: "Facebook", icon: <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg> },
                 { href: siteConfig.whatsappChannel, label: "WhatsApp", icon: <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> },
@@ -77,10 +77,9 @@ export async function Footer() {
               ].map((s) => (
                 <a key={s.label} href={s.href} target="_blank" rel="noopener noreferrer"
                   aria-label={s.label}
-                  /* T1 (owner batch 14): the disc stays 32x32; a pseudo-element takes the hit
-                     area to 44x44. gap-3 is 12 px, so the 6 px each side meet exactly and two
-                     neighbouring targets never overlap. */
-                  className="relative flex items-center justify-center w-8 h-8 rounded-full text-white/60 hover:text-white bg-white/10 hover:bg-white/20 transition-colors after:absolute after:content-[''] after:[inset:-6px]"
+                  /* Batch 16: the disc stays 32x32; the 48 px hit area fits inside
+                     gap-4, so neighbouring targets never overlap. */
+                  className="relative flex items-center justify-center w-8 h-8 rounded-full text-white/60 hover:text-white bg-white/10 hover:bg-white/20 transition-colors after:absolute after:content-[''] after:[inset:-8px]"
                   title={s.label}>
                   {s.icon}
                 </a>
@@ -94,12 +93,12 @@ export async function Footer() {
               <h3 className="font-heading font-semibold text-white text-xs uppercase tracking-wider mb-3">
                 {col.heading.label}
               </h3>
-              <ul className="space-y-1.5">
+              <ul className="space-y-7">
                 {col.items.map((item) => (
                   <li key={item.id}>
                     <Link
                       href={item.url ?? "#"}
-                      className="text-xs text-white/60 hover:text-white transition-colors"
+                      className="relative flex min-h-4 min-w-11 items-center after:absolute after:content-[''] after:[inset:-14px_0] text-xs text-white/60 hover:text-white transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
                     >
                       {item.label}
                     </Link>
@@ -114,26 +113,26 @@ export async function Footer() {
             <>
               <div>
                 <h3 className="font-heading font-semibold text-white text-xs uppercase tracking-wider mb-3">Quick Links</h3>
-                <ul className="space-y-1.5">
+                <ul className="space-y-7">
                   {fallbackQuickLinks.map((l) => (
-                    <li key={l.href}><Link href={l.href} className="text-xs text-white/60 hover:text-white">{l.label}</Link></li>
+                    <li key={l.href}><Link href={l.href} className="relative flex min-h-4 min-w-11 items-center after:absolute after:content-[''] after:[inset:-14px_0] text-xs text-white/60 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">{l.label}</Link></li>
                   ))}
                 </ul>
               </div>
               <div>
                 <h3 className="font-heading font-semibold text-white text-xs uppercase tracking-wider mb-3">Company</h3>
-                <ul className="space-y-1.5">
+                <ul className="space-y-7">
                   {[
                     { label: "About Us", href: "/about" },
                     { label: "Contact", href: "/contact" },
                     { label: "Privacy Policy", href: "/privacy-policy" },
                     { label: "Disclaimer", href: "/disclaimer" },
                   ].map((l) => (
-                    <li key={l.href}><Link href={l.href} className="text-xs text-white/60 hover:text-white">{l.label}</Link></li>
+                    <li key={l.href}><Link href={l.href} className="relative flex min-h-4 min-w-11 items-center after:absolute after:content-[''] after:[inset:-14px_0] text-xs text-white/60 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">{l.label}</Link></li>
                   ))}
                   {/* Direct mailto in the footer (owner brief S0-5 A.3) */}
                   <li>
-                    <a href="mailto:contact@indianexaminfo.com" className="text-xs text-white/60 hover:text-white">
+                    <a href="mailto:contact@indianexaminfo.com" className="relative flex min-h-4 min-w-11 items-center after:absolute after:content-[''] after:[inset:-14px_0] text-xs text-white/60 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
                       contact@indianexaminfo.com
                     </a>
                   </li>
@@ -153,14 +152,11 @@ export async function Footer() {
             © {year} {siteConfig.organization.name}. Not affiliated with any government body.
           </p>
           <div className="flex items-center gap-4 text-xs text-gray-300">
-            {/* T1 (owner batch 14): 12 px text is a 16 px box. The pseudo-element adds 14 px
-                above and below (16 + 28 = 44) and 4 px at each side; it sits inside the bar's
-                py-4 and inside gap-4, so no visible edge moves and no two targets overlap.
-                About is 34 px wide, so its sides use 5 px to reach the same 44 px minimum. */}
-            <Link href="/privacy-policy" className="relative hover:text-white transition-colors after:absolute after:content-[''] after:[inset:-14px_-4px]">Privacy</Link>
-            <Link href="/disclaimer" className="relative hover:text-white transition-colors after:absolute after:content-[''] after:[inset:-14px_-4px]">Disclaimer</Link>
-            <Link href="/contact" className="relative hover:text-white transition-colors after:absolute after:content-[''] after:[inset:-14px_-4px]">Contact</Link>
-            <Link href="/about" className="relative hover:text-white transition-colors after:absolute after:content-[''] after:[inset:-14px_-5px]">About</Link>
+            {/* Batch 16: 48 px effective height and width, inside the bar's py-4. */}
+            <Link href="/privacy-policy" className="relative hover:text-white transition-colors after:absolute after:content-[''] after:[inset:-16px_-4px]">Privacy</Link>
+            <Link href="/disclaimer" className="relative hover:text-white transition-colors after:absolute after:content-[''] after:[inset:-16px_-4px]">Disclaimer</Link>
+            <Link href="/contact" className="relative hover:text-white transition-colors after:absolute after:content-[''] after:[inset:-16px_-4px]">Contact</Link>
+            <Link href="/about" className="relative hover:text-white transition-colors after:absolute after:content-[''] after:[inset:-16px_-7px]">About</Link>
           </div>
         </div>
       </div>

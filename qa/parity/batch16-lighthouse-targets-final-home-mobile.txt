@@ -1,0 +1,2 @@
+BATCH16 LIGHTHOUSE targets-final-home-mobile preset=mobile runs=3
+/: LCP=3501ms CLS=0 TBT=424ms a11y=0.95 perf=0.79 total=342KB failures=color-contrast(5),heading-order(1)

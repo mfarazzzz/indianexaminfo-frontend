@@ -59,7 +59,7 @@ export function ExamPanel({ exams, category, isLoading, onExamClick }: Props) {
                 >
                   <span className="flex-1 truncate">{exam.shortName || exam.name}</span>
                   {exam.isFeatured && (
-                    <span className="text-[9px] px-1.5 py-0.5 rounded bg-amber-100 text-amber-700 font-bold shrink-0">★</span>
+                    <span className="inline-flex min-h-6 items-center text-[11px] px-2 py-0.5 rounded bg-amber-100 text-amber-700 font-bold shrink-0">★</span>
                   )}
                 </Link>
               </li>

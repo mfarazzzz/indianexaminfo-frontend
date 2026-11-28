@@ -1,0 +1,120 @@
+[
+  {
+    "path": "/",
+    "n": 5,
+    "lcpMs": 3505,
+    "cls": 0,
+    "tbtMs": 514,
+    "totalKB": 341,
+    "a11y": 0.95,
+    "perf": 0.77,
+    "failures": [
+      {
+        "id": "color-contrast",
+        "nodes": 5
+      },
+      {
+        "id": "heading-order",
+        "nodes": 1
+      }
+    ],
+    "finalUrl": "http://localhost:3109/",
+    "runs": [
+      {
+        "lcp": 3486.9645,
+        "cls": 0,
+        "tbt": 407.4999999999998,
+        "bytes": 349617,
+        "a11y": 0.95,
+        "perf": 0.8,
+        "finalUrl": "http://localhost:3109/",
+        "failures": [
+          {
+            "id": "color-contrast",
+            "nodes": 5
+          },
+          {
+            "id": "heading-order",
+            "nodes": 1
+          }
+        ]
+      },
+      {
+        "lcp": 3487.011625,
+        "cls": 0,
+        "tbt": 613.9883750000004,
+        "bytes": 349617,
+        "a11y": 0.95,
+        "perf": 0.74,
+        "finalUrl": "http://localhost:3109/",
+        "failures": [
+          {
+            "id": "color-contrast",
+            "nodes": 5
+          },
+          {
+            "id": "heading-order",
+            "nodes": 1
+          }
+        ]
+      },
+      {
+        "lcp": 3593.178875,
+        "cls": 0,
+        "tbt": 643.1569,
+        "bytes": 349617,
+        "a11y": 0.95,
+        "perf": 0.73,
+        "finalUrl": "http://localhost:3109/",
+        "failures": [
+          {
+            "id": "color-contrast",
+            "nodes": 5
+          },
+          {
+            "id": "heading-order",
+            "nodes": 1
+          }
+        ]
+      },
+      {
+        "lcp": 3504.501125,
+        "cls": 0,
+        "tbt": 514,
+        "bytes": 349617,
+        "a11y": 0.95,
+        "perf": 0.77,
+        "finalUrl": "http://localhost:3109/",
+        "failures": [
+          {
+            "id": "color-contrast",
+            "nodes": 5
+          },
+          {
+            "id": "heading-order",
+            "nodes": 1
+          }
+        ]
+      },
+      {
+        "lcp": 3538.9424999999997,
+        "cls": 0,
+        "tbt": 474.7460000000003,
+        "bytes": 349617,
+        "a11y": 0.95,
+        "perf": 0.77,
+        "finalUrl": "http://localhost:3109/",
+        "failures": [
+          {
+            "id": "color-contrast",
+            "nodes": 5
+          },
+          {
+            "id": "heading-order",
+            "nodes": 1
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -77,7 +77,7 @@ export function PanelSearchInput({ onClose }: Props) {
                           )}
                         </span>
                         {result.badge && (
-                          <span className="text-[9px] px-1.5 py-0.5 rounded bg-gray-100 text-gray-500 shrink-0">
+                          <span className="inline-flex min-h-6 items-center text-[11px] px-2 py-0.5 rounded bg-gray-100 text-gray-500 shrink-0">
                             {result.badge}
                           </span>
                         )}

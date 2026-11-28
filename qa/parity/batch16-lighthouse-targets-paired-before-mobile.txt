@@ -1,0 +1,2 @@
+BATCH16 LIGHTHOUSE targets-paired-before-mobile preset=mobile runs=5
+/: LCP=3473ms CLS=0 TBT=454ms a11y=0.95 perf=0.78 total=342KB failures=color-contrast(5),heading-order(1)

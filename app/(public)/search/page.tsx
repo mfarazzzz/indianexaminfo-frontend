@@ -127,7 +127,7 @@ export default async function SearchPage({ searchParams }: Props) {
                         {showsSeededStatistics(item) && item.vacancyCount && ` · ${item.vacancyCount} posts`}
                       </p>
                     </div>
-                    <span className={`shrink-0 rounded-full px-2 py-0.5 text-[10px] font-semibold ${
+                    <span className={`inline-flex min-h-6 items-center shrink-0 rounded-full px-2 py-0.5 text-[11px] font-semibold ${
                       item.recruitmentType === "exam" ? "bg-blue-100 text-blue-700" : "bg-green-100 text-green-700"
                     }`}>
                       {item.recruitmentType === "exam" ? "Exam" : "Bharti"}
@@ -156,7 +156,7 @@ export default async function SearchPage({ searchParams }: Props) {
                       <p className="text-sm font-semibold text-gray-900 group-hover:text-primary leading-snug">{exam.name}</p>
                       <p className="text-xs text-gray-500 mt-0.5">{exam.conductingBody}</p>
                     </div>
-                    <span className="shrink-0 rounded px-1.5 py-0.5 text-[10px] font-medium bg-amber-50 text-amber-700 capitalize">
+                    <span className="inline-flex min-h-6 items-center shrink-0 rounded px-2 py-0.5 text-[11px] font-medium bg-amber-50 text-amber-700 capitalize">
                       {exam.status.replace(/-/g, " ")}
                     </span>
                   </Link>
@@ -179,7 +179,7 @@ export default async function SearchPage({ searchParams }: Props) {
                     href={`/sarkari-naukri/${post.slug}`}
                     className="flex items-start gap-3 p-3 bg-card border border-border rounded hover:border-primary/50 transition-colors group"
                   >
-                    <span className="shrink-0 rounded bg-indigo-50 text-indigo-600 text-[10px] font-semibold px-1.5 py-0.5 mt-0.5 capitalize">
+                    <span className="inline-flex min-h-6 items-center shrink-0 rounded bg-indigo-50 text-indigo-600 text-[11px] font-semibold px-2 py-0.5 mt-0.5 capitalize">
                       {post.contentType.replace(/-/g, " ")}
                     </span>
                     <div className="flex-1 min-w-0">
@@ -206,7 +206,7 @@ export default async function SearchPage({ searchParams }: Props) {
                     href="/blog/education-news"
                     className="flex items-start gap-3 p-3 bg-card border border-border rounded hover:border-primary/50 transition-colors group"
                   >
-                    <span className="shrink-0 rounded bg-green-50 text-green-600 text-[10px] font-semibold px-1.5 py-0.5 mt-0.5">
+                    <span className="inline-flex min-h-6 items-center shrink-0 rounded bg-green-50 text-green-600 text-[11px] font-semibold px-2 py-0.5 mt-0.5">
                       {item.isBreaking ? "BREAKING" : "NEWS"}
                     </span>
                     <div className="flex-1 min-w-0">
@@ -221,7 +221,7 @@ export default async function SearchPage({ searchParams }: Props) {
                     href={`/blog/${post.section}/${post.slug}`}
                     className="flex items-start gap-3 p-3 bg-card border border-border rounded hover:border-primary/50 transition-colors group"
                   >
-                    <span className="shrink-0 rounded bg-purple-50 text-purple-600 text-[10px] font-semibold px-1.5 py-0.5 mt-0.5 capitalize">
+                    <span className="inline-flex min-h-6 items-center shrink-0 rounded bg-purple-50 text-purple-600 text-[11px] font-semibold px-2 py-0.5 mt-0.5 capitalize">
                       {post.postType ?? "article"}
                     </span>
                     <div className="flex-1 min-w-0">

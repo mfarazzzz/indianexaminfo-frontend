@@ -38,10 +38,10 @@ function StatusBadge({ status }: { status: string }) {
   const sizeCls = cfg.weight === "high"
     ? "px-2.5 py-0.5 text-xs font-bold rounded"
     : cfg.weight === "muted"
-    ? "px-2 py-0.5 text-[10px] font-semibold rounded-full"
-    : "px-2 py-0.5 text-[10px] font-semibold rounded-full";
+    ? "px-2 py-0.5 text-[11px] font-semibold rounded-full"
+    : "px-2 py-0.5 text-[11px] font-semibold rounded-full";
   return (
-    <span className={`inline-block uppercase ${sizeCls} ${cfg.cls}`}>
+    <span className={`inline-flex min-h-6 items-center uppercase leading-none ${sizeCls} ${cfg.cls}`}>
       {cfg.label}
     </span>
   );

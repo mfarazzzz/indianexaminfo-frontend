@@ -1,0 +1,2 @@
+BATCH16 LIGHTHOUSE targets-paired-after-desktop preset=desktop runs=7
+/: LCP=803ms CLS=0 TBT=52ms a11y=0.94 perf=0.99 total=373KB failures=color-contrast(29),heading-order(1),image-redundant-alt(1)

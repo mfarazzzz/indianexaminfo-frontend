@@ -1,0 +1,190 @@
+[
+  {
+    "path": "/",
+    "n": 7,
+    "lcpMs": 808,
+    "cls": 0,
+    "tbtMs": 47,
+    "totalKB": 373,
+    "a11y": 0.94,
+    "perf": 0.99,
+    "failures": [
+      {
+        "id": "color-contrast",
+        "nodes": 29
+      },
+      {
+        "id": "heading-order",
+        "nodes": 1
+      },
+      {
+        "id": "image-redundant-alt",
+        "nodes": 1
+      }
+    ],
+    "finalUrl": "http://localhost:3110/",
+    "runs": [
+      {
+        "lcp": 861.2655000000001,
+        "cls": 0.00001576880426481003,
+        "tbt": 48,
+        "bytes": 382335,
+        "a11y": 0.94,
+        "perf": 0.99,
+        "finalUrl": "http://localhost:3110/",
+        "failures": [
+          {
+            "id": "color-contrast",
+            "nodes": 29
+          },
+          {
+            "id": "heading-order",
+            "nodes": 1
+          },
+          {
+            "id": "image-redundant-alt",
+            "nodes": 1
+          }
+        ]
+      },
+      {
+        "lcp": 792.7499,
+        "cls": 0.00001576880426481003,
+        "tbt": 40,
+        "bytes": 382335,
+        "a11y": 0.94,
+        "perf": 0.99,
+        "finalUrl": "http://localhost:3110/",
+        "failures": [
+          {
+            "id": "color-contrast",
+            "nodes": 29
+          },
+          {
+            "id": "heading-order",
+            "nodes": 1
+          },
+          {
+            "id": "image-redundant-alt",
+            "nodes": 1
+          }
+        ]
+      },
+      {
+        "lcp": 811.7023,
+        "cls": 0.000430610042341885,
+        "tbt": 38,
+        "bytes": 382335,
+        "a11y": 0.94,
+        "perf": 1,
+        "finalUrl": "http://localhost:3110/",
+        "failures": [
+          {
+            "id": "color-contrast",
+            "nodes": 29
+          },
+          {
+            "id": "heading-order",
+            "nodes": 1
+          },
+          {
+            "id": "image-redundant-alt",
+            "nodes": 1
+          }
+        ]
+      },
+      {
+        "lcp": 765.6325,
+        "cls": 0.003801195101718119,
+        "tbt": 35.34187500000007,
+        "bytes": 382335,
+        "a11y": 0.94,
+        "perf": 0.99,
+        "finalUrl": "http://localhost:3110/",
+        "failures": [
+          {
+            "id": "color-contrast",
+            "nodes": 29
+          },
+          {
+            "id": "heading-order",
+            "nodes": 1
+          },
+          {
+            "id": "image-redundant-alt",
+            "nodes": 1
+          }
+        ]
+      },
+      {
+        "lcp": 811.382,
+        "cls": 0.00001576880426481003,
+        "tbt": 47.000000000000114,
+        "bytes": 382335,
+        "a11y": 0.94,
+        "perf": 0.99,
+        "finalUrl": "http://localhost:3110/",
+        "failures": [
+          {
+            "id": "color-contrast",
+            "nodes": 29
+          },
+          {
+            "id": "heading-order",
+            "nodes": 1
+          },
+          {
+            "id": "image-redundant-alt",
+            "nodes": 1
+          }
+        ]
+      },
+      {
+        "lcp": 802.058875,
+        "cls": 0.00001576880426481003,
+        "tbt": 48.388225000000034,
+        "bytes": 382335,
+        "a11y": 0.94,
+        "perf": 0.99,
+        "finalUrl": "http://localhost:3110/",
+        "failures": [
+          {
+            "id": "color-contrast",
+            "nodes": 29
+          },
+          {
+            "id": "heading-order",
+            "nodes": 1
+          },
+          {
+            "id": "image-redundant-alt",
+            "nodes": 1
+          }
+        ]
+      },
+      {
+        "lcp": 807.5152499999999,
+        "cls": 0.00001576880426481003,
+        "tbt": 49.5,
+        "bytes": 382335,
+        "a11y": 0.94,
+        "perf": 0.99,
+        "finalUrl": "http://localhost:3110/",
+        "failures": [
+          {
+            "id": "color-contrast",
+            "nodes": 29
+          },
+          {
+            "id": "heading-order",
+            "nodes": 1
+          },
+          {
+            "id": "image-redundant-alt",
+            "nodes": 1
+          }
+        ]
+      }
+    ]
+  }
+]

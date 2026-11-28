@@ -79,13 +79,13 @@ export function SarkariNaukriDetailView({ item, slug, todayISO, related }: Props
           {/* Header */}
           <div className="mb-6">
             <div className="flex items-center gap-2 mb-2">
-              <span className={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${isExam ? "bg-blue-100 text-blue-700" : "bg-green-100 text-green-700"}`}>
+              <span className={`inline-flex min-h-6 items-center rounded-full px-2.5 py-0.5 text-xs font-semibold ${isExam ? "bg-blue-100 text-blue-700" : "bg-green-100 text-green-700"}`}>
                 {isExam ? SARKARI_LABELS.exams : SARKARI_LABELS.vacancies}
               </span>
-              <span className={`rounded-full px-2 py-0.5 text-[10px] font-semibold uppercase ${vacancyStatusColor(derivedStatus)}`}>
+              <span className={`inline-flex min-h-6 items-center rounded-full px-2 py-0.5 text-[11px] font-semibold uppercase ${vacancyStatusColor(derivedStatus)}`}>
                 {vacancyStatusLabel(derivedStatus)}
               </span>
-              {item.isNew && <span className="rounded-full bg-red-600 px-1.5 py-0.5 text-[9px] font-bold text-white">NEW</span>}
+              {item.isNew && <span className="inline-flex min-h-6 items-center rounded-full bg-red-600 px-2 py-0.5 text-[11px] font-bold text-white">NEW</span>}
             </div>
             <h1 className="font-heading font-bold text-2xl text-gray-900 mb-2">{item.title}</h1>
             {item.titleHindi && <p lang="hi" className="text-base text-gray-600 mb-2">{item.titleHindi}</p>}

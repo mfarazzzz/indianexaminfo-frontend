@@ -62,7 +62,7 @@ export async function BreakingTicker() {
               <span>{item.label}</span>
               {/* Editor verification mark - only when the update carries one */}
               {item.verified && (
-                <span className="text-[10px] font-bold uppercase tracking-wide text-emerald-700 shrink-0">
+                <span className="text-[11px] font-bold uppercase tracking-wide text-emerald-700 shrink-0">
                   Verified
                 </span>
               )}
