@@ -5,6 +5,9 @@
 import type { NavigationTree, TaxonomyNode, QuickAccessItem } from "@/types/navigation";
 import { sarkariCategoryLabel } from "@/lib/sarkari/categories";
 import { pillarToUrlSegment } from "@/lib/exam/pillarUrl";
+import { SITE_LINKS, type SiteLink } from "@/lib/navigation/siteLinks";
+
+const navPath = (link: SiteLink) => link.href.replace(/^\//, "");
 
 // ═══════════════════════════════════════════════════════════════════
 // HELPER: Create a taxonomy node with sensible defaults
@@ -65,8 +68,8 @@ const govtExamCategories: TaxonomyNode[] = [
     
     children: [
       node({ slug: "upsc-cse", label: "UPSC CSE (IAS)", pillar: "government-exam", path: "sarkari-naukri/upsc/upsc-cse", depth: 2, badge: "popular" }),
-      node({ slug: "upsc-nda", label: "UPSC NDA", pillar: "government-exam", path: "sarkari-naukri/upsc/upsc-nda", depth: 2 }),
-      node({ slug: "upsc-cds", label: "UPSC CDS", pillar: "government-exam", path: "sarkari-naukri/upsc/upsc-cds", depth: 2 }),
+      node({ slug: "upsc-nda", label: "UPSC NDA", pillar: "government-exam", path: navPath(SITE_LINKS.navigation.upscNda), depth: 2 }),
+      node({ slug: "upsc-cds", label: "UPSC CDS", pillar: "government-exam", path: navPath(SITE_LINKS.navigation.upscCds), depth: 2 }),
       node({ slug: "upsc-capf", label: "UPSC CAPF", pillar: "government-exam", path: "sarkari-naukri/upsc/upsc-capf", depth: 2 }),
       node({ slug: "upsc-ese", label: "UPSC ESE", pillar: "government-exam", path: "sarkari-naukri/upsc/upsc-ese", depth: 2 }),
     ],
@@ -116,7 +119,7 @@ const govtExamCategories: TaxonomyNode[] = [
   }),
   node({
     slug: "state-psc", label: "State PSC", pillar: "government-exam",
-    path: "sarkari-naukri/state-government-jobs", depth: 1, icon: "🗺️",
+    path: navPath(SITE_LINKS.navigation.stateGovernmentJobs), depth: 1, icon: "🗺️",
     
     children: [
       node({ slug: "uppsc-pcs", label: "UPPSC", pillar: "government-exam", path: "sarkari-naukri/state-government-jobs/uppsc-pcs", depth: 2 }),
@@ -152,7 +155,7 @@ const entranceExamCategories: TaxonomyNode[] = [
     path: `${ENTRANCE_EXAM_SEGMENT}/engineering`, depth: 1, icon: "⚙️", isPinned: true,
     
     children: [
-      node({ slug: "jee-main", label: "JEE Main", pillar: "entrance-exam", path: `${ENTRANCE_EXAM_SEGMENT}/engineering/jee-main`, depth: 2, badge: "popular" }),
+      node({ slug: "jee-main", label: "JEE Main", pillar: "entrance-exam", path: navPath(SITE_LINKS.footer.jeeMain), depth: 2, badge: "popular" }),
       node({ slug: "jee-advanced", label: "JEE Advanced", pillar: "entrance-exam", path: `${ENTRANCE_EXAM_SEGMENT}/engineering/jee-advanced`, depth: 2 }),
       node({ slug: "bitsat", label: "BITSAT", pillar: "entrance-exam", path: `${ENTRANCE_EXAM_SEGMENT}/engineering/bitsat`, depth: 2 }),
       node({ slug: "viteee", label: "VITEEE", pillar: "entrance-exam", path: `${ENTRANCE_EXAM_SEGMENT}/engineering/viteee`, depth: 2 }),
@@ -164,21 +167,21 @@ const entranceExamCategories: TaxonomyNode[] = [
     path: `${ENTRANCE_EXAM_SEGMENT}/medical`, depth: 1, icon: "🏥", isPinned: true,
     
     children: [
-      node({ slug: "neet-ug", label: "NEET UG", pillar: "entrance-exam", path: `${ENTRANCE_EXAM_SEGMENT}/medical/neet-ug`, depth: 2, badge: "popular" }),
+      node({ slug: "neet-ug", label: "NEET UG", pillar: "entrance-exam", path: navPath(SITE_LINKS.footer.neetUg), depth: 2, badge: "popular" }),
       node({ slug: "neet-pg", label: "NEET PG", pillar: "entrance-exam", path: `${ENTRANCE_EXAM_SEGMENT}/medical/neet-pg`, depth: 2 }),
-      node({ slug: "aiims", label: "AIIMS", pillar: "entrance-exam", path: `${ENTRANCE_EXAM_SEGMENT}/medical/aiims`, depth: 2 }),
-      node({ slug: "jipmer", label: "JIPMER", pillar: "entrance-exam", path: `${ENTRANCE_EXAM_SEGMENT}/medical/jipmer`, depth: 2 }),
+      node({ slug: "aiims", label: "AIIMS", pillar: "entrance-exam", path: navPath(SITE_LINKS.navigation.aiims), depth: 2 }),
+      node({ slug: "jipmer", label: "JIPMER", pillar: "entrance-exam", path: navPath(SITE_LINKS.navigation.jipmer), depth: 2 }),
     ],
   }),
   node({
     slug: "mba", label: "MBA", pillar: "entrance-exam",
-    path: `${ENTRANCE_EXAM_SEGMENT}/mba`, depth: 1, icon: "💼",
+    path: navPath(SITE_LINKS.navigation.management), depth: 1, icon: "💼",
     
     children: [
-      node({ slug: "cat", label: "CAT", pillar: "entrance-exam", path: `${ENTRANCE_EXAM_SEGMENT}/mba/cat`, depth: 2, badge: "popular" }),
-      node({ slug: "mat", label: "MAT", pillar: "entrance-exam", path: `${ENTRANCE_EXAM_SEGMENT}/mba/mat`, depth: 2 }),
-      node({ slug: "xat", label: "XAT", pillar: "entrance-exam", path: `${ENTRANCE_EXAM_SEGMENT}/mba/xat`, depth: 2 }),
-      node({ slug: "cmat", label: "CMAT", pillar: "entrance-exam", path: `${ENTRANCE_EXAM_SEGMENT}/mba/cmat`, depth: 2 }),
+      node({ slug: "cat", label: "CAT", pillar: "entrance-exam", path: navPath(SITE_LINKS.footer.cat), depth: 2, badge: "popular" }),
+      node({ slug: "mat", label: "MAT", pillar: "entrance-exam", path: navPath(SITE_LINKS.navigation.mat), depth: 2 }),
+      node({ slug: "xat", label: "XAT", pillar: "entrance-exam", path: navPath(SITE_LINKS.navigation.xat), depth: 2 }),
+      node({ slug: "cmat", label: "CMAT", pillar: "entrance-exam", path: navPath(SITE_LINKS.navigation.cmat), depth: 2 }),
     ],
   }),
   node({
@@ -188,7 +191,7 @@ const entranceExamCategories: TaxonomyNode[] = [
     children: [
       node({ slug: "clat", label: "CLAT", pillar: "entrance-exam", path: `${ENTRANCE_EXAM_SEGMENT}/law/clat`, depth: 2, badge: "popular" }),
       node({ slug: "ailet", label: "AILET", pillar: "entrance-exam", path: `${ENTRANCE_EXAM_SEGMENT}/law/ailet`, depth: 2 }),
-      node({ slug: "lsat", label: "LSAT India", pillar: "entrance-exam", path: `${ENTRANCE_EXAM_SEGMENT}/law/lsat`, depth: 2 }),
+      node({ slug: "lsat", label: "LSAT India", pillar: "entrance-exam", path: navPath(SITE_LINKS.navigation.lsatIndia), depth: 2 }),
     ],
   }),
   node({
@@ -197,7 +200,7 @@ const entranceExamCategories: TaxonomyNode[] = [
     
     children: [
       node({ slug: "icar-aieea", label: "ICAR AIEEA", pillar: "entrance-exam", path: `${ENTRANCE_EXAM_SEGMENT}/agriculture/icar-aieea`, depth: 2 }),
-      node({ slug: "bhu-uet", label: "BHU UET", pillar: "entrance-exam", path: `${ENTRANCE_EXAM_SEGMENT}/agriculture/bhu-uet`, depth: 2 }),
+      node({ slug: "bhu-uet", label: "BHU UET", pillar: "entrance-exam", path: navPath(SITE_LINKS.navigation.bhuUet), depth: 2 }),
     ],
   }),
   node({
@@ -229,49 +232,49 @@ const entranceExamCategories: TaxonomyNode[] = [
 const universityCategories: TaxonomyNode[] = [
   node({
     slug: "ignou", label: "IGNOU", pillar: "university-exam",
-    path: "university-exam/open-university/ignou-exam", depth: 1, icon: "🏫", isPinned: true,
+    path: navPath(SITE_LINKS.footer.ignou), depth: 1, icon: "🏫", isPinned: true,
     
     children: [
-      node({ slug: "ignou-result", label: "IGNOU Result", pillar: "university-exam", path: "university-exam/open-university/ignou-exam/result", depth: 2, badge: "trending" }),
-      node({ slug: "ignou-admission", label: "IGNOU Admission", pillar: "university-exam", path: "university-exam/open-university/ignou-exam/application", depth: 2 }),
-      node({ slug: "ignou-date-sheet", label: "IGNOU Date Sheet", pillar: "university-exam", path: "university-exam/open-university/ignou-exam/date-sheet", depth: 2 }),
+      node({ slug: "ignou-result", label: "IGNOU Result", pillar: "university-exam", path: navPath(SITE_LINKS.navigation.ignouResult), depth: 2, badge: "trending" }),
+      node({ slug: "ignou-admission", label: "IGNOU Admission", pillar: "university-exam", path: navPath(SITE_LINKS.navigation.ignouAdmission), depth: 2 }),
+      node({ slug: "ignou-date-sheet", label: "IGNOU Date Sheet", pillar: "university-exam", path: navPath(SITE_LINKS.navigation.ignouDateSheet), depth: 2 }),
     ],
   }),
   node({
     slug: "du", label: "Delhi University", pillar: "university-exam",
-    path: "university-exam/central-university", depth: 1, icon: "🎓",
+    path: navPath(SITE_LINKS.navigation.centralUniversity), depth: 1, icon: "🎓",
     
     children: [
-      node({ slug: "du-admission", label: "DU Admission", pillar: "university-exam", path: "university-exam/central-university", depth: 2 }),
-      node({ slug: "du-result", label: "DU Result", pillar: "university-exam", path: "university-exam/central-university", depth: 2 }),
+      node({ slug: "du-admission", label: "DU Admission", pillar: "university-exam", path: navPath(SITE_LINKS.navigation.centralUniversity), depth: 2 }),
+      node({ slug: "du-result", label: "DU Result", pillar: "university-exam", path: navPath(SITE_LINKS.navigation.centralUniversity), depth: 2 }),
     ],
   }),
   node({
     slug: "bhu", label: "BHU", pillar: "university-exam",
-    path: "university-exam/central-university", depth: 1, icon: "🕉️",
+    path: navPath(SITE_LINKS.navigation.centralUniversity), depth: 1, icon: "🕉️",
     
     children: [
-      node({ slug: "bhu-admission", label: "BHU Admission", pillar: "university-exam", path: "university-exam/central-university", depth: 2 }),
-      node({ slug: "bhu-result", label: "BHU Result", pillar: "university-exam", path: "university-exam/central-university", depth: 2 }),
+      node({ slug: "bhu-admission", label: "BHU Admission", pillar: "university-exam", path: navPath(SITE_LINKS.navigation.centralUniversity), depth: 2 }),
+      node({ slug: "bhu-result", label: "BHU Result", pillar: "university-exam", path: navPath(SITE_LINKS.navigation.centralUniversity), depth: 2 }),
     ],
   }),
   node({
     slug: "mjpru", label: "MJPRU", pillar: "university-exam",
-    path: "university-exam/state-university", depth: 1, icon: "📖",
+    path: navPath(SITE_LINKS.navigation.mjpru), depth: 1, icon: "📖",
     
     children: [
-      node({ slug: "mjpru-result", label: "MJPRU Result", pillar: "university-exam", path: "university-exam/state-university", depth: 2 }),
-      node({ slug: "mjpru-date-sheet", label: "MJPRU Date Sheet", pillar: "university-exam", path: "university-exam/state-university", depth: 2 }),
+      node({ slug: "mjpru-result", label: "MJPRU Result", pillar: "university-exam", path: navPath(SITE_LINKS.navigation.mjpru), depth: 2 }),
+      node({ slug: "mjpru-date-sheet", label: "MJPRU Date Sheet", pillar: "university-exam", path: navPath(SITE_LINKS.navigation.mjpru), depth: 2 }),
     ],
   }),
   node({
     slug: "other-universities", label: "Other Universities", pillar: "university-exam",
-    path: "university-exam/state-university", depth: 1, icon: "🏛️",
+    path: navPath(SITE_LINKS.navigation.stateUniversity), depth: 1, icon: "🏛️",
     
     children: [
-      node({ slug: "amu", label: "AMU", pillar: "university-exam", path: "university-exam/central-university", depth: 2 }),
-      node({ slug: "jnu", label: "JNU", pillar: "university-exam", path: "university-exam/central-university", depth: 2 }),
-      node({ slug: "lucknow-university", label: "Lucknow University", pillar: "university-exam", path: "university-exam/state-university", depth: 2 }),
+      node({ slug: "amu", label: "AMU", pillar: "university-exam", path: navPath(SITE_LINKS.navigation.centralUniversity), depth: 2 }),
+      node({ slug: "jnu", label: "JNU", pillar: "university-exam", path: navPath(SITE_LINKS.navigation.centralUniversity), depth: 2 }),
+      node({ slug: "lucknow-university", label: "Lucknow University", pillar: "university-exam", path: navPath(SITE_LINKS.navigation.stateUniversity), depth: 2 }),
     ],
   }),
 ];
@@ -283,57 +286,57 @@ const universityCategories: TaxonomyNode[] = [
 const boardExamCategories: TaxonomyNode[] = [
   node({
     slug: "cbse", label: "CBSE", pillar: "board-exam",
-    path: "board-exam/cbse", depth: 1, icon: "📘", isPinned: true,
+    path: navPath(SITE_LINKS.navigation.cbse), depth: 1, icon: "📘", isPinned: true,
     
     children: [
-      node({ slug: "cbse-class-10", label: "CBSE Class 10", pillar: "board-exam", path: "board-exam/cbse/cbse-class-10", depth: 2, badge: "popular" }),
-      node({ slug: "cbse-class-12", label: "CBSE Class 12", pillar: "board-exam", path: "board-exam/cbse/cbse-class-12", depth: 2, badge: "popular" }),
-      node({ slug: "cbse-class-10-result", label: "CBSE 10th Result", pillar: "board-exam", path: "board-exam/cbse/cbse-class-10/result", depth: 2, badge: "trending" }),
-      node({ slug: "cbse-class-12-result", label: "CBSE 12th Result", pillar: "board-exam", path: "board-exam/cbse/cbse-class-12/result", depth: 2, badge: "trending" }),
-      node({ slug: "cbse-class-10-date-sheet", label: "CBSE Date Sheet", pillar: "board-exam", path: "board-exam/cbse/cbse-class-10/date-sheet", depth: 2 }),
+      node({ slug: "cbse-class-10", label: "CBSE Class 10", pillar: "board-exam", path: navPath(SITE_LINKS.navigation.cbseClass10), depth: 2, badge: "popular" }),
+      node({ slug: "cbse-class-12", label: "CBSE Class 12", pillar: "board-exam", path: navPath(SITE_LINKS.footer.cbseClass12), depth: 2, badge: "popular" }),
+      node({ slug: "cbse-class-10-result", label: "CBSE 10th Result", pillar: "board-exam", path: navPath(SITE_LINKS.navigation.cbseClass10Result), depth: 2, badge: "trending" }),
+      node({ slug: "cbse-class-12-result", label: "CBSE 12th Result", pillar: "board-exam", path: navPath(SITE_LINKS.navigation.cbseClass12Result), depth: 2, badge: "trending" }),
+      node({ slug: "cbse-class-10-date-sheet", label: "CBSE Date Sheet", pillar: "board-exam", path: navPath(SITE_LINKS.navigation.cbseDateSheet), depth: 2 }),
     ],
   }),
   node({
     slug: "up-board", label: "UP Board", pillar: "board-exam",
-    path: "board-exam/up-board", depth: 1, icon: "📗", isPinned: true,
+    path: navPath(SITE_LINKS.footer.upBoard), depth: 1, icon: "📗", isPinned: true,
     
     children: [
-      node({ slug: "up-board-class-10", label: "UP Board Class 10", pillar: "board-exam", path: "board-exam/up-board", depth: 2 }),
-      node({ slug: "up-board-class-12", label: "UP Board Class 12", pillar: "board-exam", path: "board-exam/up-board", depth: 2 }),
-      node({ slug: "up-board-result", label: "UP Board Result", pillar: "board-exam", path: "board-exam/up-board", depth: 2, badge: "popular" }),
+      node({ slug: "up-board-class-10", label: "UP Board Class 10", pillar: "board-exam", path: navPath(SITE_LINKS.navigation.upBoardClass10), depth: 2 }),
+      node({ slug: "up-board-class-12", label: "UP Board Class 12", pillar: "board-exam", path: navPath(SITE_LINKS.navigation.upBoardClass12), depth: 2 }),
+      node({ slug: "up-board-result", label: "UP Board Result", pillar: "board-exam", path: navPath(SITE_LINKS.navigation.upBoardResult), depth: 2, badge: "popular" }),
     ],
   }),
   node({
     slug: "bihar-board", label: "Bihar Board", pillar: "board-exam",
-    path: "board-exam/bihar-board", depth: 1, icon: "📕",
+    path: navPath(SITE_LINKS.navigation.biharBoard), depth: 1, icon: "📕",
     
     children: [
-      node({ slug: "bseb-10th", label: "BSEB 10th", pillar: "board-exam", path: "board-exam/bihar-board", depth: 2 }),
-      node({ slug: "bseb-12th", label: "BSEB 12th", pillar: "board-exam", path: "board-exam/bihar-board", depth: 2 }),
+      node({ slug: "bseb-10th", label: "BSEB 10th", pillar: "board-exam", path: navPath(SITE_LINKS.navigation.biharBoard), depth: 2 }),
+      node({ slug: "bseb-12th", label: "BSEB 12th", pillar: "board-exam", path: navPath(SITE_LINKS.navigation.biharBoard), depth: 2 }),
     ],
   }),
   node({
     slug: "mp-board", label: "MP Board", pillar: "board-exam",
-    path: "board-exam/mp-board", depth: 1, icon: "📙",
+    path: navPath(SITE_LINKS.navigation.mpBoard), depth: 1, icon: "📙",
     
     children: [
-      node({ slug: "mp-board-result", label: "MP Board Result", pillar: "board-exam", path: "board-exam/mp-board", depth: 2 }),
+      node({ slug: "mp-board-result", label: "MP Board Result", pillar: "board-exam", path: navPath(SITE_LINKS.navigation.mpBoard), depth: 2 }),
     ],
   }),
   node({
     slug: "haryana-board", label: "Haryana Board (BSEH)", pillar: "board-exam",
-    path: "board-exam/haryana-board", depth: 1, icon: "📒",
+    path: navPath(SITE_LINKS.navigation.haryanaBoard), depth: 1, icon: "📒",
     
     children: [
-      node({ slug: "bseh-result", label: "BSEH Result", pillar: "board-exam", path: "board-exam/haryana-board", depth: 2 }),
+      node({ slug: "bseh-result", label: "BSEH Result", pillar: "board-exam", path: navPath(SITE_LINKS.navigation.haryanaBoard), depth: 2 }),
     ],
   }),
   node({
     slug: "rajasthan-board", label: "Rajasthan Board (RBSE)", pillar: "board-exam",
-    path: "board-exam/rajasthan-board", depth: 1, icon: "📓",
+    path: navPath(SITE_LINKS.navigation.rajasthanBoard), depth: 1, icon: "📓",
     
     children: [
-      node({ slug: "rbse-result", label: "RBSE Result", pillar: "board-exam", path: "board-exam/rajasthan-board", depth: 2 }),
+      node({ slug: "rbse-result", label: "RBSE Result", pillar: "board-exam", path: navPath(SITE_LINKS.navigation.rajasthanBoard), depth: 2 }),
     ],
   }),
 ];
@@ -414,8 +417,8 @@ export const STATIC_NAVIGATION_TREES: NavigationTree[] = [
     // (competitive exam vs direct recruitment) is a filter on the /sarkari-naukri
     // page, never a separate doorway. Do not split this into two nav items again.
     pillar: "government-exam",
-    label: "Sarkari Naukri",
-    href: "/sarkari-naukri",
+    label: SITE_LINKS.pillars.governmentJobs.label,
+    href: SITE_LINKS.pillars.governmentJobs.href,
     icon: "🏛️",
     // Base nodes are the curated competitive-exam groupings only. The real
     // job categories are injected server-side by buildNavigationTrees() from
@@ -429,8 +432,8 @@ export const STATIC_NAVIGATION_TREES: NavigationTree[] = [
     pillar: "entrance-exam",
     // The DB pillar VALUE stays "entrance-exam" and SEO copy keeps "Entrance Exam";
     // the public route is the pillar's URL segment — /admission (ENTRANCE_EXAM_SEGMENT).
-    label: "Admissions",
-    href: `/${ENTRANCE_EXAM_SEGMENT}`,
+    label: SITE_LINKS.pillars.admissions.label,
+    href: SITE_LINKS.pillars.admissions.href,
     icon: "🎓",
     nodes: entranceExamCategories,
     totalItemCount: 123,
@@ -438,8 +441,8 @@ export const STATIC_NAVIGATION_TREES: NavigationTree[] = [
   },
   {
     pillar: "board-exam",
-    label: "Board Exams",
-    href: "/board-exam",
+    label: SITE_LINKS.pillars.boardExams.label,
+    href: SITE_LINKS.pillars.boardExams.href,
     icon: "📘",
     nodes: boardExamCategories,
     totalItemCount: 76,
@@ -447,8 +450,8 @@ export const STATIC_NAVIGATION_TREES: NavigationTree[] = [
   },
   {
     pillar: "university-exam",
-    label: "University",
-    href: "/university-exam",
+    label: SITE_LINKS.pillars.university.label,
+    href: SITE_LINKS.pillars.university.href,
     icon: "🏫",
     nodes: universityCategories,
     totalItemCount: 45,
@@ -456,8 +459,8 @@ export const STATIC_NAVIGATION_TREES: NavigationTree[] = [
   },
   {
     pillar: "news",
-    label: "News",
-    href: "/news",
+    label: SITE_LINKS.pillars.news.label,
+    href: SITE_LINKS.pillars.news.href,
     icon: "📰",
     nodes: newsCategories,
     totalItemCount: 50,
@@ -470,14 +473,14 @@ export const STATIC_NAVIGATION_TREES: NavigationTree[] = [
 // ═══════════════════════════════════════════════════════════════════
 
 export const STATIC_QUICK_ACCESS: QuickAccessItem[] = [
-  { id: "qa-1", label: "NEET UG", href: `/${ENTRANCE_EXAM_SEGMENT}/medical/neet-ug`, icon: "🏥" },
-  { id: "qa-2", label: "JEE Main", href: `/${ENTRANCE_EXAM_SEGMENT}/engineering/jee-main`, icon: "⚙️" },
-  { id: "qa-3", label: "SSC CGL", href: "/sarkari-naukri/ssc/ssc-cgl", icon: "🏛️" },
-  { id: "qa-4", label: "UPSC", href: "/sarkari-naukri/upsc/upsc-cse", icon: "⭐" },
-  { id: "qa-5", label: "IBPS PO", href: "/sarkari-naukri/banking/ibps-po", icon: "🏦" },
-  { id: "qa-6", label: "CAT", href: `/${ENTRANCE_EXAM_SEGMENT}/mba/cat`, icon: "💼" },
-  { id: "qa-7", label: "UP Board Result", href: "/board-exam/up-board/up-board-12th-result", icon: "📗" },
-  { id: "qa-8", label: "CBSE Date Sheet", href: "/board-exam/cbse/cbse-date-sheet", icon: "📘" },
+  { id: "qa-1", label: "NEET UG", href: SITE_LINKS.footer.neetUg.href, icon: "🏥" },
+  { id: "qa-2", label: "JEE Main", href: SITE_LINKS.footer.jeeMain.href, icon: "⚙️" },
+  { id: "qa-3", label: "SSC CGL", href: SITE_LINKS.navigation.sscCgl.href, icon: "🏛️" },
+  { id: "qa-4", label: "UPSC", href: SITE_LINKS.navigation.upscCse.href, icon: "⭐" },
+  { id: "qa-5", label: "IBPS PO", href: SITE_LINKS.navigation.ibpsPo.href, icon: "🏦" },
+  { id: "qa-6", label: "CAT", href: SITE_LINKS.footer.cat.href, icon: "💼" },
+  { id: "qa-7", label: "UP Board Result", href: SITE_LINKS.navigation.upBoardResult.href, icon: "📗" },
+  { id: "qa-8", label: "CBSE Date Sheet", href: SITE_LINKS.navigation.cbseDateSheet.href, icon: "📘" },
 ];
 
 // ═══════════════════════════════════════════════════════════════════

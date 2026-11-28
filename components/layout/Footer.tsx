@@ -2,8 +2,8 @@ import Link from "next/link";
 import { siteConfig } from "@/config/site";
 import { getMenuBySlug, buildColumns } from "@/services/menuService";
 import type { MenuItem } from "@/services/menuService";
-import { pillarToUrlSegment } from "@/lib/exam/pillarUrl";
 import { filterHubLinks, isHubHref, resolveHubPresence } from "@/lib/hubs/contentHubs";
+import { resolveSiteHref, SITE_LINKS } from "@/lib/navigation/siteLinks";
 
 /**
  * CMS-driven footer. Reads from `footer-nav` menu.
@@ -27,7 +27,10 @@ export async function Footer() {
     }
   }
 
-  const columns = footerMenu ? buildColumns(allItems) : [];
+  const columns = footerMenu ? buildColumns(allItems).map((col) => ({
+    ...col,
+    items: col.items.map((item) => ({ ...item, url: resolveSiteHref(item.label, item.url) })),
+  })) : [];
 
   // CMS-driven columns follow the ONE rule too (lib/hubs/contentHubs): hub links
   // inside the footer-nav menu are dropped while the hub has 0 records and
@@ -45,11 +48,11 @@ export async function Footer() {
   // entries are gated by the one rule (lib/hubs/contentHubs): an empty hub is
   // dropped here too and reappears automatically once populated.
   const fallbackQuickLinks = await filterHubLinks([
-    { label: "Government Jobs", href: "/sarkari-naukri" },
-    { label: "Admissions", href: `/${pillarToUrlSegment("entrance-exam")}` },
-    { label: "Board Results", href: "/board-exam" },
-    { label: "Admit Card", href: "/admit-card" },
-    { label: "Results", href: "/results" },
+    { label: "Government Jobs", href: SITE_LINKS.footer.governmentJobs.href },
+    { label: "Admissions", href: SITE_LINKS.pillars.admissions.href },
+    { label: "Board Results", href: SITE_LINKS.pillars.boardExams.href },
+    { label: "Admit Card", href: SITE_LINKS.footer.admitCard.href },
+    { label: "Results", href: SITE_LINKS.footer.results.href },
   ]);
 
   return (
@@ -123,10 +126,10 @@ export async function Footer() {
                 <h3 className="font-heading font-semibold text-white text-xs uppercase tracking-wider mb-3">Company</h3>
                 <ul className="space-y-7">
                   {[
-                    { label: "About Us", href: "/about" },
-                    { label: "Contact", href: "/contact" },
-                    { label: "Privacy Policy", href: "/privacy-policy" },
-                    { label: "Disclaimer", href: "/disclaimer" },
+                    { label: "About Us", href: SITE_LINKS.footer.about.href },
+                    { label: "Contact", href: SITE_LINKS.footer.contact.href },
+                    { label: "Privacy Policy", href: SITE_LINKS.footer.privacy.href },
+                    { label: "Disclaimer", href: SITE_LINKS.footer.disclaimer.href },
                   ].map((l) => (
                     <li key={l.href}><Link href={l.href} className="relative flex min-h-4 min-w-11 items-center after:absolute after:content-[''] after:[inset:-14px_0] text-xs text-white/60 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">{l.label}</Link></li>
                   ))}
@@ -153,10 +156,10 @@ export async function Footer() {
           </p>
           <div className="flex items-center gap-4 text-xs text-gray-300">
             {/* Batch 16: 48 px effective height and width, inside the bar's py-4. */}
-            <Link href="/privacy-policy" className="relative hover:text-white transition-colors after:absolute after:content-[''] after:[inset:-16px_-4px]">Privacy</Link>
-            <Link href="/disclaimer" className="relative hover:text-white transition-colors after:absolute after:content-[''] after:[inset:-16px_-4px]">Disclaimer</Link>
-            <Link href="/contact" className="relative hover:text-white transition-colors after:absolute after:content-[''] after:[inset:-16px_-4px]">Contact</Link>
-            <Link href="/about" className="relative hover:text-white transition-colors after:absolute after:content-[''] after:[inset:-16px_-7px]">About</Link>
+            <Link href={SITE_LINKS.footer.privacy.href} className="relative hover:text-white transition-colors after:absolute after:content-[''] after:[inset:-16px_-4px]">Privacy</Link>
+            <Link href={SITE_LINKS.footer.disclaimer.href} className="relative hover:text-white transition-colors after:absolute after:content-[''] after:[inset:-16px_-4px]">Disclaimer</Link>
+            <Link href={SITE_LINKS.footer.contact.href} className="relative hover:text-white transition-colors after:absolute after:content-[''] after:[inset:-16px_-4px]">Contact</Link>
+            <Link href={SITE_LINKS.footer.about.href} className="relative hover:text-white transition-colors after:absolute after:content-[''] after:[inset:-16px_-7px]">About</Link>
           </div>
         </div>
       </div>
