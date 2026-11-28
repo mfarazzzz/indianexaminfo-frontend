@@ -21,6 +21,7 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default async function AboutPage() {
   const page = await getPageBySlug("about");
+  const hasHindiContent = /[ऀ-ॿ]/.test(page?.content ?? "");
 
   return (
     <div className="container mx-auto px-4 py-6 max-w-3xl">
@@ -28,6 +29,10 @@ export default async function AboutPage() {
       <h1 className="font-heading font-bold text-2xl text-gray-900 mt-4 mb-6">
         {page?.title ?? "About IndianExamInfo"}
       </h1>
+      <p className="mb-6 rounded border border-slate-200 bg-slate-50 p-3 text-sm text-slate-700">
+        <span lang="en">IndianExamInfo is not a government website or government body.</span>{" "}
+        / <span lang="hi">IndianExamInfo कोई सरकारी वेबसाइट या सरकारी संस्था नहीं है।</span>
+      </p>
 
       {/* If CMS has content, render it; otherwise show hardcoded fallback */}
       {page?.content ? (
@@ -91,8 +96,18 @@ export default async function AboutPage() {
               For corrections, feedback or partnership inquiries, please visit our{" "}
               <a href="/contact" className="text-primary hover:underline">Contact page</a>.
             </p>
+            <p lang="hi" className="mt-2">सुधार, सुझाव या साझेदारी से जुड़े संपर्क के लिए हमारा <a href="/contact" className="text-primary hover:underline">संपर्क पेज</a> देखें।</p>
           </section>
         </div>
+      )}
+
+      {!hasHindiContent && (
+        <section lang="hi" className="prose prose-gray max-w-none mt-6 space-y-3 text-sm text-gray-700 leading-relaxed">
+          <h2 className="font-heading font-bold text-lg text-gray-900 mb-2">हम कौन हैं और हमारा उद्देश्य</h2>
+          <p>IndianExamInfo भारत का एक स्वतंत्र परीक्षा-सूचना पोर्टल है। यह सरकारी नौकरियों, प्रवेश परीक्षाओं, बोर्ड परिणामों और विश्वविद्यालयों की जानकारी पाठकों तक पहुँचाता है। हमारा उद्देश्य है कि कोई विद्यार्थी जानकारी के अभाव के कारण परीक्षा की अहम अंतिम तिथि या आवेदन का अवसर न चूके।</p>
+          <p>हम UPSC, SSC, बैंकिंग, रेलवे, सेना, पुलिस, JEE Main, NEET UG, CAT, CLAT, GATE, CBSE और राज्य बोर्ड जैसी परीक्षाओं तथा प्रवेश और सरकारी भर्तियों की जानकारी शामिल करते हैं।</p>
+          <p><strong>महत्वपूर्ण:</strong> IndianExamInfo किसी सरकारी संस्था, विश्वविद्यालय या परीक्षा आयोजक संस्था से संबद्ध, समर्थित या जुड़ा हुआ नहीं है। यह एक सरकारी वेबसाइट नहीं है।</p>
+        </section>
       )}
     </div>
   );

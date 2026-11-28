@@ -21,6 +21,7 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default async function PrivacyPolicyPage() {
   const page = await getPageBySlug("privacy-policy");
+  const hasHindiContent = /[ऀ-ॿ]/.test(page?.content ?? "");
 
   return (
     <div className="container mx-auto px-4 py-6 max-w-3xl">
@@ -29,6 +30,10 @@ export default async function PrivacyPolicyPage() {
         {page?.title ?? "Privacy Policy"}
       </h1>
       <p className="text-xs text-gray-400 mb-6">Last updated: October 24, 2026</p>
+      <p className="mb-6 rounded border border-slate-200 bg-slate-50 p-3 text-sm text-slate-700">
+        <span lang="en">IndianExamInfo is not a government website or government body.</span>{" "}
+        / <span lang="hi">IndianExamInfo कोई सरकारी वेबसाइट या सरकारी संस्था नहीं है।</span>
+      </p>
 
       {page?.content ? (
         <div
@@ -85,6 +90,16 @@ export default async function PrivacyPolicyPage() {
             <p>For privacy-related queries, contact us at our <a href="/contact" className="text-primary hover:underline">Contact page</a>.</p>
           </section>
         </div>
+      )}
+
+      {!hasHindiContent && (
+        <section lang="hi" className="mt-6 space-y-3 text-sm text-gray-700 leading-relaxed">
+          <h2 className="font-heading font-bold text-base text-gray-900 mb-2">हिंदी में जानकारी</h2>
+          <p>हम केवल वही जानकारी लेते हैं जो आप संपर्क फ़ॉर्म या “गलती बताएँ” से अपने इच्छा से भेजते हैं—जैसे वैकल्पिक नाम, ईमेल, फ़ोन, संदेश और पेज का नाम। डिफ़ॉल्ट रूप से हम एनालिटिक्स या विज्ञापन स्क्रिप्ट नहीं चलाते। भविष्य में एनालिटिक्स केवल आपकी स्क्रीन पर दी गई सहमति के बाद चलेगा; “अस्वीकार” चुनने पर साइट पूरी तरह काम करती रहेगी और कोई स्क्रिप्ट नहीं चलेगी।</p>
+          <p>हम डिफ़ॉल्ट रूप से ट्रैकिंग कुकी नहीं लगाते। आपकी एनालिटिक्स सहमति और हाल में देखी गई सामग्री आपके ब्राउज़र में स्थानीय रूप से रखी जा सकता है; इसे ब्राउज़र सेटिंग्स से हटाया जा सकता है।</p>
+          <p>वर्तमान में हम Google AdSense या कोई व्यक्तिगत विज्ञापन नहीं दिखाते और आपका डेटा नहीं बेचते। किसी बाहरी वेबसाइट की गोपनीयता प्रथा हमारे नियंत्रण में नहीं है। हम HTTPS और सुरक्षित होस्टिंग का उपयोग करते हैं, लेकिन इंटरनेट पर कोई सुरक्षा पूर्ण नहीं होती। यह सेवा 16 वर्ष या अधिक आयु के विद्यार्थियों के लिए है; हम 13 वर्ष से कम आयु के बच्चों की जानकारी जानबूझकर नहीं लेते।</p>
+          <p>गोपनीयता से जुड़े सवालों के लिए <a href="/contact" className="text-primary hover:underline">संपर्क पेज</a> देखें।</p>
+        </section>
       )}
     </div>
   );

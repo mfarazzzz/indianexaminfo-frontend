@@ -37,18 +37,22 @@ export function ConsentBanner() {
     >
       <div className="container mx-auto flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <p className="text-xs text-slate-700 leading-relaxed">
-          We use optional analytics to understand which pages help readers; we do not sell
-          your data. / वैकल्पिक एनालिटिक्स केवल यह समझने के लिए कि कौन-से पेज उपयोगी हैं; आपका डेटा नहीं बेचा जाता।{" "}
-          <Link href="/privacy-policy" className="underline text-slate-900">Learn more / अधिक जानें</Link>
+          <span lang="en">IndianExamInfo is not a government website.</span>{" "}
+          / <span lang="hi">IndianExamInfo सरकारी वेबसाइट नहीं है।</span>{" "}
+          <span lang="en">We use optional analytics to understand which pages help readers; we do not sell your data.</span>{" "}
+          / <span lang="hi">वैकल्पिक एनालिटिक्स केवल यह समझने के लिए कि कौन-से पेज उपयोगी हैं; आपका डेटा नहीं बेचा जाता।</span>{" "}
+          <Link href="/privacy-policy" className="underline text-slate-900">
+            <span lang="en">Learn more</span> / <span lang="hi">अधिक जानें</span>
+          </Link>
         </p>
         <div className="flex shrink-0 items-center gap-2">
           <button type="button" onClick={() => decide("denied")}
             className="rounded-md border border-slate-300 px-4 py-2 text-sm font-medium text-slate-800 hover:bg-slate-50">
-            Decline / अस्वीकार
+            <span lang="en">Decline</span> / <span lang="hi">अस्वीकार</span>
           </button>
           <button type="button" onClick={() => decide("granted")}
             className="rounded-md border border-slate-300 px-4 py-2 text-sm font-medium text-slate-800 hover:bg-slate-50">
-            Accept / स्वीकार
+            <span lang="en">Accept</span> / <span lang="hi">स्वीकार</span>
           </button>
         </div>
       </div>

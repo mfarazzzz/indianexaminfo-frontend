@@ -23,17 +23,20 @@ export default function ContactPage() {
     <div className="container mx-auto px-4 py-6 max-w-2xl">
       <Breadcrumb items={[{ name: "Contact", href: "/contact" }]} />
       <h1 className="font-heading font-bold text-2xl text-gray-900 mt-4 mb-1">
-        संपर्क करें · Contact IndianExamInfo
+        <span lang="hi">संपर्क करें</span> · <span lang="en">Contact IndianExamInfo</span>
       </h1>
       <p className="text-sm text-gray-500 mb-6">
         {siteConfig.organization.name} · New Delhi, India
       </p>
 
+      <p className="mb-6 rounded border border-slate-200 bg-slate-50 p-3 text-sm text-slate-700">
+        <span lang="en">IndianExamInfo is not a government website or government body.</span>{" "}
+        / <span lang="hi">IndianExamInfo कोई सरकारी वेबसाइट या सरकारी संस्था नहीं है।</span>
+      </p>
+
       <p className="text-sm text-gray-700 mb-6 leading-relaxed">
-        गलती बताएँ, सुझाव दें, सवाल पूछें या साझेदारी की बात करें — हर संदेश हमारी टीम तक
-        पहुँचता है। — Errors, suggestions, questions or partnerships: every message reaches
-        our team. We read all of them, and page corrections are checked against the official
-        source.
+        <span lang="hi">गलती बताएँ, सुझाव दें, सवाल पूछें या साझेदारी की बात करें — हर संदेश हमारी टीम तक पहुँचता है।</span>{" "}
+        <span lang="en">— Errors, suggestions, questions or partnerships: every message reaches our team. We read all of them, and page corrections are checked against the official source.</span>
       </p>
 
       {/* The ONE working form (Sprint 0 Part 3, S0-5 A.1) — submits to the
@@ -44,7 +47,8 @@ export default function ContactPage() {
 
       <div className="mt-6 text-sm text-gray-600 space-y-2">
         <p>
-          सीधे ईमेल करना पसंद करें? Prefer plain email?{" "}
+          <span lang="hi">सीधे ईमेल करना पसंद करें?</span>{" "}
+          <span lang="en">Prefer plain email?</span>{" "}
           <a href={`mailto:${CONTACT_EMAIL}`} className="text-primary font-medium hover:underline">
             {CONTACT_EMAIL}
           </a>
