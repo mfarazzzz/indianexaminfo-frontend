@@ -45,7 +45,7 @@ export default async function BulletinsPage() {
           {posts.map((post) => (
             <li key={post.id} className="rounded-lg border border-slate-200 bg-white p-4">
               <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500">
-                <time>{formatDate(post.publishedAt || post.updatedAt)}</time>
+                <time>{formatDate(post.bulletinDate || post.publishedAt || post.updatedAt)}</time>
                 {post.bulletinKind && <span className="rounded bg-slate-100 px-2 py-0.5 capitalize">{post.bulletinKind}</span>}
                 {post.linkedVerified === false && <span className="rounded bg-amber-100 px-2 py-0.5 text-amber-900">Linked item not yet verified</span>}
                 {post.linkedVerified === true && <span className="rounded bg-green-100 px-2 py-0.5 text-green-900">Linked item verified</span>}

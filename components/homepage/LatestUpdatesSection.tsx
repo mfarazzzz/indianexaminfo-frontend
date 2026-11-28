@@ -43,7 +43,7 @@ export function LatestUpdatesSection({ posts }: { posts: ContentPost[] }) {
                 {p.verifiedBy && <span className="exam-kind is-final">Verified</span>}
                 {p.linkedVerified === false && <span className="exam-kind is-withdrawn">Unverified</span>}
                 {p.linkedVerified === true && !p.verifiedBy && <span className="exam-kind is-final">Verified</span>}
-                <time className="text-xs text-gray-500">{formatDate(p.publishedAt || p.updatedAt)}</time>
+                <time className="text-xs text-gray-500">{formatDate(p.bulletinDate || p.publishedAt || p.updatedAt)}</time>
               </span>
             </Link>
           </li>
