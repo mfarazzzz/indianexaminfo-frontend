@@ -1,0 +1,82 @@
+[
+  {
+    "path": "/",
+    "n": 3,
+    "lcpMs": 3480,
+    "cls": 0,
+    "tbtMs": 392,
+    "totalKB": 342,
+    "a11y": 0.95,
+    "perf": 0.8,
+    "failures": [
+      {
+        "id": "color-contrast",
+        "nodes": 5
+      },
+      {
+        "id": "heading-order",
+        "nodes": 1
+      }
+    ],
+    "finalUrl": "http://localhost:3106/",
+    "runs": [
+      {
+        "lcp": 3538.282,
+        "cls": 0,
+        "tbt": 538.2180000000001,
+        "bytes": 349877,
+        "a11y": 0.95,
+        "perf": 0.76,
+        "finalUrl": "http://localhost:3106/",
+        "failures": [
+          {
+            "id": "color-contrast",
+            "nodes": 5
+          },
+          {
+            "id": "heading-order",
+            "nodes": 1
+          }
+        ]
+      },
+      {
+        "lcp": 3479.596375,
+        "cls": 0,
+        "tbt": 392,
+        "bytes": 349877,
+        "a11y": 0.95,
+        "perf": 0.8,
+        "finalUrl": "http://localhost:3106/",
+        "failures": [
+          {
+            "id": "color-contrast",
+            "nodes": 5
+          },
+          {
+            "id": "heading-order",
+            "nodes": 1
+          }
+        ]
+      },
+      {
+        "lcp": 3476.734625,
+        "cls": 0,
+        "tbt": 365,
+        "bytes": 349877,
+        "a11y": 0.95,
+        "perf": 0.81,
+        "finalUrl": "http://localhost:3106/",
+        "failures": [
+          {
+            "id": "color-contrast",
+            "nodes": 5
+          },
+          {
+            "id": "heading-order",
+            "nodes": 1
+          }
+        ]
+      }
+    ]
+  }
+]

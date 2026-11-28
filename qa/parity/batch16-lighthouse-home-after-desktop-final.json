@@ -1,0 +1,26 @@
+[
+  {
+    "path": "/",
+    "n": 3,
+    "lcpMs": 706,
+    "cls": 0,
+    "tbtMs": 2,
+    "totalKB": 373,
+    "a11y": 0.94,
+    "perf": 1,
+    "failures": [
+      {
+        "id": "color-contrast",
+        "nodes": 29
+      },
+      {
+        "id": "heading-order",
+        "nodes": 1
+      },
+      {
+        "id": "image-redundant-alt",
+        "nodes": 1
+      }
+    ]
+  }
+]

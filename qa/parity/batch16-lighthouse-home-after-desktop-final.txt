@@ -1,0 +1,2 @@
+BATCH16 LIGHTHOUSE home-after-desktop-final preset=desktop runs=3
+/: LCP=706ms CLS=0 TBT=2ms a11y=0.94 perf=1 total=373KB failures=color-contrast(29),heading-order(1),image-redundant-alt(1)

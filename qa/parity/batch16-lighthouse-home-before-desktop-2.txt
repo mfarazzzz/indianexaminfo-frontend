@@ -1,0 +1,2 @@
+BATCH16 LIGHTHOUSE home-before-desktop-2 preset=desktop runs=3
+/: LCP=613ms CLS=0 TBT=0ms a11y=0.59 perf=1 total=230KB failures=document-title(1),html-has-lang(1)

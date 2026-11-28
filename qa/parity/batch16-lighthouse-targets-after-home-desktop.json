@@ -1,0 +1,98 @@
+[
+  {
+    "path": "/",
+    "n": 3,
+    "lcpMs": 794,
+    "cls": 0,
+    "tbtMs": 28,
+    "totalKB": 373,
+    "a11y": 0.94,
+    "perf": 0.99,
+    "failures": [
+      {
+        "id": "color-contrast",
+        "nodes": 29
+      },
+      {
+        "id": "heading-order",
+        "nodes": 1
+      },
+      {
+        "id": "image-redundant-alt",
+        "nodes": 1
+      }
+    ],
+    "finalUrl": "http://localhost:3106/",
+    "runs": [
+      {
+        "lcp": 818.3934999999999,
+        "cls": 0.00001576880426481003,
+        "tbt": 27.999999999999943,
+        "bytes": 382403,
+        "a11y": 0.94,
+        "perf": 0.99,
+        "finalUrl": "http://localhost:3106/",
+        "failures": [
+          {
+            "id": "color-contrast",
+            "nodes": 29
+          },
+          {
+            "id": "heading-order",
+            "nodes": 1
+          },
+          {
+            "id": "image-redundant-alt",
+            "nodes": 1
+          }
+        ]
+      },
+      {
+        "lcp": 787.0962000000001,
+        "cls": 0.00001576880426481003,
+        "tbt": 26.999999999999943,
+        "bytes": 382403,
+        "a11y": 0.94,
+        "perf": 0.99,
+        "finalUrl": "http://localhost:3106/",
+        "failures": [
+          {
+            "id": "color-contrast",
+            "nodes": 29
+          },
+          {
+            "id": "heading-order",
+            "nodes": 1
+          },
+          {
+            "id": "image-redundant-alt",
+            "nodes": 1
+          }
+        ]
+      },
+      {
+        "lcp": 794.2600499999999,
+        "cls": 0.00001576880426481003,
+        "tbt": 45.999999999999886,
+        "bytes": 382403,
+        "a11y": 0.94,
+        "perf": 0.99,
+        "finalUrl": "http://localhost:3106/",
+        "failures": [
+          {
+            "id": "color-contrast",
+            "nodes": 29
+          },
+          {
+            "id": "heading-order",
+            "nodes": 1
+          },
+          {
+            "id": "image-redundant-alt",
+            "nodes": 1
+          }
+        ]
+      }
+    ]
+  }
+]

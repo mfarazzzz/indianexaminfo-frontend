@@ -1,0 +1,22 @@
+[
+  {
+    "path": "/",
+    "n": 3,
+    "lcpMs": 611,
+    "cls": 0,
+    "tbtMs": 0,
+    "totalKB": 230,
+    "a11y": 0.59,
+    "perf": 1,
+    "failures": [
+      {
+        "id": "document-title",
+        "nodes": 1
+      },
+      {
+        "id": "html-has-lang",
+        "nodes": 1
+      }
+    ]
+  }
+]
